@@ -1,22 +1,18 @@
 # Daily AI News
 
-_Last updated: 2026-11-27T14:17:05.400940-07:00._
+_Last updated: 2026-11-28T13:02:42.203783-07:00._
 
-[Read the latest digest](digests/2026-11-27.html)
+[Read the latest digest](digests/2026-11-28.html)
 
 ## Latest top links
 
-- [How Much Effort Does an AI Code Reviewer Need? Evidence from Claude 5.5 Models on Plausible-but-Wrong Patches](https://arxiv.org/abs/2611.33639) — arXiv cs.AI
-- [Crucible: Evaluating LLM Agents in Executable Chemistry Research Environments](https://arxiv.org/abs/2611.34254) — arXiv cs.AI
-- [Letting Models Manage Their Own Context: Where We Stand](https://arxiv.org/abs/2611.34147) — arXiv cs.AI
-- [Context Scaling: A New Frontier of AI Scaling](https://arxiv.org/abs/2611.33160) — arXiv cs.AI
-- [Learning from Unreliable Operator References: Claim-Level Rewards for Customer Support Agents](https://arxiv.org/abs/2611.34341) — arXiv cs.CL
-- [Under the Influence -- of What? A Controlled Evaluation of Influence Functions](https://arxiv.org/abs/2611.34373) — arXiv cs.CL
-- [When Skills Fail to Compose: Compatibility and Retention in Language Models](https://arxiv.org/abs/2611.34398) — arXiv cs.CL
-- [AliceAI-Foundation-80B-A3B-Base](https://arxiv.org/abs/2611.34529) — arXiv cs.CL
+- [Sakana AI’s CEO says its homegrown models are about more than Japan’s national security](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/) — TechCrunch AI
+- [OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/) — TechCrunch AI
+- [Samsung is testing a feature that changes the angle of photos you’ve already taken](https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera) — The Verge AI
 
 ## Recent digests
 
+- [2026-11-28](digests/2026-11-28.html)
 - [2026-11-27](digests/2026-11-27.html)
 - [2026-11-26](digests/2026-11-26.html)
 - [2026-11-25](digests/2026-11-25.html)
@@ -46,7 +42,6 @@ _Last updated: 2026-11-27T14:17:05.400940-07:00._
 - [2026-11-01](digests/2026-11-01.html)
 - [2026-10-31](digests/2026-10-31.html)
 - [2026-10-30](digests/2026-10-30.html)
-- [2026-10-29](digests/2026-10-29.html)
 
 ## About this site
 
