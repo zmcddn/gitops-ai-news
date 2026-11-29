@@ -1,17 +1,17 @@
 # Daily AI News
 
-_Last updated: 2026-11-28T13:02:42.203783-07:00._
+_Last updated: 2026-11-29T13:31:11.473093-07:00._
 
-[Read the latest digest](digests/2026-11-28.html)
+[Read the latest digest](digests/2026-11-29.html)
 
 ## Latest top links
 
-- [Sakana AI’s CEO says its homegrown models are about more than Japan’s national security](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/) — TechCrunch AI
-- [OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/) — TechCrunch AI
-- [Samsung is testing a feature that changes the angle of photos you’ve already taken](https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera) — The Verge AI
+- [Anthropic denies that Claude is ‘trained to sabotage work’](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/) — TechCrunch AI
+- [Rocket, an Indian rival to Lovable and Replit, is shutting down](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/) — TechCrunch AI
 
 ## Recent digests
 
+- [2026-11-29](digests/2026-11-29.html)
 - [2026-11-28](digests/2026-11-28.html)
 - [2026-11-27](digests/2026-11-27.html)
 - [2026-11-26](digests/2026-11-26.html)
@@ -41,7 +41,6 @@ _Last updated: 2026-11-28T13:02:42.203783-07:00._
 - [2026-11-02](digests/2026-11-02.html)
 - [2026-11-01](digests/2026-11-01.html)
 - [2026-10-31](digests/2026-10-31.html)
-- [2026-10-30](digests/2026-10-30.html)
 
 ## About this site
 

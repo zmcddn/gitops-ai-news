@@ -1,0 +1,33 @@
+{
+  "digest_date": "2026-11-29",
+  "generated_at": "2026-11-29T13:31:11.473093-07:00",
+  "items": [
+    {
+      "canonical_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "published": "2026-11-28T20:45:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "anthropic",
+        "claude"
+      ],
+      "score": 6.1,
+      "source": "TechCrunch AI",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
+      "published": "2026-11-29T15:36:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "funding"
+      ],
+      "score": 4.3,
+      "source": "TechCrunch AI",
+      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+    }
+  ]
+}
