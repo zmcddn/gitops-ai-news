@@ -1,16 +1,23 @@
 # Daily AI News
 
-_Last updated: 2026-11-29T13:31:11.473093-07:00._
+_Last updated: 2026-11-30T19:03:49.717008-07:00._
 
-[Read the latest digest](digests/2026-11-29.html)
+[Read the latest digest](digests/2026-11-30.html)
 
 ## Latest top links
 
-- [Anthropic denies that Claude is ‘trained to sabotage work’](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/) — TechCrunch AI
-- [Rocket, an Indian rival to Lovable and Replit, is shutting down](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/) — TechCrunch AI
+- [Anthropic delays its next AI model as Amodei calls for laws to slow the frontier](https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/) — TechCrunch AI
+- [Netomi unlocks the agentic web for the enterprise](https://openai.com/business/customer-stories/netomi-2026) — OpenAI Blog
+- [Now Jensen Huang says Nvidia will get tough on AI export controls](https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance) — The Verge AI
+- [We're rolling out a new model training control for Search Services History.](https://blog.google/products-and-platforms/products/search/search-services-history-controls/) — Google AI Blog
+- [OpenAI echoes Anthropic’s call to pace AI, minus the details](https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/) — TechCrunch AI
+- [OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.](https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/) — TechCrunch AI
+- [People must remain in control of the future](https://openai.com/index/people-must-remain-in-control-of-the-future) — OpenAI Blog
+- [OpenAI countersues Apple for allegedly stealing trade secrets](https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit) — The Verge AI
 
 ## Recent digests
 
+- [2026-11-30](digests/2026-11-30.html)
 - [2026-11-29](digests/2026-11-29.html)
 - [2026-11-28](digests/2026-11-28.html)
 - [2026-11-27](digests/2026-11-27.html)
@@ -40,7 +47,6 @@ _Last updated: 2026-11-29T13:31:11.473093-07:00._
 - [2026-11-03](digests/2026-11-03.html)
 - [2026-11-02](digests/2026-11-02.html)
 - [2026-11-01](digests/2026-11-01.html)
-- [2026-10-31](digests/2026-10-31.html)
 
 ## About this site
 
