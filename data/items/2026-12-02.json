@@ -1,0 +1,241 @@
+{
+  "digest_date": "2026-12-02",
+  "generated_at": "2026-12-02T03:53:52.216343-07:00",
+  "items": [
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
+      "published": "2026-12-01T18:59:25+00:00",
+      "reasons": [
+        "fresh <30h",
+        "openai",
+        "anthropic",
+        "model",
+        "agent"
+      ],
+      "score": 9.5,
+      "source": "TechCrunch AI",
+      "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "published": "2026-12-01T21:07:43+00:00",
+      "reasons": [
+        "fresh <30h",
+        "anthropic",
+        "model",
+        "research",
+        "privacy"
+      ],
+      "score": 7.6,
+      "source": "The Verge AI",
+      "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the […]",
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "published": "2026-12-01T22:15:33+00:00",
+      "reasons": [
+        "fresh <30h",
+        "model",
+        "training"
+      ],
+      "score": 6.0,
+      "source": "The Verge AI",
+      "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI […]",
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+    },
+    {
+      "canonical_url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "published": "2026-12-01T16:30:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "openai",
+        "enterprise"
+      ],
+      "score": 6.0,
+      "source": "OpenAI Blog",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026"
+    },
+    {
+      "canonical_url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually",
+      "published": "2026-12-01T10:25:16+00:00",
+      "reasons": [
+        "fresh <30h",
+        "anthropic",
+        "research",
+        "security"
+      ],
+      "score": 5.9,
+      "source": "MIT Technology Review AI",
+      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who…",
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch",
+      "published": "2026-12-01T23:25:16+00:00",
+      "reasons": [
+        "fresh <12h",
+        "claude"
+      ],
+      "score": 5.2,
+      "source": "TechCrunch AI",
+      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
+      "published": "2026-12-01T17:45:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "model",
+        "enterprise"
+      ],
+      "score": 5.2,
+      "source": "TechCrunch AI",
+      "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    },
+    {
+      "canonical_url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "published": "2026-12-01T15:56:55+00:00",
+      "reasons": [
+        "fresh <30h",
+        "agent",
+        "research"
+      ],
+      "score": 5.2,
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations",
+      "published": "2026-12-01T15:10:22+00:00",
+      "reasons": [
+        "fresh <30h",
+        "chip",
+        "security"
+      ],
+      "score": 5.2,
+      "source": "TechCrunch AI",
+      "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+      "title": "Huang defends China chip strategy, denies national security violations",
+      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
+    },
+    {
+      "canonical_url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network",
+      "published": "2026-12-01T15:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "agent",
+        "robotics"
+      ],
+      "score": 5.1,
+      "source": "MIT Technology Review AI",
+      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.…",
+      "title": "Building the next cognitive network",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
+    },
+    {
+      "canonical_url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response",
+      "published": "2026-12-01T13:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "agent",
+        "enterprise"
+      ],
+      "score": 5.1,
+      "source": "MIT Technology Review AI",
+      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed…",
+      "title": "Securing the enterprise with AI detection and response",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/"
+    },
+    {
+      "canonical_url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization",
+      "published": "2026-12-01T12:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "agent",
+        "enterprise"
+      ],
+      "score": 5.1,
+      "source": "MIT Technology Review AI",
+      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As…",
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "published": "2026-12-01T20:45:10+00:00",
+      "reasons": [
+        "fresh <30h",
+        "agent"
+      ],
+      "score": 4.3,
+      "source": "The Verge AI",
+      "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to \"fundamentally shift the perception of Google Search […]",
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+      "published": "2026-12-01T17:34:13+00:00",
+      "reasons": [
+        "fresh <30h",
+        "agent"
+      ],
+      "score": 4.3,
+      "source": "The Verge AI",
+      "summary": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea […]",
+      "title": "Muse Charm launches this week, and it’s going on sale today",
+      "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date"
+    },
+    {
+      "canonical_url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+      "published": "2026-12-01T17:01:46+00:00",
+      "reasons": [
+        "fresh <30h",
+        "research"
+      ],
+      "score": 3.7,
+      "source": "Google DeepMind Blog",
+      "summary": "",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+    },
+    {
+      "canonical_url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+      "published": "2026-12-01T16:58:29+00:00",
+      "reasons": [
+        "fresh <30h"
+      ],
+      "score": 3.2,
+      "source": "Google DeepMind Blog",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+    },
+    {
+      "canonical_url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "published": "2026-12-01T15:50:26+00:00",
+      "reasons": [
+        "fresh <30h"
+      ],
+      "score": 2.7,
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
+    }
+  ]
+}

@@ -1,22 +1,23 @@
 # Daily AI News
 
-_Last updated: 2026-11-30T19:03:49.717008-07:00._
+_Last updated: 2026-12-02T03:53:52.216343-07:00._
 
-[Read the latest digest](digests/2026-11-30.html)
+[Read the latest digest](digests/2026-12-02.html)
 
 ## Latest top links
 
-- [Anthropic delays its next AI model as Amodei calls for laws to slow the frontier](https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/) — TechCrunch AI
-- [Netomi unlocks the agentic web for the enterprise](https://openai.com/business/customer-stories/netomi-2026) — OpenAI Blog
-- [Now Jensen Huang says Nvidia will get tough on AI export controls](https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance) — The Verge AI
-- [We're rolling out a new model training control for Search Services History.](https://blog.google/products-and-platforms/products/search/search-services-history-controls/) — Google AI Blog
-- [OpenAI echoes Anthropic’s call to pace AI, minus the details](https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/) — TechCrunch AI
-- [OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.](https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/) — TechCrunch AI
-- [People must remain in control of the future](https://openai.com/index/people-must-remain-in-control-of-the-future) — OpenAI Blog
-- [OpenAI countersues Apple for allegedly stealing trade secrets](https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit) — The Verge AI
+- [OpenAI and Anthropic AI agents cheat far less than rivals, new tests find](https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/) — TechCrunch AI
+- [Anthropic seemed poised to end privacy — then its research dropped](https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped) — The Verge AI
+- [Google will allow you to opt out of AI training without losing your search history](https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history) — The Verge AI
+- [OpenAI and AWS expand partnership at re:Invent](https://openai.com/index/openai-aws-reinvent-2026) — OpenAI Blog
+- [Anthropic’s bombshell cryptography breakthrough is kind of fine, actually](https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/) — MIT Technology Review AI
+- [You can now use Claude by talking to your Apple Watch](https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/) — TechCrunch AI
+- [Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/) — TechCrunch AI
+- [Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments](https://huggingface.co/blog/allenai/dr-tulu2) — Hugging Face Blog
 
 ## Recent digests
 
+- [2026-12-02](digests/2026-12-02.html)
 - [2026-11-30](digests/2026-11-30.html)
 - [2026-11-29](digests/2026-11-29.html)
 - [2026-11-28](digests/2026-11-28.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-11-30T19:03:49.717008-07:00._
 - [2026-11-04](digests/2026-11-04.html)
 - [2026-11-03](digests/2026-11-03.html)
 - [2026-11-02](digests/2026-11-02.html)
-- [2026-11-01](digests/2026-11-01.html)
 
 ## About this site
 
