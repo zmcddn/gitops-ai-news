@@ -1,0 +1,264 @@
+{
+  "digest_date": "2026-12-03",
+  "generated_at": "2026-12-03T08:03:56.721167-07:00",
+  "items": [
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.03867",
+      "published": "2026-12-03T05:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "model",
+        "agent",
+        "inference",
+        "training",
+        "research"
+      ],
+      "score": 10.9,
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.03867v1 Announce Type: new Abstract: Large language models have shown promise in automating research ideation, yet their quality is fundamentally constrained by the frozen parametric knowledge encoded during pre-training. We introduce EGAL (Evidence-Grounded Adversarial Learning), an inference-time multi-agent framework that addresses this limitation by grounding every adversarial optimisation step in dynamically retrieved external evidence. An Optimizer agent converts identified weaknesses into targeted literature queries within the same inference call, injecting retrieved contrasting papers into each subsequent revision step. A…",
+      "title": "EGAL: Evidence-Grounded Multi-Agent Adversarial Learning at Inference Time for Research Ideation",
+      "url": "https://arxiv.org/abs/2612.03867"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.03321",
+      "published": "2026-12-03T05:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "model",
+        "agent",
+        "inference",
+        "privacy"
+      ],
+      "score": 9.2,
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.03321v1 Announce Type: new Abstract: Growing data-privacy and governance demands increasingly compel institutions to self-host language models rather than transmitting sensitive queries and proprietary knowledge graphs (KGs) to external cloud services; under practical hardware and serving-cost constraints, locally deployed 8B-27B small-to-medium language models (SLMs) offer economical choices yet operate under tight context-memory limits. However, existing KG retrieval methods suffer from slow traversal speed, complex fine-tuning or multi-agent deployment, and heavy prompt token consumption that inflates inference latency, raising…",
+      "title": "Coupled Activation Flow and Submodular Path Selection for Context-Bounded Knowledge Graph Question Answering",
+      "url": "https://arxiv.org/abs/2612.03321"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents",
+      "published": "2026-12-02T13:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "openai",
+        "anthropic",
+        "agent",
+        "research"
+      ],
+      "score": 8.6,
+      "source": "TechCrunch AI",
+      "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
+      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "published": "2026-12-02T14:30:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "openai",
+        "gpt",
+        "agent",
+        "enterprise"
+      ],
+      "score": 8.5,
+      "source": "The Verge AI",
+      "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots are also coming to the European Economic Area, the […]",
+      "title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.02814",
+      "published": "2026-12-03T05:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "model",
+        "inference",
+        "training"
+      ],
+      "score": 8.4,
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.02814v1 Announce Type: new Abstract: RLHF-trained language models are typically optimized during training for the quality of individual responses and deployed with fixed parameters, without explicitly optimizing for how each response shapes subsequent user behavior. Yet dialogue is inherently sequential: a response that appears preferable in isolation, such as a confident answer to an ambiguous request, may lead to a worse conversational outcome than a seemingly less helpful response, such as a clarifying question. We propose imagined-conversation planning, an inference-time method that couples a preference oracle, an LLM-based us…",
+      "title": "Imagine Before You Answer: Inference-Time Planning for Multi-Turn Dialogue",
+      "url": "https://arxiv.org/abs/2612.02814"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.02990",
+      "published": "2026-12-03T05:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "model",
+        "inference",
+        "training"
+      ],
+      "score": 8.4,
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.02990v1 Announce Type: new Abstract: Looped language models increase test-time computation by repeatedly applying shared Transformer layers, but storing key-value (KV) states from multiple loops introduces substantial inference memory overhead. We introduce Decomposed Latent Attention (DLA), which stores the full-dimensional mean across loops and compresses the remaining variation into low-dimensional contrast codes. Each loop reconstructs its historical KV states on demand. To address the discrepancy between parallel training and token-sequential inference, we further introduce DLA-SW, a sliding-window variant that retains exact…",
+      "title": "DLA: Decomposed Latent Attention for Looped Language Models",
+      "url": "https://arxiv.org/abs/2612.02990"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus",
+      "published": "2026-12-02T14:35:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "openai",
+        "gpt",
+        "agent"
+      ],
+      "score": 7.8,
+      "source": "TechCrunch AI",
+      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+    },
+    {
+      "canonical_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "published": "2026-12-02T20:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "openai",
+        "model",
+        "research"
+      ],
+      "score": 7.7,
+      "source": "OpenAI Blog",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "published": "2026-12-03T10:28:30+00:00",
+      "reasons": [
+        "fresh <12h",
+        "openai",
+        "anthropic"
+      ],
+      "score": 6.8,
+      "source": "The Verge AI",
+      "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from […]",
+      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "published": "2026-12-02T19:01:43+00:00",
+      "reasons": [
+        "fresh <30h",
+        "gemini",
+        "model",
+        "developer"
+      ],
+      "score": 6.8,
+      "source": "The Verge AI",
+      "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen […]",
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
+      "published": "2026-12-02T14:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "anthropic",
+        "claude"
+      ],
+      "score": 6.1,
+      "source": "TechCrunch AI",
+      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+    },
+    {
+      "canonical_url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "published": "2026-12-02T08:00:00+00:00",
+      "reasons": [
+        "recent <72h",
+        "openai",
+        "anthropic"
+      ],
+      "score": 6.1,
+      "source": "OpenAI Blog",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography"
+    },
+    {
+      "canonical_url": "https://openai.com/business/customer-stories/intuit",
+      "published": "2026-12-03T14:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "openai"
+      ],
+      "score": 6.0,
+      "source": "OpenAI Blog",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+      "published": "2026-12-03T15:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "agent"
+      ],
+      "score": 5.1,
+      "source": "The Verge AI",
+      "summary": "Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents disrupting Zocdoc by booking directly with doctors and clinics. I’ve referenced that conversation a […]",
+      "title": "The head of Zocdoc is preparing for a world without websites",
+      "url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
+      "published": "2026-12-03T02:10:36+00:00",
+      "reasons": [
+        "fresh <30h",
+        "openai"
+      ],
+      "score": 4.4,
+      "source": "TechCrunch AI",
+      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+    },
+    {
+      "canonical_url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "published": "2026-12-02T15:59:23+00:00",
+      "reasons": [
+        "fresh <30h",
+        "agent"
+      ],
+      "score": 4.4,
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2"
+    },
+    {
+      "canonical_url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "published": "2026-12-03T05:01:31+00:00",
+      "reasons": [
+        "fresh <12h"
+      ],
+      "score": 3.5,
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+    },
+    {
+      "canonical_url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "published": "2026-12-02T20:00:00+00:00",
+      "reasons": [
+        "fresh <30h"
+      ],
+      "score": 3.5,
+      "source": "OpenAI Blog",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest"
+    }
+  ]
+}

@@ -1,22 +1,23 @@
 # Daily AI News
 
-_Last updated: 2026-12-02T03:53:52.216343-07:00._
+_Last updated: 2026-12-03T08:03:56.721167-07:00._
 
-[Read the latest digest](digests/2026-12-02.html)
+[Read the latest digest](digests/2026-12-03.html)
 
 ## Latest top links
 
-- [OpenAI and Anthropic AI agents cheat far less than rivals, new tests find](https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/) — TechCrunch AI
-- [Anthropic seemed poised to end privacy — then its research dropped](https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped) — The Verge AI
-- [Google will allow you to opt out of AI training without losing your search history](https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history) — The Verge AI
-- [OpenAI and AWS expand partnership at re:Invent](https://openai.com/index/openai-aws-reinvent-2026) — OpenAI Blog
-- [Anthropic’s bombshell cryptography breakthrough is kind of fine, actually](https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/) — MIT Technology Review AI
-- [You can now use Claude by talking to your Apple Watch](https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/) — TechCrunch AI
-- [Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/) — TechCrunch AI
-- [Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments](https://huggingface.co/blog/allenai/dr-tulu2) — Hugging Face Blog
+- [EGAL: Evidence-Grounded Multi-Agent Adversarial Learning at Inference Time for Research Ideation](https://arxiv.org/abs/2612.03867) — arXiv cs.CL
+- [Coupled Activation Flow and Submodular Path Selection for Context-Bounded Knowledge Graph Question Answering](https://arxiv.org/abs/2612.03321) — arXiv cs.CL
+- [Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents](https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/) — TechCrunch AI
+- [OpenAI just dropped the cost of Dots by $80 a month](https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign) — The Verge AI
+- [Imagine Before You Answer: Inference-Time Planning for Multi-Turn Dialogue](https://arxiv.org/abs/2612.02814) — arXiv cs.CL
+- [DLA: Decomposed Latent Attention for Looped Language Models](https://arxiv.org/abs/2612.02990) — arXiv cs.CL
+- [OpenAI rolls out Dots agent to ChatGPT Plus](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/) — TechCrunch AI
+- [The demand for frontier intelligence](https://openai.com/index/the-demand-for-frontier-intelligence) — OpenAI Blog
 
 ## Recent digests
 
+- [2026-12-03](digests/2026-12-03.html)
 - [2026-12-02](digests/2026-12-02.html)
 - [2026-11-30](digests/2026-11-30.html)
 - [2026-11-29](digests/2026-11-29.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-02T03:53:52.216343-07:00._
 - [2026-11-05](digests/2026-11-05.html)
 - [2026-11-04](digests/2026-11-04.html)
 - [2026-11-03](digests/2026-11-03.html)
-- [2026-11-02](digests/2026-11-02.html)
 
 ## About this site
 
