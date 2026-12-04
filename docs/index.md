@@ -1,22 +1,23 @@
 # Daily AI News
 
-_Last updated: 2026-12-03T08:03:56.721167-07:00._
+_Last updated: 2026-12-04T13:50:50.508695-07:00._
 
-[Read the latest digest](digests/2026-12-03.html)
+[Read the latest digest](digests/2026-12-04.html)
 
 ## Latest top links
 
-- [EGAL: Evidence-Grounded Multi-Agent Adversarial Learning at Inference Time for Research Ideation](https://arxiv.org/abs/2612.03867) — arXiv cs.CL
-- [Coupled Activation Flow and Submodular Path Selection for Context-Bounded Knowledge Graph Question Answering](https://arxiv.org/abs/2612.03321) — arXiv cs.CL
-- [Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents](https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/) — TechCrunch AI
-- [OpenAI just dropped the cost of Dots by $80 a month](https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign) — The Verge AI
-- [Imagine Before You Answer: Inference-Time Planning for Multi-Turn Dialogue](https://arxiv.org/abs/2612.02814) — arXiv cs.CL
-- [DLA: Decomposed Latent Attention for Looped Language Models](https://arxiv.org/abs/2612.02990) — arXiv cs.CL
-- [OpenAI rolls out Dots agent to ChatGPT Plus](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/) — TechCrunch AI
-- [The demand for frontier intelligence](https://openai.com/index/the-demand-for-frontier-intelligence) — OpenAI Blog
+- [How Much of a Weight-Space Edit's Gain Does an Inference Configuration Recover? A Preregistered Check on Qwen3.5-0.8B](https://arxiv.org/abs/2612.05890) — arXiv cs.CL
+- [KACoBench: Kernel-Algorithm Co-Optimization for Neural Network Inference](https://arxiv.org/abs/2612.05286) — arXiv cs.AI
+- [SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills](https://arxiv.org/abs/2612.04441) — arXiv cs.AI
+- [Enhanced Two-Phase Membership Inference Attacks on Large Language Models](https://arxiv.org/abs/2612.05728) — arXiv cs.CL
+- [Intelligence as a Resource](https://arxiv.org/abs/2612.04545) — arXiv cs.AI
+- [PsyCogSim: Creating and Evaluating Psychiatry Interview Transcript Generation using Cognitive Model based Synthetic Patient Simulation](https://arxiv.org/abs/2612.04775) — arXiv cs.AI
+- [Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) — Anthropic Research
+- [FonBench: A Tone-Aware Benchmark for Fongbe Speech Recognition](https://arxiv.org/abs/2612.04743) — arXiv cs.CL
 
 ## Recent digests
 
+- [2026-12-04](digests/2026-12-04.html)
 - [2026-12-03](digests/2026-12-03.html)
 - [2026-12-02](digests/2026-12-02.html)
 - [2026-11-30](digests/2026-11-30.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-03T08:03:56.721167-07:00._
 - [2026-11-06](digests/2026-11-06.html)
 - [2026-11-05](digests/2026-11-05.html)
 - [2026-11-04](digests/2026-11-04.html)
-- [2026-11-03](digests/2026-11-03.html)
 
 ## About this site
 
