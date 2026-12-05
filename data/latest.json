@@ -1,280 +1,145 @@
 {
-  "digest_date": "2026-12-04",
-  "generated_at": "2026-12-04T13:50:50.508695-07:00",
+  "digest_date": "2026-12-05",
+  "generated_at": "2026-12-05T13:29:51.972312-07:00",
   "items": [
     {
-      "canonical_url": "https://arxiv.org/abs/2612.05890",
-      "published": "2026-12-04T05:00:00+00:00",
+      "canonical_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "published": "2026-12-05T00:00:00+00:00",
       "reasons": [
         "fresh <30h",
-        "gpt",
-        "model",
-        "benchmark",
-        "inference",
-        "training",
-        "research"
-      ],
-      "score": 11.8,
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.05890v1 Announce Type: new Abstract: MIT CSAIL researchers reported in November 2026 that GPT-6 Astra, editing 131,072 weights of the small reasoning model Qwen3.5-0.8B without training, raised its MATH-500 accuracy from 7.9 to 48.1 percent in thinking mode. The authors attribute the gain to repairing reasoning loops. Their evaluation did not report the model with thinking off, which is its default mode. We preregistered and ran that comparison. Both of the authors' thinking-on scores reproduced. Under the model card's non-thinking benchmark configuration, the unedited model reached 43.4 percent, recovering 82 percent of the accur…",
-      "title": "How Much of a Weight-Space Edit's Gain Does an Inference Configuration Recover? A Preregistered Check on Qwen3.5-0.8B",
-      "url": "https://arxiv.org/abs/2612.05890"
-    },
-    {
-      "canonical_url": "https://arxiv.org/abs/2612.05286",
-      "published": "2026-12-04T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "model",
-        "agent",
-        "benchmark",
-        "inference"
-      ],
-      "score": 9.3,
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.05286v1 Announce Type: new Abstract: Neural network inference can be accelerated through kernel--algorithm co-optimization. Algorithms determine what to compute, while kernel implementations determine how efficiently the computation runs. Evaluating LLM agents on this task requires specifying what they can optimize, what information they can use, and what quality their implementations must achieve. We introduce \\textbf{KACoBench}, a benchmark for evaluating kernel--algorithm co-optimization under these conditions. KACoBench comprises 203 cases at three levels: models, modules, and local operations. Each case provides a problem def…",
-      "title": "KACoBench: Kernel-Algorithm Co-Optimization for Neural Network Inference",
-      "url": "https://arxiv.org/abs/2612.05286"
-    },
-    {
-      "canonical_url": "https://arxiv.org/abs/2612.04441",
-      "published": "2026-12-04T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "model",
-        "agent",
-        "training",
-        "machine learning",
-        "enterprise"
-      ],
-      "score": 9.2,
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.04441v1 Announce Type: new Abstract: At Tencent, a large language model (LLM) agent automates training, evaluation, and deployment workflows on an enterprise machine learning (ML) platform. Its skills encode reusable task procedures, which must continually adapt to evolving tools, resources, and user requirements in production. Existing skill optimization methods assume clean task cases, directly actionable feedback, and a fixed evaluation set, none of which production provides. In this paper, we present SkillTide, which manages this platform agent by evolving its skills from production feedback. To address fragmented and unlabele…",
-      "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
-      "url": "https://arxiv.org/abs/2612.04441"
-    },
-    {
-      "canonical_url": "https://arxiv.org/abs/2612.05728",
-      "published": "2026-12-04T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "model",
-        "inference",
-        "training",
-        "research",
-        "privacy"
-      ],
-      "score": 9.2,
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.05728v1 Announce Type: new Abstract: Membership inference attacks (MIAs) on large language models (LLMs) compromise privacy by identifying whether a specific data sample was included in the model's training dataset, exploiting the empirical observation that LLMs remember the data they were trained on. The goal of MIA is to detect a signal during the inference phase that indicates whether the data were memorized. However, existing research doubts that MIA works reliably on LLMs, and if so, it requires a large number of documents. In this work, we address two open questions. First, by proposing ETP-MIA which significantly outperform…",
-      "title": "Enhanced Two-Phase Membership Inference Attacks on Large Language Models",
-      "url": "https://arxiv.org/abs/2612.05728"
-    },
-    {
-      "canonical_url": "https://arxiv.org/abs/2612.04545",
-      "published": "2026-12-04T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "model",
-        "agent",
-        "ai safety",
-        "research"
-      ],
-      "score": 8.4,
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.04545v1 Announce Type: new Abstract: Much research and discourse norms on AI safety, economics, and governance remain heavily influenced by concepts and vocabulary developed over recent decades. Yet this dominant ontology occasionally primes researchers to analogize AI systems as creature or alien-like minds, or alternatively as singular unitary rational agents. While such metaphors can be useful, they often import certain underlying assumptions about the nature of AI systems that distort threat models, economic analysis, and governance prescriptions. In this paper, I unpack K. Eric Drexler's Comprehensive AI Services framework, h…",
-      "title": "Intelligence as a Resource",
-      "url": "https://arxiv.org/abs/2612.04545"
-    },
-    {
-      "canonical_url": "https://arxiv.org/abs/2612.04775",
-      "published": "2026-12-04T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "model",
-        "agent",
-        "training",
-        "research"
-      ],
-      "score": 8.4,
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.04775v1 Announce Type: new Abstract: Large Language Model (LLM) based simulated patients can scale psychiatric interview research and training, but many lack stable psychological mechanisms across turns. We present PsyCogSim, a multi-agent synthetic psychiatric interview system that uses a cognitive behavioral therapy (CBT)-informed cognitive model. The cognitive model guides emotional appraisal, disclosure, avoidance, defensiveness, coping, and interpersonal sensitivity. We generate matched transcripts with and without the cognitive-model (CM) conditioning from identical patient profiles and evaluate them across 11 ordinal dimens…",
-      "title": "PsyCogSim: Creating and Evaluating Psychiatry Interview Transcript Generation using Cognitive Model based Synthetic Patient Simulation",
-      "url": "https://arxiv.org/abs/2612.04775"
-    },
-    {
-      "canonical_url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "published": "2026-12-04T00:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
+        "openai",
         "anthropic",
         "model",
-        "training"
+        "research"
       ],
-      "score": 8.4,
-      "source": "Anthropic Research",
-      "summary": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
-      "title": "Measuring model capabilities for pacing the frontier",
-      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+      "score": 9.4,
+      "source": "Anthropic News",
+      "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
     },
     {
-      "canonical_url": "https://arxiv.org/abs/2612.04743",
-      "published": "2026-12-04T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "model",
-        "benchmark",
-        "training"
-      ],
-      "score": 7.6,
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.04743v1 Announce Type: new Abstract: Fongbe (Fon) now has dozens of public speech recognition checkpoints, but until now there was no shared way to compare them. We present FonBench, an open leaderboard that ranks 87 system configurations from 69 model repositories, spanning nine architecture families, CTC and encoder-decoder decoders, and system combination, on a private test set of 6,382 utterances (13.97 h, 60 speakers) disjoint from the training data in clips, speakers and sentences. Fon writes lexical tone with diacritics, so every system is scored with and without tones. Three findings stand out. (i) There is a 40-point gap:…",
-      "title": "FonBench: A Tone-Aware Benchmark for Fongbe Speech Recognition",
-      "url": "https://arxiv.org/abs/2612.04743"
-    },
-    {
-      "canonical_url": "https://arxiv.org/abs/2612.04768",
-      "published": "2026-12-04T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "model",
-        "agent",
-        "training"
-      ],
-      "score": 7.6,
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.04768v1 Announce Type: new Abstract: Large language model (LLM)-based agents increasingly rely on external tools to solve complex tasks, making accurate tool retrieval from large-scale repositories essential. Existing retrieval methods, however, face two key limitations: the semantic mismatch between user queries and tool documents, and the failure to exploit structural dependencies among tools. We introduce QS-Graph, a training-free framework that addresses both limitations. Query-Shot Augmentation adaptively groups example queries into document-anchored intent prototypes, preserving diverse ways in which a tool may be requested.…",
-      "title": "QS-Graph: Query-Shot Augmentation and Graph Hyperlink Expansion for Large-Scale Tool Retrieval",
-      "url": "https://arxiv.org/abs/2612.04768"
-    },
-    {
-      "canonical_url": "https://arxiv.org/abs/2612.04473",
-      "published": "2026-12-04T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "model",
-        "inference",
-        "training"
-      ],
-      "score": 7.6,
-      "source": "arXiv stat.ML",
-      "summary": "arXiv:2612.04473v1 Announce Type: new Abstract: Tabular foundation models (TFMs) are currently redefining what is possible in tabular learning, by predicting test set labels from test inputs and the training set in one forward pass. They learn to approximate Bayesian inference, but output only the posterior mean of the conditional law $P_{Y\\mid X}$, not the posterior over it. They thus give no credible interval for a functional of $P_{Y\\mid X}$ such as $\\mathbb E[Y|x]$, and cannot split their uncertainty into an epistemic part, which more data would remove, and an aleatoric part, which it would not. We introduce EpICL (Epistemic In-Context L…",
-      "title": "EpICL: Epistemic Tabular Foundation Models for Full Bayesian Inference",
-      "url": "https://arxiv.org/abs/2612.04473"
-    },
-    {
-      "canonical_url": "https://arxiv.org/abs/2612.04985",
-      "published": "2026-12-04T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "model",
-        "agent",
-        "inference"
-      ],
-      "score": 7.6,
-      "source": "arXiv stat.ML",
-      "summary": "arXiv:2612.04985v1 Announce Type: new Abstract: Large language models (LLMs) exhibit increasingly complex reasoning and agentic capabilities, broadening their applicability to diverse real-world tasks. Their increasing model sizes and computational demands of inference make efficient deployment more challenging. Quantization enables efficient deployment by representing model weights and activations at lower numerical precision, but may degrade model quality. Effective quantization therefore requires balancing model quality and resource efficiency for the target hardware and workload. In this survey, we introduce a unified, design-oriented fr…",
-      "title": "A Survey of Large Language Model Quantization: Representation, Optimization, System, Evaluation, Application and Frontier",
-      "url": "https://arxiv.org/abs/2612.04985"
-    },
-    {
-      "canonical_url": "https://arxiv.org/abs/2612.06223",
-      "published": "2026-12-04T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "model",
-        "training",
-        "machine learning",
-        "robotics"
-      ],
-      "score": 7.5,
-      "source": "arXiv stat.ML",
-      "summary": "arXiv:2612.06223v1 Announce Type: cross Abstract: The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interest due to its promise in vision and robotics. However, until now, there has been no systematic study of how JEPA pretraining scales. In this work, we study a video JEPA model, LeVJEPA, and derive its scaling laws for encoders of 5.5M--1.01B parameters pretrained on approximately 170,000 hours of video data. We establish an empirical scaling law for training to convergence, a protocol that reflects th…",
-      "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
-      "url": "https://arxiv.org/abs/2612.06223"
-    },
-    {
-      "canonical_url": "https://openai.com/index/expanding-ai-access-california-government",
-      "published": "2026-12-04T16:00:00+00:00",
+      "canonical_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+      "published": "2026-12-05T20:22:40+00:00",
       "reasons": [
         "fresh <12h",
-        "gpt",
-        "enterprise"
+        "openai",
+        "anthropic",
+        "research",
+        "security"
       ],
-      "score": 6.8,
+      "score": 8.5,
+      "source": "TechCrunch AI",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    },
+    {
+      "canonical_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "published": "2026-12-05T09:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "openai",
+        "anthropic"
+      ],
+      "score": 7.7,
       "source": "OpenAI Blog",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "title": "Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government"
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
     },
     {
-      "canonical_url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-      "published": "2026-12-03T18:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "gemini",
-        "model",
-        "developer"
-      ],
-      "score": 6.8,
-      "source": "The Verge AI",
-      "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer […]",
-      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
-    },
-    {
-      "canonical_url": "https://arxiv.org/abs/2509.15611",
-      "published": "2026-12-04T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "model",
-        "training",
-        "machine learning"
-      ],
-      "score": 6.7,
-      "source": "arXiv stat.ML",
-      "summary": "arXiv:2509.15611v3 Announce Type: replace Abstract: Machine learning algorithms often assume that training samples are independent. When data points are connected by a network, the induced dependency between samples is both a challenge, reducing effective sample size, and an opportunity to improve prediction by leveraging information from network neighbors. Multiple methods taking advantage of this opportunity are available, but many, including graph neural networks, are not easily interpretable, limiting their usefulness for understanding how models make predictions. Others, such as network-assisted linear regression, are interpretable but…",
-      "title": "Interpretable Network-assisted Random Forest+",
-      "url": "https://arxiv.org/abs/2509.15611"
-    },
-    {
-      "canonical_url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger",
-      "published": "2026-12-04T18:52:15+00:00",
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "published": "2026-12-05T19:49:32+00:00",
       "reasons": [
         "fresh <12h",
-        "chip"
+        "openai",
+        "anthropic",
+        "security"
+      ],
+      "score": 7.6,
+      "source": "The Verge AI",
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
+      "published": "2026-12-05T00:14:47+00:00",
+      "reasons": [
+        "fresh <30h",
+        "openai",
+        "model"
+      ],
+      "score": 6.1,
+      "source": "TechCrunch AI",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
+      "published": "2026-12-04T21:02:42+00:00",
+      "reasons": [
+        "fresh <30h",
+        "openai",
+        "research"
       ],
       "score": 5.2,
       "source": "TechCrunch AI",
-      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
     },
     {
-      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization",
-      "published": "2026-12-04T15:47:36+00:00",
-      "reasons": [
-        "fresh <12h",
-        "agent"
-      ],
-      "score": 5.2,
-      "source": "AWS Machine Learning Blog",
-      "summary": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data.",
-      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
-      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/"
-    },
-    {
-      "canonical_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "published": "2026-12-04T15:30:06+00:00",
+      "canonical_url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "published": "2026-12-05T15:00:00+00:00",
       "reasons": [
         "fresh <12h",
         "model"
       ],
-      "score": 5.2,
-      "source": "Hugging Face Blog",
-      "summary": "",
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+      "score": 5.1,
+      "source": "The Verge AI",
+      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
+      "published": "2026-12-04T22:07:35+00:00",
+      "reasons": [
+        "fresh <30h",
+        "chip"
+      ],
+      "score": 4.4,
+      "source": "TechCrunch AI",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "published": "2026-12-04T18:45:03+00:00",
+      "reasons": [
+        "fresh <30h"
+      ],
+      "score": 2.6,
+      "source": "The Verge AI",
+      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]",
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "published": "2026-12-04T13:57:34+00:00",
+      "reasons": [
+        "recent <72h"
+      ],
+      "score": 1.8,
+      "source": "The Verge AI",
+      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted […]",
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
     }
   ]
 }

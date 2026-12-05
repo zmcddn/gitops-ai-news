@@ -1,22 +1,23 @@
 # Daily AI News
 
-_Last updated: 2026-12-04T13:50:50.508695-07:00._
+_Last updated: 2026-12-05T13:29:51.972312-07:00._
 
-[Read the latest digest](digests/2026-12-04.html)
+[Read the latest digest](digests/2026-12-05.html)
 
 ## Latest top links
 
-- [How Much of a Weight-Space Edit's Gain Does an Inference Configuration Recover? A Preregistered Check on Qwen3.5-0.8B](https://arxiv.org/abs/2612.05890) — arXiv cs.CL
-- [KACoBench: Kernel-Algorithm Co-Optimization for Neural Network Inference](https://arxiv.org/abs/2612.05286) — arXiv cs.AI
-- [SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills](https://arxiv.org/abs/2612.04441) — arXiv cs.AI
-- [Enhanced Two-Phase Membership Inference Attacks on Large Language Models](https://arxiv.org/abs/2612.05728) — arXiv cs.CL
-- [Intelligence as a Resource](https://arxiv.org/abs/2612.04545) — arXiv cs.AI
-- [PsyCogSim: Creating and Evaluating Psychiatry Interview Transcript Generation using Cognitive Model based Synthetic Patient Simulation](https://arxiv.org/abs/2612.04775) — arXiv cs.AI
-- [Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) — Anthropic Research
-- [FonBench: A Tone-Aware Benchmark for Fongbe Speech Recognition](https://arxiv.org/abs/2612.04743) — arXiv cs.CL
+- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) — Anthropic News
+- [OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/) — TechCrunch AI
+- [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography) — OpenAI Blog
+- [OpenAI and Anthropic found ‘weaknesses’ in internet cryptography](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography) — The Verge AI
+- [OpenAI’s annualized revenue reportedly hovers at $50B](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/) — TechCrunch AI
+- [OpenAI is restricting its independent evaluators, Apollo Research exec says](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/) — TechCrunch AI
+- [How to train your robot, with Odyssey CEO Oliver Cameron](https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation) — The Verge AI
+- [TSMC adds $100B to Arizona factory because everyone is thirsty for chips](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/) — TechCrunch AI
 
 ## Recent digests
 
+- [2026-12-05](digests/2026-12-05.html)
 - [2026-12-04](digests/2026-12-04.html)
 - [2026-12-03](digests/2026-12-03.html)
 - [2026-12-02](digests/2026-12-02.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-04T13:50:50.508695-07:00._
 - [2026-11-07](digests/2026-11-07.html)
 - [2026-11-06](digests/2026-11-06.html)
 - [2026-11-05](digests/2026-11-05.html)
-- [2026-11-04](digests/2026-11-04.html)
 
 ## About this site
 
