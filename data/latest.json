@@ -1,145 +1,93 @@
 {
-  "digest_date": "2026-12-05",
-  "generated_at": "2026-12-05T13:29:51.972312-07:00",
+  "digest_date": "2026-12-06",
+  "generated_at": "2026-12-06T13:31:07.197947-07:00",
   "items": [
     {
-      "canonical_url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "published": "2026-12-05T00:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "openai",
-        "anthropic",
-        "model",
-        "research"
-      ],
-      "score": 9.4,
-      "source": "Anthropic News",
-      "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
-    },
-    {
-      "canonical_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
-      "published": "2026-12-05T20:22:40+00:00",
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "published": "2026-12-06T19:11:59+00:00",
       "reasons": [
         "fresh <12h",
-        "openai",
-        "anthropic",
-        "research",
-        "security"
-      ],
-      "score": 8.5,
-      "source": "TechCrunch AI",
-      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
-    },
-    {
-      "canonical_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "published": "2026-12-05T09:00:00+00:00",
-      "reasons": [
-        "fresh <12h",
-        "openai",
-        "anthropic"
-      ],
-      "score": 7.7,
-      "source": "OpenAI Blog",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
-    },
-    {
-      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "published": "2026-12-05T19:49:32+00:00",
-      "reasons": [
-        "fresh <12h",
-        "openai",
-        "anthropic",
-        "security"
-      ],
-      "score": 7.6,
-      "source": "The Verge AI",
-      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
-    },
-    {
-      "canonical_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
-      "published": "2026-12-05T00:14:47+00:00",
-      "reasons": [
-        "fresh <30h",
-        "openai",
-        "model"
-      ],
-      "score": 6.1,
-      "source": "TechCrunch AI",
-      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
-    },
-    {
-      "canonical_url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
-      "published": "2026-12-04T21:02:42+00:00",
-      "reasons": [
-        "fresh <30h",
-        "openai",
-        "research"
-      ],
-      "score": 5.2,
-      "source": "TechCrunch AI",
-      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
-    },
-    {
-      "canonical_url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "published": "2026-12-05T15:00:00+00:00",
-      "reasons": [
-        "fresh <12h",
-        "model"
+        "agent"
       ],
       "score": 5.1,
       "source": "The Verge AI",
-      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
-      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]",
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
     },
     {
-      "canonical_url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
-      "published": "2026-12-04T22:07:35+00:00",
+      "canonical_url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+      "published": "2026-12-06T16:32:36+00:00",
+      "reasons": [
+        "fresh <12h",
+        "startup"
+      ],
+      "score": 4.3,
+      "source": "TechCrunch AI",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes",
+      "published": "2026-12-06T20:29:22+00:00",
+      "reasons": [
+        "fresh <12h"
+      ],
+      "score": 3.5,
+      "source": "TechCrunch AI",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "published": "2026-12-06T16:21:15+00:00",
+      "reasons": [
+        "fresh <12h"
+      ],
+      "score": 3.4,
+      "source": "The Verge AI",
+      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]",
+      "title": "YouTube is demonetizing AI music",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "published": "2026-12-05T22:46:47+00:00",
       "reasons": [
         "fresh <30h",
-        "chip"
+        "security"
       ],
-      "score": 4.4,
-      "source": "TechCrunch AI",
-      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+      "score": 3.4,
+      "source": "The Verge AI",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
     },
     {
-      "canonical_url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-      "published": "2026-12-04T18:45:03+00:00",
+      "canonical_url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
+      "published": "2026-12-05T18:51:03+00:00",
       "reasons": [
         "fresh <30h"
       ],
-      "score": 2.6,
-      "source": "The Verge AI",
-      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]",
-      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+      "score": 2.7,
+      "source": "TechCrunch AI",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
     },
     {
-      "canonical_url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "published": "2026-12-04T13:57:34+00:00",
+      "canonical_url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall",
+      "published": "2026-12-05T16:45:11+00:00",
       "reasons": [
-        "recent <72h"
+        "fresh <30h"
       ],
-      "score": 1.8,
-      "source": "The Verge AI",
-      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted […]",
-      "title": "DoorDash systems were hacked using ‘automated AI tools’",
-      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+      "score": 2.7,
+      "source": "TechCrunch AI",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
     }
   ]
 }

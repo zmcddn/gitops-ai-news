@@ -1,22 +1,22 @@
 # Daily AI News
 
-_Last updated: 2026-12-05T13:29:51.972312-07:00._
+_Last updated: 2026-12-06T13:31:07.197947-07:00._
 
-[Read the latest digest](digests/2026-12-05.html)
+[Read the latest digest](digests/2026-12-06.html)
 
 ## Latest top links
 
-- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) — Anthropic News
-- [OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/) — TechCrunch AI
-- [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography) — OpenAI Blog
-- [OpenAI and Anthropic found ‘weaknesses’ in internet cryptography](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography) — The Verge AI
-- [OpenAI’s annualized revenue reportedly hovers at $50B](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/) — TechCrunch AI
-- [OpenAI is restricting its independent evaluators, Apollo Research exec says](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/) — TechCrunch AI
-- [How to train your robot, with Odyssey CEO Oliver Cameron](https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation) — The Verge AI
-- [TSMC adds $100B to Arizona factory because everyone is thirsty for chips](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/) — TechCrunch AI
+- [Apple could build an App Store for AI agents](https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store) — The Verge AI
+- [Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’](https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/) — TechCrunch AI
+- [Attorney General Todd Blanche doesn’t think Nvidia committed any crimes](https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/) — TechCrunch AI
+- [YouTube is demonetizing AI music](https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music) — The Verge AI
+- [Brooklyn art space faces backlash after hosting Palantir holiday party](https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party) — The Verge AI
+- [YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/) — TechCrunch AI
+- [Jensen Huang does not recall](https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/) — TechCrunch AI
 
 ## Recent digests
 
+- [2026-12-06](digests/2026-12-06.html)
 - [2026-12-05](digests/2026-12-05.html)
 - [2026-12-04](digests/2026-12-04.html)
 - [2026-12-03](digests/2026-12-03.html)
@@ -46,7 +46,6 @@ _Last updated: 2026-12-05T13:29:51.972312-07:00._
 - [2026-11-08](digests/2026-11-08.html)
 - [2026-11-07](digests/2026-11-07.html)
 - [2026-11-06](digests/2026-11-06.html)
-- [2026-11-05](digests/2026-11-05.html)
 
 ## About this site
 
