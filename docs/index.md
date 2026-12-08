@@ -1,21 +1,23 @@
 # Daily AI News
 
-_Last updated: 2026-12-06T13:31:07.197947-07:00._
+_Last updated: 2026-12-07T18:59:52.166525-07:00._
 
-[Read the latest digest](digests/2026-12-06.html)
+[Read the latest digest](digests/2026-12-07.html)
 
 ## Latest top links
 
-- [Apple could build an App Store for AI agents](https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store) — The Verge AI
-- [Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’](https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/) — TechCrunch AI
-- [Attorney General Todd Blanche doesn’t think Nvidia committed any crimes](https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/) — TechCrunch AI
-- [YouTube is demonetizing AI music](https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music) — The Verge AI
-- [Brooklyn art space faces backlash after hosting Palantir holiday party](https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party) — The Verge AI
-- [YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/) — TechCrunch AI
-- [Jensen Huang does not recall](https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/) — TechCrunch AI
+- [Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X](https://arxiv.org/abs/2612.07862) — arXiv cs.CL
+- [Build a governed generative AI inference solution on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/) — AWS Machine Learning Blog
+- [Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/) — AWS Machine Learning Blog
+- [TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift](https://arxiv.org/abs/2612.06351) — arXiv cs.AI
+- [RednoteMT:Technical Report](https://arxiv.org/abs/2612.06874) — arXiv cs.CL
+- [Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality](https://arxiv.org/abs/2612.07921) — arXiv cs.CL
+- [FAR-1: a robotics-native omni-model](https://arxiv.org/abs/2612.06623) — arXiv cs.CL
+- [Optimize biomedical database agents on AgentCore with reinforcement learning](https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/) — AWS Machine Learning Blog
 
 ## Recent digests
 
+- [2026-12-07](digests/2026-12-07.html)
 - [2026-12-06](digests/2026-12-06.html)
 - [2026-12-05](digests/2026-12-05.html)
 - [2026-12-04](digests/2026-12-04.html)
@@ -45,7 +47,6 @@ _Last updated: 2026-12-06T13:31:07.197947-07:00._
 - [2026-11-09](digests/2026-11-09.html)
 - [2026-11-08](digests/2026-11-08.html)
 - [2026-11-07](digests/2026-11-07.html)
-- [2026-11-06](digests/2026-11-06.html)
 
 ## About this site
 
