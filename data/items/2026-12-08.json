@@ -1,0 +1,279 @@
+{
+  "digest_date": "2026-12-08",
+  "generated_at": "2026-12-08T16:33:16.597620-07:00",
+  "items": [
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.08248",
+      "published": "2026-12-08T05:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "model",
+        "agent",
+        "benchmark",
+        "training",
+        "multimodal",
+        "research"
+      ],
+      "score": 10.9,
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.08248v1 Announce Type: new Abstract: Because household surveys cover Africa sparsely, researchers have started using satellites, language models, and web agents to estimate local health and living conditions. Yet a model can perform well on held-out locations without measuring local conditions: it might extrapolate from regional geography, fetch web pages published after the survey, or recite memorized training data. To separate these possibilities across 68,603 wealth clusters and 44,137 malaria raster cell-years, we develop a benchmark comparing five predictor families: direct language models (with and without reasoning), live w…",
+      "title": "What Do Language Models and Web Agents Reconstruct About Health and Living Conditions? Temporal Provenance and Multimodal Mapping in Africa",
+      "url": "https://arxiv.org/abs/2612.08248"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "published": "2026-12-08T21:31:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "anthropic",
+        "claude",
+        "model",
+        "research",
+        "security"
+      ],
+      "score": 10.1,
+      "source": "The Verge AI",
+      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research […]",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents",
+      "published": "2026-12-08T11:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "agent",
+        "inference",
+        "chip",
+        "research",
+        "startup"
+      ],
+      "score": 9.4,
+      "source": "TechCrunch AI",
+      "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
+    },
+    {
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock",
+      "published": "2026-12-07T16:10:22+00:00",
+      "reasons": [
+        "recent <72h",
+        "openai",
+        "claude",
+        "model",
+        "inference"
+      ],
+      "score": 8.7,
+      "source": "AWS Machine Learning Blog",
+      "summary": "Platform and IT teams rolling out Claude, OpenAI, and open-weight models on Amazon Bedrock rebuild sign-in, model and Region policy, and usage tracking for every client. This post deploys a governed inference sample so supported clients share one sign-in, one IAM policy, and optional per-user quotas, enforced in IAM and AWS STS.",
+      "title": "Build a governed generative AI inference solution on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
+      "published": "2026-12-08T23:06:51+00:00",
+      "reasons": [
+        "fresh <12h",
+        "model",
+        "agent",
+        "regulation"
+      ],
+      "score": 8.6,
+      "source": "TechCrunch AI",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+    },
+    {
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development",
+      "published": "2026-12-08T19:52:51+00:00",
+      "reasons": [
+        "fresh <12h",
+        "anthropic",
+        "claude",
+        "model"
+      ],
+      "score": 8.6,
+      "source": "AWS Machine Learning Blog",
+      "summary": "CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock. Learn the practices their engineering teams used to bring AI into real work, and where the approach did not fit.",
+      "title": "How CentralSquare builds and tests software with AI-driven development",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/"
+    },
+    {
+      "canonical_url": "https://openai.com/index/millennium-expands-openai-access",
+      "published": "2026-12-08T05:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "openai",
+        "gpt",
+        "model"
+      ],
+      "score": 8.6,
+      "source": "OpenAI Blog",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.08965",
+      "published": "2026-12-08T05:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "gpt",
+        "claude",
+        "model",
+        "research"
+      ],
+      "score": 8.4,
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.08965v1 Announce Type: new Abstract: The bibliography of a policy brief gives readers a starting point for checking its claims. How do large language models choose which sources to include? We traced 80 briefs written by GPT-5.5 and Claude Opus 4.8 on 20 tasks from the European Commission's Joint Research Centre. On the same task, the two systems' bibliographies shared, on average, only 4.6% of the sources that either cited. For an individual brief, the share of references that we could match from the professional document on the same task averaged 13.3% for GPT-5.5 and 14.2% for Claude. We then asked six models to choose five sou…",
+      "title": "Large language models cite what they can find and read",
+      "url": "https://arxiv.org/abs/2612.08965"
+    },
+    {
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore",
+      "published": "2026-12-07T16:16:39+00:00",
+      "reasons": [
+        "recent <72h",
+        "model",
+        "agent",
+        "mcp",
+        "enterprise"
+      ],
+      "score": 7.8,
+      "source": "AWS Machine Learning Blog",
+      "summary": "Nasuni built AI Activate to give AI agents governed, permission-aware access to petabytes of enterprise file data. It uses Amazon Bedrock AgentCore to host Model Context Protocol (MCP) servers that enforce each file's existing permissions before results are returned, with no data duplication and no new governance model.",
+      "title": "Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption",
+      "published": "2026-12-08T19:45:07+00:00",
+      "reasons": [
+        "fresh <12h",
+        "anthropic",
+        "claude",
+        "research"
+      ],
+      "score": 7.7,
+      "source": "TechCrunch AI",
+      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.08622",
+      "published": "2026-12-08T05:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "model",
+        "inference",
+        "training"
+      ],
+      "score": 7.6,
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.08622v1 Announce Type: new Abstract: Long-context inference with large language models (LLMs) incurs substantial latency and memory costs. Attention-based prompt compression offers a training-free solution by retaining tokens with high attention scores. However, it implicitly assumes that attention scores faithfully reflect token importance. Through controlled experiments, we identify two failure modes that violate this assumption. First, attention scores are strongly biased toward tokens favored by position or local structure. Second, tokens in the same phrase are not treated equally, which causes phrase fragmentation. Further an…",
+      "title": "DAPC: Efficient Prompt Compression with Debiased Attention for Long-Context Transformer Inference",
+      "url": "https://arxiv.org/abs/2612.08622"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.09352",
+      "published": "2026-12-08T05:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "model",
+        "agent",
+        "training"
+      ],
+      "score": 7.6,
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.09352v1 Announce Type: new Abstract: Skills allow large language model (LLM) agents to reuse experience across related tasks. However, the same skill may help one model but harm another, so skill utility depends on the model that follows it. Generating or revising a skill should therefore use that model's behavior. We formulate this process as generalized Bayesian updating. Supervised fine tuning (SFT) defines a prior over plausible candidates, while paired executions provide behavioral evidence about their effects on the recorded source task. Based on this formulation, we propose Bayesian-Skill (B-Skill), a method that trains an…",
+      "title": "B-Skill: Training an LLM to Generate Agent Skills Through Bayesian Updating",
+      "url": "https://arxiv.org/abs/2612.09352"
+    },
+    {
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning",
+      "published": "2026-12-07T16:15:32+00:00",
+      "reasons": [
+        "recent <72h",
+        "model",
+        "agent",
+        "mcp"
+      ],
+      "score": 7.0,
+      "source": "AWS Machine Learning Blog",
+      "summary": "AWS and Phylo used Amazon Bedrock AgentCore and the AgentCore RL Toolkit to train two biomedical database agents with reinforcement learning, then exposed them as MCP tools for frontier agents. Reinforcement learning raised accuracy from 47.8% to 73.2%, and delegating database tasks cut frontier-model token usage by 75%.",
+      "title": "Optimize biomedical database agents on AgentCore with reinforcement learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work",
+      "published": "2026-12-08T15:01:22+00:00",
+      "reasons": [
+        "fresh <12h",
+        "openai",
+        "training"
+      ],
+      "score": 6.9,
+      "source": "TechCrunch AI",
+      "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+      "published": "2026-12-08T17:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "gemini",
+        "model"
+      ],
+      "score": 6.8,
+      "source": "The Verge AI",
+      "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One […]",
+      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+      "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
+    },
+    {
+      "canonical_url": "https://openai.com/index/vulnerability-response-with-ai",
+      "published": "2026-12-08T18:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "openai"
+      ],
+      "score": 6.0,
+      "source": "OpenAI Blog",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "published": "2026-12-07T18:26:12+00:00",
+      "reasons": [
+        "fresh <30h",
+        "openai",
+        "agent"
+      ],
+      "score": 6.0,
+      "source": "The Verge AI",
+      "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, […]",
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+    },
+    {
+      "canonical_url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+      "published": "2026-12-08T17:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "model"
+      ],
+      "score": 5.7,
+      "source": "Google AI Blog",
+      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+    }
+  ]
+}

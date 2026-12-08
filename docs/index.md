@@ -1,22 +1,23 @@
 # Daily AI News
 
-_Last updated: 2026-12-07T18:59:52.166525-07:00._
+_Last updated: 2026-12-08T16:33:16.597620-07:00._
 
-[Read the latest digest](digests/2026-12-07.html)
+[Read the latest digest](digests/2026-12-08.html)
 
 ## Latest top links
 
-- [Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X](https://arxiv.org/abs/2612.07862) — arXiv cs.CL
+- [What Do Language Models and Web Agents Reconstruct About Health and Living Conditions? Temporal Provenance and Multimodal Mapping in Africa](https://arxiv.org/abs/2612.08248) — arXiv cs.CL
+- [Anthropic blocks Claude from cybersecurity research that could crack encryption](https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research) — The Verge AI
+- [Inco AI wants to speed up AI inference using, you guessed it, AI agents](https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/) — TechCrunch AI
 - [Build a governed generative AI inference solution on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/) — AWS Machine Learning Blog
-- [Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/) — AWS Machine Learning Blog
-- [TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift](https://arxiv.org/abs/2612.06351) — arXiv cs.AI
-- [RednoteMT:Technical Report](https://arxiv.org/abs/2612.06874) — arXiv cs.CL
-- [Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality](https://arxiv.org/abs/2612.07921) — arXiv cs.CL
-- [FAR-1: a robotics-native omni-model](https://arxiv.org/abs/2612.06623) — arXiv cs.CL
-- [Optimize biomedical database agents on AgentCore with reinforcement learning](https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/) — AWS Machine Learning Blog
+- [Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/) — TechCrunch AI
+- [How CentralSquare builds and tests software with AI-driven development](https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/) — AWS Machine Learning Blog
+- [Millennium expands access to OpenAI models and expertise](https://openai.com/index/millennium-expands-openai-access) — OpenAI Blog
+- [Large language models cite what they can find and read](https://arxiv.org/abs/2612.08965) — arXiv cs.CL
 
 ## Recent digests
 
+- [2026-12-08](digests/2026-12-08.html)
 - [2026-12-07](digests/2026-12-07.html)
 - [2026-12-06](digests/2026-12-06.html)
 - [2026-12-05](digests/2026-12-05.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-07T18:59:52.166525-07:00._
 - [2026-11-10](digests/2026-11-10.html)
 - [2026-11-09](digests/2026-11-09.html)
 - [2026-11-08](digests/2026-11-08.html)
-- [2026-11-07](digests/2026-11-07.html)
 
 ## About this site
 
