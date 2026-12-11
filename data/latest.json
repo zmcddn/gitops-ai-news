@@ -1,273 +1,254 @@
 {
-  "digest_date": "2026-12-09",
-  "generated_at": "2026-12-09T20:01:08.391897-07:00",
+  "digest_date": "2026-12-10",
+  "generated_at": "2026-12-10T22:52:54.465902-07:00",
   "items": [
     {
-      "canonical_url": "https://arxiv.org/abs/2612.11826",
-      "published": "2026-12-09T05:00:00+00:00",
+      "canonical_url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "published": "2026-12-10T21:59:56+00:00",
+      "reasons": [
+        "fresh <12h",
+        "gemini",
+        "gpt",
+        "claude"
+      ],
+      "score": 8.5,
+      "source": "The Verge AI",
+      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]",
+      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+    },
+    {
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer",
+      "published": "2026-12-10T17:09:29+00:00",
       "reasons": [
         "fresh <30h",
         "model",
         "agent",
-        "ai safety",
-        "mcp"
+        "training"
       ],
-      "score": 9.3,
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.11826v1 Announce Type: new Abstract: Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Model Context Protocol (MCP) workflows under the assumption that scaling parameters or test-time compute achieves deterministic AI safety. In this working preprint, we report preliminary empirical results testing that assumption across 11 suites (3,829 test cases) of the Berkeley Function Calling Leaderboard (BFCL V4), comparing our local CPU execution of YPipe against officially published BFCL V4 leaderboard scores of 109 external models (not re-run by us). First, publish…",
-      "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
-      "url": "https://arxiv.org/abs/2612.11826"
+      "score": 7.8,
+      "source": "AWS Machine Learning Blog",
+      "summary": "Amazon SageMaker AI optimizer is an agent-guided experience that takes you from a task description to training-ready data. This post walks through the data preparation stage: generating synthetic labeled data, scoring its quality, labeling with confidence, deduplicating and formatting, then fine-tuning a small model to test the dataset.",
+      "title": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
+      "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/"
     },
     {
       "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
       "published": "2026-12-09T22:30:00+00:00",
       "reasons": [
-        "fresh <12h",
+        "recent <72h",
         "gemini",
         "agent",
         "chip"
       ],
-      "score": 9.1,
+      "score": 7.5,
       "source": "Google AI Blog",
       "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
       "title": "Try your Google AI Ultra plan in eligible coding agents",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
     },
     {
-      "canonical_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "published": "2026-12-09T16:00:00+00:00",
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore",
+      "published": "2026-12-10T19:11:01+00:00",
       "reasons": [
         "fresh <12h",
+        "model",
+        "agent"
+      ],
+      "score": 6.9,
+      "source": "AWS Machine Learning Blog",
+      "summary": "Continuous insights is a new capability in Amazon Bedrock AgentCore that tracks recurring agent failures over time. Starting from your first evaluated sessions, it groups failures into named insights with stable IDs, so you can see which problems recur and whether a prompt, tool, or model change fixed them.",
+      "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/"
+    },
+    {
+      "canonical_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "published": "2026-12-10T08:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
         "openai",
-        "agent",
-        "research"
+        "gpt"
       ],
-      "score": 8.5,
+      "score": 6.9,
       "source": "OpenAI Blog",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
     },
     {
-      "canonical_url": "https://arxiv.org/abs/2612.11762",
-      "published": "2026-12-09T05:00:00+00:00",
+      "canonical_url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "published": "2026-12-10T19:29:32+00:00",
       "reasons": [
-        "fresh <30h",
-        "model",
-        "benchmark",
-        "inference",
-        "research"
+        "fresh <12h",
+        "gemini",
+        "model"
       ],
-      "score": 8.4,
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.11762v1 Announce Type: cross Abstract: Modern streaming AI systems used for live operation are often constrained at the data ingestion layer even before arriving at the inference layer where the computational research community has devoted substantially more attention to model-serving optimizations. We aim to address the data movement and write-path bottlenecks that determine whether the time-relevant data reaches the inference acceleration stage with sufficient throughput and determinism to be used in real-time decision support situations. We present performance results from benchmark tests of an Intelligent Memory Fabric that su…",
-      "title": "Accelerating Streaming Data for AI with an Intelligent Memory Fabric",
-      "url": "https://arxiv.org/abs/2612.11762"
-    },
-    {
-      "canonical_url": "https://arxiv.org/abs/2612.12130",
-      "published": "2026-12-09T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "model",
-        "benchmark",
-        "training",
-        "developer"
-      ],
-      "score": 8.4,
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.12130v1 Announce Type: new Abstract: MedGemma 2 is a medically post-trained version of Gemma 4 with an unchanged architecture. Its developer reports an 8.3-point MedQA gain over Gemma 4, and its model card names MedQA, MedMCQA and PubMedQA among its training data. We audited MedGemma 2 against its own base model, which shares its architecture, tokenizer and chat template, with hypotheses specified before the main experiments. We tested the 4B models on six multiple-choice benchmarks, three named in the card's training-data list and three not, with thinking on and off, under the card's sampling settings and greedy decoding. We asse…",
-      "title": "How robust are MedGemma 2's medical gains? An independent, contamination-aware audit against its own base model",
-      "url": "https://arxiv.org/abs/2612.12130"
+      "score": 6.8,
+      "source": "The Verge AI",
+      "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new […]",
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
     },
     {
       "canonical_url": "https://openai.com/index/violence-interventions-in-chatgpt",
       "published": "2026-12-09T18:00:00+00:00",
       "reasons": [
-        "fresh <12h",
+        "recent <72h",
         "openai",
         "gpt"
       ],
-      "score": 7.7,
+      "score": 6.1,
       "source": "OpenAI Blog",
       "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
       "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
       "url": "https://openai.com/index/violence-interventions-in-chatgpt"
     },
     {
-      "canonical_url": "https://arxiv.org/abs/2612.11771",
-      "published": "2026-12-09T05:00:00+00:00",
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore",
+      "published": "2026-12-10T22:29:27+00:00",
       "reasons": [
-        "fresh <30h",
-        "gpt",
-        "model",
-        "agent"
-      ],
-      "score": 7.6,
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.11771v1 Announce Type: new Abstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where it gets stuck. An LLM agent infers the design semantics from the RTL code and decomposes this proof gap into auxiliary properties. These auxiliaries guide the search of IC3 so that it makes progress again. In our experiments, CLAD formally proves all 66 properties of two RISC-V processors that the IC3 engine of the state-of-the-art model checker rIC3 cannot prove within 5 hours. With proof reuse across properties, CLAD proves all 37 PicoRV32 properties with either GPT…",
-      "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
-      "url": "https://arxiv.org/abs/2612.11771"
-    },
-    {
-      "canonical_url": "https://arxiv.org/abs/2612.11870",
-      "published": "2026-12-09T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "model",
+        "fresh <12h",
         "agent",
-        "benchmark"
+        "security"
       ],
-      "score": 7.6,
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.11870v1 Announce Type: new Abstract: Generalist language models are increasingly proposed as controllers for embodied agents, but their ability to pilot unmanned aerial vehicles (UAVs) on long-horizon, partially observed missions remains unclear. We introduce AeroLab, a frozen, latency-aware benchmark spanning bridge inspection, powerline inspection, industrial indoor navigation, and disaster response. Classical, learned, and language-model policies share a shaped-velocity interface above a conventional flight controller, with held-out mission splits and sensor-distribution shifts. Under a locked 130-run protocol, a persistent-map…",
-      "title": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
-      "url": "https://arxiv.org/abs/2612.11870"
+      "score": 6.0,
+      "source": "AWS Machine Learning Blog",
+      "summary": "Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language. This post walks through how Jamf built, migrated, and scaled it using Amazon Bedrock, Strands Agents SDK, and Amazon Bedrock AgentCore, with the multi-tenant security and observability behind it.",
+      "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/"
     },
     {
-      "canonical_url": "https://arxiv.org/abs/2612.12131",
-      "published": "2026-12-09T05:00:00+00:00",
+      "canonical_url": "https://openai.com/policies/au-privacy-information",
+      "published": "2026-12-10T12:00:00+00:00",
       "reasons": [
         "fresh <30h",
-        "model",
-        "agent",
-        "benchmark"
+        "openai",
+        "privacy"
       ],
-      "score": 7.6,
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.12131v1 Announce Type: new Abstract: Voice-agent benchmarks now repeat trials and check tool calls, but few combine repeated live calls, exact checks of the values an agent writes, and perturbations placed consistently across systems. On a production phone line a model that completes a call four times in five is not usable, and the values it writes through its tools matter as much as what it says. Cekura Bench covers 82 scenarios in two workflows, clinic scheduling and a compliance-heavy Medicare intake line. Each is a live multi-turn audio call against an agent whose tools are mock backends, so the arguments it passes are graded…",
-      "title": "Cekura Bench: Benchmarking Realtime Voice Agents Under Cue-Anchored Perturbations",
-      "url": "https://arxiv.org/abs/2612.12131"
-    },
-    {
-      "canonical_url": "https://arxiv.org/abs/2612.12439",
-      "published": "2026-12-09T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "model",
-        "agent",
-        "inference"
-      ],
-      "score": 7.6,
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.12439v1 Announce Type: new Abstract: Constrained by memory, Internet of Things (IoT) edge hubs and smart home gateways typically host a single 2B-4B small language model (SLM) process for both interactive queries and background memory maintenance. This setting faces three bottlenecks: compact models drop details and conflate permanent rules with temporary exceptions during free-form rewriting; cold utterances waste scarce idle compute while unguarded misclassifications corrupt downstream answers; and lightweight inference engines cannot be interrupted mid-prefill, causing background tasks to block bursty foreground queries. We pre…",
-      "title": "GuardMem: A Risk-Aware Gated Long-Term Memory System for IoT Edge Agents",
-      "url": "https://arxiv.org/abs/2612.12439"
-    },
-    {
-      "canonical_url": "https://arxiv.org/abs/2612.12317",
-      "published": "2026-12-09T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "model",
-        "agent",
-        "benchmark"
-      ],
-      "score": 7.6,
-      "source": "arXiv stat.ML",
-      "summary": "arXiv:2612.12317v1 Announce Type: cross Abstract: Agents that fit models to simulated quantum experiments give error bars that miss far more often than claimed, and the standard conformal fix restores the average while hiding large gaps between groups. We show this on QLB-mini, a single-qubit system-identification task in the style of Quantum Lab Bench. It is our own re-implementation, not the original benchmark. An agent sees noisy counts and predicts outcome probabilities, each with a 90% interval, at 12 held-out settings. Its own intervals cover 0.569 of the true values in-distribution and 0.163 on a harder card family. Split conformal ca…",
-      "title": "Calibrated uncertainty for AI agents on a re-implemented qubit system-identification benchmark: a conformal study",
-      "url": "https://arxiv.org/abs/2612.12317"
-    },
-    {
-      "canonical_url": "https://arxiv.org/abs/2606.30625",
-      "published": "2026-12-09T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "model",
-        "inference",
-        "training"
-      ],
-      "score": 7.6,
-      "source": "arXiv stat.ML",
-      "summary": "arXiv:2606.30625v2 Announce Type: replace Abstract: In both training and inference, output vectors of contrastive embedding models are typically compared by cosine similarity, effectively ignoring their magnitudes. Yet empirical studies reveal that these \"discarded\" norms correlate with properties such as concept specificity and uncertainty. In this work, we develop a theoretical framework to explain this phenomenon through optimization dynamics. We derive an analytic formula relating equilibrium embedding norms to the variability and radial drift of training updates, which explains how concepts with different semantic properties can behave…",
-      "title": "Optimization Dynamics Imprint Semantic Specificity in Contrastive Embedding Norms",
-      "url": "https://arxiv.org/abs/2606.30625"
+      "score": 6.0,
+      "source": "OpenAI Blog",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information"
     },
     {
       "canonical_url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues",
       "published": "2026-12-09T19:00:00+00:00",
       "reasons": [
-        "fresh <12h",
+        "recent <72h",
         "anthropic",
         "claude"
       ],
-      "score": 6.9,
+      "score": 5.3,
       "source": "TechCrunch AI",
       "summary": "Anthropic is also releasing a curated page of public artifacts.",
       "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
       "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
     },
     {
-      "canonical_url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us",
-      "published": "2026-12-09T17:47:47+00:00",
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs",
+      "published": "2026-12-10T21:29:28+00:00",
       "reasons": [
         "fresh <12h",
-        "gemini",
-        "gpt"
+        "agent"
       ],
-      "score": 6.9,
+      "score": 5.2,
+      "source": "AWS Machine Learning Blog",
+      "summary": "Learn how to build a conversational voice agent on WebRTC with Amazon IVS Real-Time Streaming and Amazon Nova 2.5 Sonic. A headless Linux Go service joins an Amazon IVS stage, receives browser audio over WebRTC, and connects to Nova 2.5 Sonic through Amazon Bedrock to deliver low-latency, real-time conversations.",
+      "title": "Build conversational voice agents on WebRTC with Amazon IVS",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion",
+      "published": "2026-12-10T21:20:03+00:00",
+      "reasons": [
+        "fresh <12h",
+        "chip"
+      ],
+      "score": 5.2,
       "source": "TechCrunch AI",
-      "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
-      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
+      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills",
+      "published": "2026-12-10T18:49:39+00:00",
+      "reasons": [
+        "fresh <12h",
+        "gemini"
+      ],
+      "score": 5.2,
+      "source": "TechCrunch AI",
+      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+    },
+    {
+      "canonical_url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "published": "2026-12-10T15:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "openai"
+      ],
+      "score": 5.2,
+      "source": "OpenAI Blog",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing"
     },
     {
       "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
       "published": "2026-12-09T23:19:04+00:00",
       "reasons": [
-        "fresh <12h",
+        "recent <72h",
         "openai",
         "gpt"
       ],
-      "score": 6.8,
+      "score": 5.2,
       "source": "The Verge AI",
       "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The […]",
       "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
     },
     {
-      "canonical_url": "https://arxiv.org/abs/2612.11774",
-      "published": "2026-12-09T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "model",
-        "agent",
-        "research"
-      ],
-      "score": 6.7,
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.11774v1 Announce Type: new Abstract: When digitizing historical sources with Large Language Models, researchers usually let the model process a page in one request. But does performance improve if the model checks its output against the page? I introduce Mabillon, an open-source agent that zooms in on uncertain areas of each page and checks its output before going on to the next. On 120 printed pages from six sources including gazettes and city directories, it is compared with one call of the same model for six models, with the image and schema unchanged and the prompt differing only in the loop instructions. Two of the 12 compari…",
-      "title": "Agents in the Archive: Does an Agentic Loop Improve LLM Transcription and Extraction of Historical Print?",
-      "url": "https://arxiv.org/abs/2612.11774"
-    },
-    {
-      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200",
-      "published": "2026-12-08T21:36:23+00:00",
-      "reasons": [
-        "fresh <30h",
-        "model",
-        "inference"
-      ],
-      "score": 6.1,
-      "source": "AWS Machine Learning Blog",
-      "summary": "World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the performance gap migrating real-time world model inference from NVIDIA H100 to NVIDIA B200 on Amazon EC2 P6-B200 instances, improving the Blackwell speedup over Hopper from 1.6x to 2.1x.",
-      "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
-      "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/"
-    },
-    {
-      "canonical_url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil",
-      "published": "2026-12-09T22:26:39+00:00",
+      "canonical_url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "published": "2026-12-10T21:28:16+00:00",
       "reasons": [
         "fresh <12h",
-        "agent",
-        "startup"
+        "chip"
       ],
-      "score": 6.0,
+      "score": 5.1,
+      "source": "The Verge AI",
+      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had […]",
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support",
+      "published": "2026-12-10T16:39:55+00:00",
+      "reasons": [
+        "fresh <30h",
+        "agent"
+      ],
+      "score": 4.4,
       "source": "TechCrunch AI",
-      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-      "title": "Former product chief at X launches trust infrastructure startup called Foil",
-      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/"
+      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
+    },
+    {
+      "canonical_url": "https://www.anthropic.com/news/risk-report-updates",
+      "published": "2026-12-10T00:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "research"
+      ],
+      "score": 4.3,
+      "source": "Anthropic News",
+      "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "url": "https://www.anthropic.com/news/risk-report-updates"
     }
   ]
 }

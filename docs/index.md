@@ -1,22 +1,23 @@
 # Daily AI News
 
-_Last updated: 2026-12-09T20:01:08.391897-07:00._
+_Last updated: 2026-12-10T22:52:54.465902-07:00._
 
-[Read the latest digest](digests/2026-12-09.html)
+[Read the latest digest](digests/2026-12-10.html)
 
 ## Latest top links
 
-- [Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails](https://arxiv.org/abs/2612.11826) — arXiv cs.AI
+- [The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude](https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants) — The Verge AI
+- [Accelerate data preparation with the Amazon SageMaker AI optimizer](https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/) — AWS Machine Learning Blog
 - [Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/) — Google AI Blog
-- [How Mazda and OpenAI are rethinking automotive design with Astra](https://openai.com/index/mazda-openai-automotive-design-astra) — OpenAI Blog
-- [Accelerating Streaming Data for AI with an Intelligent Memory Fabric](https://arxiv.org/abs/2612.11762) — arXiv cs.AI
-- [How robust are MedGemma 2's medical gains? An independent, contamination-aware audit against its own base model](https://arxiv.org/abs/2612.12130) — arXiv cs.CL
+- [Track agent failures with continuous insights in Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/) — AWS Machine Learning Blog
+- [Reconstructing molecular structures with AI](https://openai.com/index/reconstructing-molecular-structures-with-ai) — OpenAI Blog
+- [Google’s new Gemini transcription models are built right into the app](https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model) — The Verge AI
 - [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](https://openai.com/index/violence-interventions-in-chatgpt) — OpenAI Blog
-- [Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking](https://arxiv.org/abs/2612.11771) — arXiv cs.AI
-- [Can Large Language Models Pilot UAVs? A Capability-Boundary Study](https://arxiv.org/abs/2612.11870) — arXiv cs.AI
+- [How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/) — AWS Machine Learning Blog
 
 ## Recent digests
 
+- [2026-12-10](digests/2026-12-10.html)
 - [2026-12-09](digests/2026-12-09.html)
 - [2026-12-08](digests/2026-12-08.html)
 - [2026-12-07](digests/2026-12-07.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-09T20:01:08.391897-07:00._
 - [2026-11-12](digests/2026-11-12.html)
 - [2026-11-11](digests/2026-11-11.html)
 - [2026-11-10](digests/2026-11-10.html)
-- [2026-11-09](digests/2026-11-09.html)
 
 ## About this site
 
