@@ -1,22 +1,23 @@
 # Daily AI News
 
-_Last updated: 2026-12-10T22:52:54.465902-07:00._
+_Last updated: 2026-12-11T22:52:30.171270-07:00._
 
-[Read the latest digest](digests/2026-12-10.html)
+[Read the latest digest](digests/2026-12-11.html)
 
 ## Latest top links
 
+- [Introducing Claude Managed Agents for Amazon Bedrock (preview)](https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/) — AWS Machine Learning Blog
+- [OpenAI says GPT-6.3 Astra now natively understands video and audio](https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra) — The Verge AI
+- [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) — OpenAI Blog
 - [The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude](https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants) — The Verge AI
-- [Accelerate data preparation with the Amazon SageMaker AI optimizer](https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/) — AWS Machine Learning Blog
-- [Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/) — Google AI Blog
 - [Track agent failures with continuous insights in Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/) — AWS Machine Learning Blog
-- [Reconstructing molecular structures with AI](https://openai.com/index/reconstructing-molecular-structures-with-ai) — OpenAI Blog
-- [Google’s new Gemini transcription models are built right into the app](https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model) — The Verge AI
-- [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](https://openai.com/index/violence-interventions-in-chatgpt) — OpenAI Blog
-- [How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/) — AWS Machine Learning Blog
+- [Zoox co-founder’s newest project is a shape-shifting delivery robot](https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/) — TechCrunch AI
+- [AI agent Instinct rolls out its own app ahead of WhatsApp removal](https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/) — TechCrunch AI
+- [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security) — OpenAI Blog
 
 ## Recent digests
 
+- [2026-12-11](digests/2026-12-11.html)
 - [2026-12-10](digests/2026-12-10.html)
 - [2026-12-09](digests/2026-12-09.html)
 - [2026-12-08](digests/2026-12-08.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-10T22:52:54.465902-07:00._
 - [2026-11-13](digests/2026-11-13.html)
 - [2026-11-12](digests/2026-11-12.html)
 - [2026-11-11](digests/2026-11-11.html)
-- [2026-11-10](digests/2026-11-10.html)
 
 ## About this site
 
