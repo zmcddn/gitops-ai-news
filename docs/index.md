@@ -1,22 +1,23 @@
 # Daily AI News
 
-_Last updated: 2026-12-11T22:52:30.171270-07:00._
+_Last updated: 2026-12-12T21:26:19.652521-07:00._
 
-[Read the latest digest](digests/2026-12-11.html)
+[Read the latest digest](digests/2026-12-12.html)
 
 ## Latest top links
 
-- [Introducing Claude Managed Agents for Amazon Bedrock (preview)](https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/) — AWS Machine Learning Blog
+- [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/) — TechCrunch AI
+- [Researchers derailed AI cyberattacks with video games](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games) — The Verge AI
 - [OpenAI says GPT-6.3 Astra now natively understands video and audio](https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra) — The Verge AI
+- [OpenAI’s new water and power numbers are missing the big picture](https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures) — The Verge AI
 - [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) — OpenAI Blog
-- [The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude](https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants) — The Verge AI
-- [Track agent failures with continuous insights in Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/) — AWS Machine Learning Blog
+- [OpenAI reportedly sees major revenue slowdown](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/) — TechCrunch AI
 - [Zoox co-founder’s newest project is a shape-shifting delivery robot](https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/) — TechCrunch AI
-- [AI agent Instinct rolls out its own app ahead of WhatsApp removal](https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/) — TechCrunch AI
-- [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security) — OpenAI Blog
+- [Google may have paused its work with data labeling startup Mercor](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/) — TechCrunch AI
 
 ## Recent digests
 
+- [2026-12-12](digests/2026-12-12.html)
 - [2026-12-11](digests/2026-12-11.html)
 - [2026-12-10](digests/2026-12-10.html)
 - [2026-12-09](digests/2026-12-09.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-11T22:52:30.171270-07:00._
 - [2026-11-14](digests/2026-11-14.html)
 - [2026-11-13](digests/2026-11-13.html)
 - [2026-11-12](digests/2026-11-12.html)
-- [2026-11-11](digests/2026-11-11.html)
 
 ## About this site
 
