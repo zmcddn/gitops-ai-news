@@ -1,0 +1,116 @@
+{
+  "digest_date": "2026-12-13",
+  "generated_at": "2026-12-13T20:46:05.545881-07:00",
+  "items": [
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+      "published": "2026-12-13T19:33:17+00:00",
+      "reasons": [
+        "fresh <12h",
+        "anthropic",
+        "claude",
+        "ai safety"
+      ],
+      "score": 8.6,
+      "source": "TechCrunch AI",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+      "published": "2026-12-12T18:00:00+00:00",
+      "reasons": [
+        "recent <72h",
+        "openai",
+        "anthropic",
+        "ai safety"
+      ],
+      "score": 7.0,
+      "source": "TechCrunch AI",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "published": "2026-12-12T19:13:02+00:00",
+      "reasons": [
+        "recent <72h",
+        "model",
+        "agent",
+        "research",
+        "security"
+      ],
+      "score": 6.8,
+      "source": "The Verge AI",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "published": "2026-12-12T17:24:57+00:00",
+      "reasons": [
+        "recent <72h",
+        "openai",
+        "gpt"
+      ],
+      "score": 5.2,
+      "source": "The Verge AI",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+      "published": "2026-12-12T17:27:55+00:00",
+      "reasons": [
+        "recent <72h",
+        "openai"
+      ],
+      "score": 3.6,
+      "source": "TechCrunch AI",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
+      "published": "2026-12-13T21:51:05+00:00",
+      "reasons": [
+        "fresh <12h"
+      ],
+      "score": 3.5,
+      "source": "TechCrunch AI",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet",
+      "published": "2026-12-13T16:00:00+00:00",
+      "reasons": [
+        "fresh <12h"
+      ],
+      "score": 3.5,
+      "source": "TechCrunch AI",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
+      "published": "2026-12-13T15:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "research"
+      ],
+      "score": 3.5,
+      "source": "TechCrunch AI",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+    }
+  ]
+}

@@ -1,22 +1,23 @@
 # Daily AI News
 
-_Last updated: 2026-12-12T21:26:19.652521-07:00._
+_Last updated: 2026-12-13T20:46:05.545881-07:00._
 
-[Read the latest digest](digests/2026-12-12.html)
+[Read the latest digest](digests/2026-12-13.html)
 
 ## Latest top links
 
+- [Claude users’ biggest request is AI safety](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/) — TechCrunch AI
 - [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/) — TechCrunch AI
 - [Researchers derailed AI cyberattacks with video games](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games) — The Verge AI
-- [OpenAI says GPT-6.3 Astra now natively understands video and audio](https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra) — The Verge AI
 - [OpenAI’s new water and power numbers are missing the big picture](https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures) — The Verge AI
-- [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) — OpenAI Blog
 - [OpenAI reportedly sees major revenue slowdown](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/) — TechCrunch AI
-- [Zoox co-founder’s newest project is a shape-shifting delivery robot](https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/) — TechCrunch AI
-- [Google may have paused its work with data labeling startup Mercor](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/) — TechCrunch AI
+- [In 2027, Apple could launch smart glasses and so many iPhones](https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/) — TechCrunch AI
+- [There’s more to the AI viking slop that’s circulating the internet](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/) — TechCrunch AI
+- [Researchers found that video games like Tetris can hinder AI cyberattacks](https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/) — TechCrunch AI
 
 ## Recent digests
 
+- [2026-12-13](digests/2026-12-13.html)
 - [2026-12-12](digests/2026-12-12.html)
 - [2026-12-11](digests/2026-12-11.html)
 - [2026-12-10](digests/2026-12-10.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-12T21:26:19.652521-07:00._
 - [2026-11-15](digests/2026-11-15.html)
 - [2026-11-14](digests/2026-11-14.html)
 - [2026-11-13](digests/2026-11-13.html)
-- [2026-11-12](digests/2026-11-12.html)
 
 ## About this site
 
