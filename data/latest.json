@@ -1,46 +1,216 @@
 {
-  "digest_date": "2026-12-15",
-  "generated_at": "2026-12-15T22:57:04.390044-07:00",
+  "digest_date": "2026-12-16",
+  "generated_at": "2026-12-16T14:04:04.279450-07:00",
   "items": [
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.23724",
+      "published": "2026-12-16T05:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "model",
+        "agent",
+        "inference",
+        "training",
+        "gpu",
+        "machine learning"
+      ],
+      "score": 11.8,
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.23724v1 Announce Type: new Abstract: GPU kernels implement the core computations of machine learning, and a buggy kernel can silently corrupt training and inference. Testing checks a kernel on only a few inputs, whereas formal verification can prove it correct for all valid inputs. However, verifying real-world kernels is challenging: it requires a faithful formal model of the kernel, a way to handle floating-point arithmetic, and substantial manual proof effort. This paper introduces VeriTile, a framework for verifying kernels written in Triton, a popular Python-based GPU programming language, using the Lean proof assistant. To o…",
+      "title": "VeriTile: Machine-Checked Verification of Triton Kernels with LLM Agents",
+      "url": "https://arxiv.org/abs/2612.23724"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.23467",
+      "published": "2026-12-16T05:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "model",
+        "agent",
+        "benchmark",
+        "training",
+        "research"
+      ],
+      "score": 10.1,
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.23467v1 Announce Type: new Abstract: Imagine a recursive self-improvement (RSI) system that uses the records of its past experiments to decide what to try next. If those records contain incorrect or unsupported conclusions, the system may pursue unpromising ideas or abandon useful ones. Because these records can grow faster than people can check them, the system needs to be able to check its conclusions against the experimental evidence. We introduce FALSELEAD, a benchmark that evaluates this ability using experimental records from a real language model training project. Domain experts used AI agents to run and document experiment…",
+      "title": "FalseLead: Auditing Research Records for Reliable AI Self-Improvement",
+      "url": "https://arxiv.org/abs/2612.23467"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "published": "2026-12-16T13:13:06+00:00",
+      "reasons": [
+        "fresh <12h",
+        "openai",
+        "anthropic",
+        "model"
+      ],
+      "score": 8.5,
+      "source": "The Verge AI",
+      "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]",
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+    },
+    {
+      "canonical_url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era",
+      "published": "2026-12-16T13:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "model",
+        "training",
+        "security",
+        "enterprise"
+      ],
+      "score": 8.4,
+      "source": "MIT Technology Review AI",
+      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
+      "title": "Making data security an advantage in the AI era",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.23324",
+      "published": "2026-12-16T05:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "model",
+        "agent",
+        "benchmark",
+        "privacy"
+      ],
+      "score": 8.4,
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.23324v1 Announce Type: new Abstract: AI agents increasingly negotiate, delegate and transact across organizational boundaries, introducing risks beyond conventional content safety. Existing guards primarily judge isolated messages against fixed harm taxonomies, overlooking contextual violations and tenant-specific policies. We introduce A2X-MultiLabel, a multi-label benchmark for agent-to-agent conversations spanning privacy, behavioral integrity and coordination failures. We also introduce A2X-Semantic-Guard, a family of guard models that evaluate each message in session context, with branched architectures that support independe…",
+      "title": "Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic",
+      "url": "https://arxiv.org/abs/2612.23324"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.23422",
+      "published": "2026-12-16T05:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "model",
+        "agent",
+        "training",
+        "multimodal"
+      ],
+      "score": 8.4,
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.23422v1 Announce Type: new Abstract: Sequential datasets that combine structured events and natural language support industrial forecasting, workflow modeling, and agentic AI, but sensitive content often prevents their reuse. We present NeMo Safe Synthesizer, an open-source library for generating ordered mixed-type records under a shared schema. It jointly models numeric, categorical, and free-form text fields, preserves within-entity order, and supports training and generation in customer-managed environments. Because customer use cases involve sensitive data, the associated datasets and evaluation outcomes are confidential. We t…",
+      "title": "NeMo Safe Synthesizer: Multimodal Synthetic Time Series Generation for Sensitive Data",
+      "url": "https://arxiv.org/abs/2612.23422"
+    },
+    {
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs",
+      "published": "2026-12-16T20:36:31+00:00",
+      "reasons": [
+        "fresh <12h",
+        "agent",
+        "mcp",
+        "research"
+      ],
+      "score": 7.7,
+      "source": "AWS Machine Learning Blog",
+      "summary": "Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with a human approval step, turning finished interviews into a findings brief, and saving the process as a reusable Skill.",
+      "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/"
+    },
+    {
+      "canonical_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "published": "2026-12-16T00:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "openai",
+        "model"
+      ],
+      "score": 6.9,
+      "source": "OpenAI Blog",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+    },
+    {
+      "canonical_url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "published": "2026-12-16T00:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "model",
+        "agent"
+      ],
+      "score": 6.9,
+      "source": "Anthropic News",
+      "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+    },
     {
       "canonical_url": "https://openai.com/index/dynamic-weird-machine-programming",
       "published": "2026-12-15T18:00:00+00:00",
       "reasons": [
-        "fresh <12h",
+        "fresh <30h",
         "openai",
         "gpt"
       ],
-      "score": 7.7,
+      "score": 6.9,
       "source": "OpenAI Blog",
       "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "title": "Dynamic Weird Machine Programming",
       "url": "https://openai.com/index/dynamic-weird-machine-programming"
     },
     {
-      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-      "published": "2026-12-15T16:30:00+00:00",
+      "canonical_url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b",
+      "published": "2026-12-16T19:13:34+00:00",
       "reasons": [
-        "fresh <30h",
-        "gemini",
-        "gpt",
-        "claude"
+        "fresh <12h",
+        "agent",
+        "startup",
+        "security"
       ],
-      "score": 7.7,
+      "score": 6.8,
+      "source": "TechCrunch AI",
+      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months",
+      "published": "2026-12-16T18:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "agent",
+        "startup",
+        "security"
+      ],
+      "score": 6.8,
+      "source": "TechCrunch AI",
+      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "published": "2026-12-16T16:33:19+00:00",
+      "reasons": [
+        "fresh <12h",
+        "openai",
+        "agent"
+      ],
+      "score": 6.8,
       "source": "The Verge AI",
-      "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from […]",
-      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch"
+      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of […]",
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
     },
     {
       "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
       "published": "2026-12-15T19:00:00+00:00",
       "reasons": [
-        "fresh <12h",
+        "fresh <30h",
         "agent",
         "ai safety",
         "research"
       ],
-      "score": 7.6,
+      "score": 6.8,
       "source": "The Verge AI",
       "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 […]",
       "title": "AI is getting smarter — and better at hiding what it’s up to",
@@ -50,11 +220,11 @@
       "canonical_url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
       "published": "2026-12-15T23:35:00+00:00",
       "reasons": [
-        "fresh <12h",
+        "fresh <30h",
         "openai",
         "model"
       ],
-      "score": 6.9,
+      "score": 6.1,
       "source": "TechCrunch AI",
       "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
       "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
@@ -64,191 +234,42 @@
       "canonical_url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring",
       "published": "2026-12-15T19:38:01+00:00",
       "reasons": [
-        "fresh <12h",
+        "fresh <30h",
         "model",
         "agent"
       ],
-      "score": 6.9,
+      "score": 6.1,
       "source": "AWS Machine Learning Blog",
       "summary": "Amazon Bedrock Guardrails now supports four new effects in AgentCore Policy: redactInput, redactOutput, suppressOutput, and interruptOutput. Learn how to express these controls in natural language and translate them into Dogwood policies that act on tool outputs and model inputs and outputs.",
       "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
       "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/"
     },
     {
-      "canonical_url": "https://www.anthropic.com/institute/scaling-agents",
-      "published": "2026-12-15T00:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "anthropic",
-        "agent"
-      ],
-      "score": 6.7,
-      "source": "Anthropic Research",
-      "summary": "Agents now outnumber employees at Anthropic—and do longer, more open-ended work in larger teams. We test how much sooner larger teams reach results in AI R&D and science.",
-      "title": "Evidence from scaling agents at Anthropic",
-      "url": "https://www.anthropic.com/institute/scaling-agents"
-    },
-    {
-      "canonical_url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
-      "published": "2026-12-15T09:55:26+00:00",
-      "reasons": [
-        "fresh <30h",
-        "gemini",
-        "model"
-      ],
-      "score": 6.3,
-      "source": "Google DeepMind Blog",
-      "summary": "",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
-    },
-    {
-      "canonical_url": "https://openai.com/index/enterprise-ai-in-2027",
-      "published": "2026-12-15T06:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "agent",
-        "enterprise"
-      ],
-      "score": 6.0,
-      "source": "OpenAI Blog",
-      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027"
-    },
-    {
-      "canonical_url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
-      "published": "2026-12-15T00:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "anthropic",
-        "research"
-      ],
-      "score": 5.8,
-      "source": "Anthropic Research",
-      "summary": "We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026.",
-      "title": "Anthropic Economic Index data release: December 2026",
-      "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026"
-    },
-    {
-      "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
-      "published": "2026-12-15T18:00:00+00:00",
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock",
+      "published": "2026-12-16T19:53:32+00:00",
       "reasons": [
         "fresh <12h",
-        "agent"
-      ],
-      "score": 5.7,
-      "source": "Google AI Blog",
-      "summary": "a video showing the flow launch film",
-      "title": "A more helpful creative agent in Google Flow",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
-    },
-    {
-      "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
-      "published": "2026-12-15T17:30:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "gemini",
-        "research"
-      ],
-      "score": 5.7,
-      "source": "Google AI Blog",
-      "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
-    },
-    {
-      "canonical_url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
-      "published": "2026-12-14T19:38:11+00:00",
-      "reasons": [
-        "recent <72h",
-        "openai",
-        "model"
-      ],
-      "score": 5.3,
-      "source": "TechCrunch AI",
-      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
-    },
-    {
-      "canonical_url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model",
-      "published": "2026-12-15T21:34:10+00:00",
-      "reasons": [
-        "fresh <12h",
-        "model"
-      ],
-      "score": 5.2,
-      "source": "TechCrunch AI",
-      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
-    },
-    {
-      "canonical_url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents",
-      "published": "2026-12-15T20:49:47+00:00",
-      "reasons": [
-        "fresh <12h",
-        "agent"
-      ],
-      "score": 5.2,
-      "source": "TechCrunch AI",
-      "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-      "title": "A new kind of cyberattack is targeting coding agents",
-      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
-    },
-    {
-      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock",
-      "published": "2026-12-15T20:43:18+00:00",
-      "reasons": [
-        "fresh <12h",
-        "agent"
-      ],
-      "score": 5.2,
-      "source": "AWS Machine Learning Blog",
-      "summary": "Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next version on Amazon Bedrock AgentCore with evaluation against ground truth and simulated players.",
-      "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/"
-    },
-    {
-      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer",
-      "published": "2026-12-15T19:22:56+00:00",
-      "reasons": [
-        "fresh <12h",
-        "model"
-      ],
-      "score": 5.2,
-      "source": "AWS Machine Learning Blog",
-      "summary": "Amazon SageMaker AI online model monitoring scores your model's live answers against a quality bar every few minutes, with no ground-truth labels. We set it up end to end through SageMaker AI optimizer to catch a retrieval regression, shadow-test a cheaper model, and fine-tune it to match production quality.",
-      "title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
-      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/"
-    },
-    {
-      "canonical_url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "published": "2026-12-15T18:00:53+00:00",
-      "reasons": [
-        "fresh <12h",
-        "model"
-      ],
-      "score": 5.2,
-      "source": "Hugging Face Blog",
-      "summary": "",
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
-    },
-    {
-      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production",
-      "published": "2026-12-15T16:34:45+00:00",
-      "reasons": [
-        "fresh <30h",
         "agent",
         "security"
       ],
-      "score": 5.2,
+      "score": 6.0,
       "source": "AWS Machine Learning Blog",
-      "summary": "Moving an AI agent from prototype to production raises hard questions: where to run the code it generates, how to keep session state across components, and how to keep sensitive data off the internet. This post shares how Deep Insight answers them with code execution on AWS Fargate, Amazon S3 as a shared data hub, and a layered VPC security design.",
-      "title": "Harness engineering in practice: moving Deep Insight from development to production",
-      "url": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/"
+      "summary": "Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed. This post explores Sevii's AWS architecture, a customer deployment, and the security controls to consider when evaluating autonomous remediation.",
+      "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/"
+    },
+    {
+      "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "published": "2026-12-16T16:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "gemini"
+      ],
+      "score": 5.7,
+      "source": "Google AI Blog",
+      "summary": "Gemini Titanium logo on a metallic blue background",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
     }
   ]
 }

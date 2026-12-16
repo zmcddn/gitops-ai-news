@@ -1,22 +1,23 @@
 # Daily AI News
 
-_Last updated: 2026-12-15T22:57:04.390044-07:00._
+_Last updated: 2026-12-16T14:04:04.279450-07:00._
 
-[Read the latest digest](digests/2026-12-15.html)
+[Read the latest digest](digests/2026-12-16.html)
 
 ## Latest top links
 
-- [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming) — OpenAI Blog
-- [Former Microsoft exec Joe Belfiore is back with a new AI app](https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch) — The Verge AI
-- [AI is getting smarter — and better at hiding what it’s up to](https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research) — The Verge AI
-- [Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation](https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/) — TechCrunch AI
-- [Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring](https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/) — AWS Machine Learning Blog
-- [Evidence from scaling agents at Anthropic](https://www.anthropic.com/institute/scaling-agents) — Anthropic Research
-- [Gemini Decision 2: A frontier decision model](https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/) — Google DeepMind Blog
-- [AI use is accelerating. So is the gap between companies.](https://openai.com/index/enterprise-ai-in-2027) — OpenAI Blog
+- [VeriTile: Machine-Checked Verification of Triton Kernels with LLM Agents](https://arxiv.org/abs/2612.23724) — arXiv cs.AI
+- [FalseLead: Auditing Research Records for Reliable AI Self-Improvement](https://arxiv.org/abs/2612.23467) — arXiv cs.AI
+- [States sue AI giants to halt ‘ultrahazardous’ AI development](https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity) — The Verge AI
+- [Making data security an advantage in the AI era](https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/) — MIT Technology Review AI
+- [Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic](https://arxiv.org/abs/2612.23324) — arXiv cs.AI
+- [NeMo Safe Synthesizer: Multimodal Synthetic Time Series Generation for Sensitive Data](https://arxiv.org/abs/2612.23422) — arXiv cs.AI
+- [Build agentic customer research workflows with AWS Quick and Listen Labs](https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/) — AWS Machine Learning Blog
+- [How Deutsche Telekom turns conversation into connection](https://openai.com/business/customer-stories/deutsche-telekom-iaw) — OpenAI Blog
 
 ## Recent digests
 
+- [2026-12-16](digests/2026-12-16.html)
 - [2026-12-15](digests/2026-12-15.html)
 - [2026-12-13](digests/2026-12-13.html)
 - [2026-12-12](digests/2026-12-12.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-15T22:57:04.390044-07:00._
 - [2026-11-17](digests/2026-11-17.html)
 - [2026-11-16](digests/2026-11-16.html)
 - [2026-11-15](digests/2026-11-15.html)
-- [2026-11-14](digests/2026-11-14.html)
 
 ## About this site
 
