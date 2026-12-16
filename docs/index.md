@@ -1,19 +1,19 @@
 # Daily AI News
 
-_Last updated: 2026-12-15T03:04:04.315888-07:00._
+_Last updated: 2026-12-15T22:57:04.390044-07:00._
 
 [Read the latest digest](digests/2026-12-15.html)
 
 ## Latest top links
 
-- [OpenAI claims ChatGPT will use your computer faster than you can with Skydive](https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use) — The Verge AI
+- [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming) — OpenAI Blog
+- [Former Microsoft exec Joe Belfiore is back with a new AI app](https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch) — The Verge AI
+- [AI is getting smarter — and better at hiding what it’s up to](https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research) — The Verge AI
+- [Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation](https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/) — TechCrunch AI
+- [Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring](https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/) — AWS Machine Learning Blog
 - [Evidence from scaling agents at Anthropic](https://www.anthropic.com/institute/scaling-agents) — Anthropic Research
-- [OpenAI’s Skydive offers high-speed voice-controlled computer use](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/) — TechCrunch AI
-- [Google’s new Gemini agent takes on Muse and Instinct](https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/) — TechCrunch AI
-- [Is insurance the answer?](https://openai.com/index/is-insurance-the-answer) — OpenAI Blog
-- [Gemini AI is getting a Muse-like agentic makeover](https://www.theverge.com/tech/1055733/google-gemini-ai-agent) — The Verge AI
-- [Publishers say Meta planned book-scanning operation to train AI on millions of titles](https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning) — The Verge AI
-- [Preserving human understanding in the age of superintelligence](https://openai.com/index/preserving-human-understanding) — OpenAI Blog
+- [Gemini Decision 2: A frontier decision model](https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/) — Google DeepMind Blog
+- [AI use is accelerating. So is the gap between companies.](https://openai.com/index/enterprise-ai-in-2027) — OpenAI Blog
 
 ## Recent digests
 
