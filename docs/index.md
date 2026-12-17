@@ -1,22 +1,23 @@
 # Daily AI News
 
-_Last updated: 2026-12-16T14:04:04.279450-07:00._
+_Last updated: 2026-12-17T10:55:20.976975-07:00._
 
-[Read the latest digest](digests/2026-12-16.html)
+[Read the latest digest](digests/2026-12-17.html)
 
 ## Latest top links
 
-- [VeriTile: Machine-Checked Verification of Triton Kernels with LLM Agents](https://arxiv.org/abs/2612.23724) — arXiv cs.AI
-- [FalseLead: Auditing Research Records for Reliable AI Self-Improvement](https://arxiv.org/abs/2612.23467) — arXiv cs.AI
-- [States sue AI giants to halt ‘ultrahazardous’ AI development](https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity) — The Verge AI
-- [Making data security an advantage in the AI era](https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/) — MIT Technology Review AI
-- [Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic](https://arxiv.org/abs/2612.23324) — arXiv cs.AI
-- [NeMo Safe Synthesizer: Multimodal Synthetic Time Series Generation for Sensitive Data](https://arxiv.org/abs/2612.23422) — arXiv cs.AI
-- [Build agentic customer research workflows with AWS Quick and Listen Labs](https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/) — AWS Machine Learning Blog
-- [How Deutsche Telekom turns conversation into connection](https://openai.com/business/customer-stories/deutsche-telekom-iaw) — OpenAI Blog
+- [Apriel Agent Preview: Efficient Post-Training for Enterprise Agents](https://arxiv.org/abs/2612.25636) — arXiv cs.AI
+- [Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents](https://arxiv.org/abs/2612.25837) — arXiv cs.AI
+- [Where to split large models across GPU nodes, Part 1: Training](https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/) — AWS Machine Learning Blog
+- [Where to split large models across GPU nodes, Part 2: Inference](https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/) — AWS Machine Learning Blog
+- [Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/) — TechCrunch AI
+- [Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills](https://arxiv.org/abs/2612.25352) — arXiv cs.AI
+- [BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents](https://arxiv.org/abs/2612.26032) — arXiv cs.AI
+- [Global post-election report](https://openai.com/index/global-post-election-report) — OpenAI Blog
 
 ## Recent digests
 
+- [2026-12-17](digests/2026-12-17.html)
 - [2026-12-16](digests/2026-12-16.html)
 - [2026-12-15](digests/2026-12-15.html)
 - [2026-12-13](digests/2026-12-13.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-16T14:04:04.279450-07:00._
 - [2026-11-18](digests/2026-11-18.html)
 - [2026-11-17](digests/2026-11-17.html)
 - [2026-11-16](digests/2026-11-16.html)
-- [2026-11-15](digests/2026-11-15.html)
 
 ## About this site
 
