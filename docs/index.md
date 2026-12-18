@@ -1,22 +1,23 @@
 # Daily AI News
 
-_Last updated: 2026-12-17T10:55:20.976975-07:00._
+_Last updated: 2026-12-18T10:43:00.235857-07:00._
 
-[Read the latest digest](digests/2026-12-17.html)
+[Read the latest digest](digests/2026-12-18.html)
 
 ## Latest top links
 
-- [Apriel Agent Preview: Efficient Post-Training for Enterprise Agents](https://arxiv.org/abs/2612.25636) — arXiv cs.AI
-- [Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents](https://arxiv.org/abs/2612.25837) — arXiv cs.AI
-- [Where to split large models across GPU nodes, Part 1: Training](https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/) — AWS Machine Learning Blog
-- [Where to split large models across GPU nodes, Part 2: Inference](https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/) — AWS Machine Learning Blog
-- [Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/) — TechCrunch AI
-- [Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills](https://arxiv.org/abs/2612.25352) — arXiv cs.AI
-- [BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents](https://arxiv.org/abs/2612.26032) — arXiv cs.AI
-- [Global post-election report](https://openai.com/index/global-post-election-report) — OpenAI Blog
+- [Decision-Process Cards: Rethinking How RL Claims Are Reported](https://arxiv.org/abs/2612.27947) — arXiv cs.AI
+- [Penro Loop: The Endless Ascent Inside a Finite Context Window](https://arxiv.org/abs/2612.27532) — arXiv cs.CL
+- [Text Judges Can't Hear: Prosodic Contrast Sets Expose Systematic Bias in Voice AI Evaluation](https://arxiv.org/abs/2612.28076) — arXiv cs.CL
+- [Ownership by label: what production language models use to decide whether they wrote a turn](https://arxiv.org/abs/2612.28125) — arXiv cs.CL
+- [Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2](https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/) — AWS Machine Learning Blog
+- [Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’](https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses) — The Verge AI
+- [Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks](https://arxiv.org/abs/2612.27710) — arXiv cs.CL
+- [How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui) — OpenAI Blog
 
 ## Recent digests
 
+- [2026-12-18](digests/2026-12-18.html)
 - [2026-12-17](digests/2026-12-17.html)
 - [2026-12-16](digests/2026-12-16.html)
 - [2026-12-15](digests/2026-12-15.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-17T10:55:20.976975-07:00._
 - [2026-11-19](digests/2026-11-19.html)
 - [2026-11-18](digests/2026-11-18.html)
 - [2026-11-17](digests/2026-11-17.html)
-- [2026-11-16](digests/2026-11-16.html)
 
 ## About this site
 

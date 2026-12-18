@@ -1,122 +1,122 @@
 {
-  "digest_date": "2026-12-17",
-  "generated_at": "2026-12-17T10:55:20.976975-07:00",
+  "digest_date": "2026-12-18",
+  "generated_at": "2026-12-18T10:43:00.235857-07:00",
   "items": [
     {
-      "canonical_url": "https://arxiv.org/abs/2612.25636",
-      "published": "2026-12-17T05:00:00+00:00",
+      "canonical_url": "https://arxiv.org/abs/2612.27947",
+      "published": "2026-12-18T05:00:00+00:00",
       "reasons": [
         "fresh <30h",
         "model",
         "agent",
+        "inference",
         "training",
-        "gpu",
-        "enterprise"
+        "research"
       ],
       "score": 10.1,
       "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.25636v1 Announce Type: new Abstract: We introduce Apriel Agent Preview, an open-weight enterprise agent post-trained from google/gemma4-26B-A4B-it. Our post-training recipe strengthens enterprise performance on a modest compute budget (approximately 12,500 GPU-hours) while retaining the base model's broader capabilities. Our approach focuses on choosing the right tasks and maximizing their supervision signal. We use AutoSynthData, an agentic task generation pipeline that creates verifiable problems targeting specific capability gaps, prioritizing tasks with controlled difficulty to maximize the learnable signals. Using tasks with…",
-      "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
-      "url": "https://arxiv.org/abs/2612.25636"
+      "summary": "arXiv:2612.27947v1 Announce Type: new Abstract: Reinforcement learning (RL) is widely used in large language model (LLM) post- training, reasoning, and agent research. Yet reward gains alone do not identify the decision process being improved. The same terms can refer to fixed-data preference fitting, learned-reward optimization, verifiable-reward RL, inference-time search, tool-mediated control, or deployed policy adaptation, each supporting different scientific conclusions. We argue that papers applying RL to LLMs should include Decision-Process Cards (DPC), a tiered report attached to each claim. It records the state or belief, action gra…",
+      "title": "Decision-Process Cards: Rethinking How RL Claims Are Reported",
+      "url": "https://arxiv.org/abs/2612.27947"
     },
     {
-      "canonical_url": "https://arxiv.org/abs/2612.25837",
-      "published": "2026-12-17T05:00:00+00:00",
+      "canonical_url": "https://arxiv.org/abs/2612.27532",
+      "published": "2026-12-18T05:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "model",
+        "agent",
+        "inference",
+        "training"
+      ],
+      "score": 9.3,
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.27532v1 Announce Type: new Abstract: In a standard agent loop, context grows continuously as a task progresses. Even with prefix KV caching, repeatedly reading an expanding history incurs steep inference cost. Enlarging the context window only postpones capacity exhaustion, while compressing longer histories into a bounded summary risks losing critical details. Moreover, irrelevant or superseded history can interfere with reasoning, so a longer context does not necessarily improve quality. We introduce Penro Loop, a training-free context self-management method enabling the task-executing model to combine task semantics with infere…",
+      "title": "Penro Loop: The Endless Ascent Inside a Finite Context Window",
+      "url": "https://arxiv.org/abs/2612.27532"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.28076",
+      "published": "2026-12-18T05:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "gemini",
+        "gpt",
+        "llama",
+        "mistral"
+      ],
+      "score": 9.3,
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.28076v1 Announce Type: new Abstract: Text-based LLM judges have become a standard evaluation mechanism for voice AI, yet transcript-only evaluation cannot directly verify evidence carried by the waveform. We introduce Prosodic Contrast Sets (PCS), lexically matched audio variants whose pragmatic meaning changes with prosody, together with differentiation and direction-sensitive pragmatic accuracy. We expand PCS from 124 to 216 English items across 12 categories and evaluate Qwen3-Omni, GPT-4o-audio, Gemini Live, text-only systems, and ASR cascades with Qwen, Llama, and Mistral judges. On the expanded set, native differentiation is…",
+      "title": "Text Judges Can't Hear: Prosodic Contrast Sets Expose Systematic Bias in Voice AI Evaluation",
+      "url": "https://arxiv.org/abs/2612.28076"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.28125",
+      "published": "2026-12-18T05:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "gpt",
+        "claude",
+        "model",
+        "agent"
+      ],
+      "score": 9.3,
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.28125v1 Announce Type: new Abstract: When a language model is asked whether it wrote a turn in its own transcript, what does the answer depend on? We place chosen text in the assistant role of a production model's real context with no API access: the Claude Code and Codex command-line agents resume sessions from files on disk and replay them verbatim, so a session file with a planted assistant turn, resumed as a fork, is a genuine prefill on the deployed model. We plant one-word answers whose own-probability, measured over 48 forks of the identical prompt, runs from 0 to 1, and ask Claude Opus 5, Claude Haiku 4.5 and GPT-5.6-Sol w…",
+      "title": "Ownership by label: what production language models use to decide whether they wrote a turn",
+      "url": "https://arxiv.org/abs/2612.28125"
+    },
+    {
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2",
+      "published": "2026-12-17T18:31:34+00:00",
+      "reasons": [
+        "fresh <30h",
+        "claude",
+        "model",
+        "agent",
+        "machine learning"
+      ],
+      "score": 8.6,
+      "source": "AWS Machine Learning Blog",
+      "summary": "GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML projects at once. Onboarding a new model dropped from a week of work to a median of 4.3 hours.",
+      "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "published": "2026-12-18T13:00:03+00:00",
+      "reasons": [
+        "fresh <12h",
+        "anthropic",
+        "claude",
+        "agent"
+      ],
+      "score": 8.5,
+      "source": "The Verge AI",
+      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.27710",
+      "published": "2026-12-18T05:00:00+00:00",
       "reasons": [
         "fresh <30h",
         "model",
         "agent",
         "benchmark",
-        "training",
-        "robotics"
-      ],
-      "score": 10.1,
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.25837v1 Announce Type: new Abstract: A robot that handles objects needs some working knowledge of how they behave, and most language systems were not built for that. We ask whether an off-the-shelf large language model (LLM), given the right scaffolding, can act as a physical reasoning engine for robotics without any specialized training. We built a 200-case benchmark covering ten physics domains from manipulation and locomotion, and specified nine agent architectures, of which seven are scored: six LLM agents and one non-LLM simulator used as a reference. The LLM agents range from plain prompting and chain-of-thought to retrieval…",
-      "title": "Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents",
-      "url": "https://arxiv.org/abs/2612.25837"
-    },
-    {
-      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training",
-      "published": "2026-12-17T16:07:20+00:00",
-      "reasons": [
-        "fresh <12h",
-        "model",
-        "training",
-        "gpu"
-      ],
-      "score": 8.6,
-      "source": "AWS Machine Learning Blog",
-      "summary": "When a multi-node training job splits a model across GPUs the wrong way, it can lose nearly half its throughput to the network. In this first of two posts, you build a placement-aware workflow for multi-node training on Amazon EKS and SageMaker HyperPod: verify your EFA transport, read the network topology, choose the layout, order ranks, and schedule for placement.",
-      "title": "Where to split large models across GPU nodes, Part 1: Training",
-      "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/"
-    },
-    {
-      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference",
-      "published": "2026-12-17T16:07:06+00:00",
-      "reasons": [
-        "fresh <12h",
-        "model",
-        "inference",
-        "gpu"
-      ],
-      "score": 8.6,
-      "source": "AWS Machine Learning Blog",
-      "summary": "Serving a large model across GPU nodes exposes the network on every token. This second of two posts turns the part 1 workflow to inference on Amazon EKS and SageMaker HyperPod: replicate a model that fits, put pipeline parallelism across nodes when it doesn't, go wide on experts with DeepEP on EFA, disaggregate prefill and decode, and keep each replica close.",
-      "title": "Where to split large models across GPU nodes, Part 2: Inference",
-      "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/"
-    },
-    {
-      "canonical_url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
-      "published": "2026-12-17T00:21:58+00:00",
-      "reasons": [
-        "fresh <30h",
-        "openai",
-        "anthropic",
-        "ai safety",
         "research"
       ],
-      "score": 8.6,
-      "source": "TechCrunch AI",
-      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
-    },
-    {
-      "canonical_url": "https://arxiv.org/abs/2612.25352",
-      "published": "2026-12-17T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "anthropic",
-        "model",
-        "agent",
-        "developer"
-      ],
       "score": 8.4,
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.25352v1 Announce Type: new Abstract: Language agents manage two categories of context: Memory holds what the agent knows (Park et al., 2023; Packer et al., 2023), and Skills hold how it works (Wang et al., 2023; Anthropic, 2025). Both decide what enters the prompt, but neither governs what the prompt costs. For long-running agents, input cost is dominated by the provider's prompt cache. Across 206,753 model calls and 14,022 sessions recorded in a single developer's production workspace on an agent harness for coding and productivity work between July and November 2026, 89.9% of prompt tokens were served from cache. Cache writes we…",
-      "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
-      "url": "https://arxiv.org/abs/2612.25352"
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.27710v1 Announce Type: new Abstract: Language-model coders that score research documentation are often validated against a few human labels. We ask whether agreement between two coders is matched by agreement with expert assessments. Two coders from different model families scored 44 action-taking clinical agent benchmarks on MedAgentCheck, a 25-item checklist with eleven agent items. Each benchmark-item pair (a cell) took the lower of the two coders' levels, the resolved level, and a level counted only if its quotation was found in the benchmark's documents. On cells that experts had labelled for two published instruments, mostly…",
+      "title": "Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks",
+      "url": "https://arxiv.org/abs/2612.27710"
     },
     {
-      "canonical_url": "https://arxiv.org/abs/2612.26032",
-      "published": "2026-12-17T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "model",
-        "agent",
-        "inference",
-        "privacy"
-      ],
-      "score": 8.4,
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.26032v1 Announce Type: new Abstract: On-device mobile GUI agents promise to operate smartphone apps for users without the privacy, cost, and availability concerns of cloud-hosted models. Yet today's agents, built on small vision-language models (VLMs), remain slow: with NPU acceleration on a flagship smartphone, we measure 26.1-32.5 seconds for two-step tasks and up to 95.2 seconds for more complex ones, at least 79.6% of which is model inference. The bottleneck lies in the VLM inference pipeline: at every step, prefill processes over a thousand visual tokens and decoding runs the language model tens to hundreds of times. We prese…",
-      "title": "BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents",
-      "url": "https://arxiv.org/abs/2612.26032"
-    },
-    {
-      "canonical_url": "https://openai.com/index/global-post-election-report",
-      "published": "2026-12-17T17:00:00+00:00",
+      "canonical_url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "published": "2026-12-18T08:00:00+00:00",
       "reasons": [
         "fresh <12h",
         "openai",
@@ -124,146 +124,154 @@
       ],
       "score": 7.7,
       "source": "OpenAI Blog",
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "title": "Global post-election report",
-      "url": "https://openai.com/index/global-post-election-report"
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui"
     },
     {
-      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer",
-      "published": "2026-12-17T16:02:12+00:00",
+      "canonical_url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "published": "2026-12-18T08:00:00+00:00",
       "reasons": [
         "fresh <12h",
+        "openai",
+        "gpt"
+      ],
+      "score": 7.7,
+      "source": "OpenAI Blog",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "published": "2026-12-17T18:53:08+00:00",
+      "reasons": [
+        "fresh <30h",
+        "openai",
+        "gpt",
+        "model"
+      ],
+      "score": 7.7,
+      "source": "The Verge AI",
+      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release […]",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.27983",
+      "published": "2026-12-18T05:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "llama",
+        "inference",
+        "gpu"
+      ],
+      "score": 7.6,
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.27983v1 Announce Type: new Abstract: Smartphones, laptops, and embedded GPUs run LLM inference alongside other applications, including games, cameras, and computer vision pipelines, all of which compete for compute, memory, and thermal headroom. On a Galaxy S25 running Qwen2.5-1.5B with a commercial 3D game, the game's frame rate drops from 90 FPS to as low as 28 FPS, while LLM decode latency increases by 3.5x. Under severe memory pressure, the OS often terminates one of the processes. Existing LLM inference engines (e.g., llama.cpp) rely on fixed policies and are unaware of co-runners. To address this challenge, we present a gene…",
+      "title": "Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression",
+      "url": "https://arxiv.org/abs/2612.27983"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.28106",
+      "published": "2026-12-18T05:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "model",
+        "agent",
+        "benchmark"
+      ],
+      "score": 7.6,
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.28106v1 Announce Type: new Abstract: Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting widely adopted in customer-facing settings like banking, finance and healthcare. A majority of voice AI systems work on a cascaded architecture, where an automatic speech recognition (ASR) model transcribes the speech to text, and the downstream decisions are made using the transcribed text. The agent never makes use of the audio signals directly, thereby losing out on prosodic and other acoustic cues. The current LALMs can pro…",
+      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+      "url": "https://arxiv.org/abs/2612.28106"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.28288",
+      "published": "2026-12-18T05:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "gemini",
         "model",
         "agent"
       ],
-      "score": 6.9,
-      "source": "AWS Machine Learning Blog",
-      "summary": "Amazon SageMaker AI optimizer is a new agentic experience in Amazon SageMaker AI. You describe your task and quality bar, and an AI agent proposes a plan, tests off-the-shelf models, and runs experiments from prompt optimization to fine-tuning. This post walks through its fine-tuning, leaderboard, and model hosting features on an intent classification use case.",
-      "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
-      "url": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/"
+      "score": 7.6,
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.28288v1 Announce Type: new Abstract: Large language models (LLMs) are becoming central tools in scientific discovery. We present a chemically grounded agentic nuclear magnetic resonance (NMR) elucidation pipeline that assigns molecular connectivity from a formula and experimental 1D data ($^{1}\\text{H}$, $^{13}\\text{C}$), reducing errors by verifying each candidate via forward simulation, which single-pass solvers lack and spectral libraries cannot offer for novel compounds. It pairs physics-guided simulation with a modular Gemini agent and simulated 2D correlations (COSY, HSQC, HMBC, NOESY) to aid structure elucidation and verifi…",
+      "title": "Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data",
+      "url": "https://arxiv.org/abs/2612.28288"
     },
     {
-      "canonical_url": "https://openai.com/business/customer-stories/perfectted",
-      "published": "2026-12-17T00:00:00+00:00",
+      "canonical_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
+      "published": "2026-12-18T16:00:00+00:00",
       "reasons": [
-        "fresh <30h",
+        "fresh <12h",
         "openai",
         "gpt"
       ],
       "score": 6.9,
-      "source": "OpenAI Blog",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted"
+      "source": "TechCrunch AI",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
     },
     {
-      "canonical_url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing",
-      "published": "2026-12-17T15:21:16+00:00",
+      "canonical_url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
+      "published": "2026-12-17T18:29:37+00:00",
       "reasons": [
-        "fresh <12h",
-        "ai safety",
+        "fresh <30h",
+        "mistral",
+        "model",
+        "startup"
+      ],
+      "score": 6.9,
+      "source": "TechCrunch AI",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
+      "published": "2026-12-17T19:55:41+00:00",
+      "reasons": [
+        "fresh <30h",
+        "gpu",
+        "chip"
+      ],
+      "score": 6.1,
+      "source": "TechCrunch AI",
+      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+    },
+    {
+      "canonical_url": "https://openai.com/index/market-beyond-your-means",
+      "published": "2026-12-18T00:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "gpt",
         "research"
       ],
       "score": 6.0,
-      "source": "TechCrunch AI",
-      "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/"
+      "source": "OpenAI Blog",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means"
     },
     {
-      "canonical_url": "https://arxiv.org/abs/2612.25706",
-      "published": "2026-12-17T05:00:00+00:00",
+      "canonical_url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app",
+      "published": "2026-12-17T18:00:31+00:00",
       "reasons": [
         "fresh <30h",
         "model",
-        "inference"
-      ],
-      "score": 5.9,
-      "source": "arXiv stat.ML",
-      "summary": "arXiv:2612.25706v1 Announce Type: new Abstract: Transfer learning (TL) is a popular technique for leveraging information from auxiliary source studies to improve inference in a target population. However, gains in estimation accuracy do not necessarily translate to improved uncertainty quantification. Moreover, existing high-dimensional TL regression methods typically require separate computational procedures for different outcome models. We propose Spike-and-Slab Transfer Learning (SSTL), a likelihood-agnostic Bayesian TL framework for high-dimensional regression. Using a latent Gaussian representation, we construct flexible discrete spike-…",
-      "title": "Robust Transfer Learning in Likelihood Agnostic Bayesian Regression Models",
-      "url": "https://arxiv.org/abs/2612.25706"
-    },
-    {
-      "canonical_url": "https://arxiv.org/abs/2612.26375",
-      "published": "2026-12-17T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "model",
-        "inference"
-      ],
-      "score": 5.9,
-      "source": "arXiv stat.ML",
-      "summary": "arXiv:2612.26375v1 Announce Type: new Abstract: Martingale posteriors replace the prior and likelihood of Bayesian inference by a predictive rule that imputes the unobserved part of the population, and tabular foundation models (TFMs) are strong predictive rules for small tables. Predictive resampling with a TFM, however, needs one network call per imputed row and takes minutes per posterior. Yet the TFM already knows how uncertain it is. One only has to ask it the right way. We show that looking one row ahead suffices for the first two moments of the regression function, through which regression coefficients depend on the population. For a…",
-      "title": "Looking One Row Ahead: Posterior Uncertainty within Tabular Foundation Models",
-      "url": "https://arxiv.org/abs/2612.26375"
-    },
-    {
-      "canonical_url": "https://arxiv.org/abs/2612.25401",
-      "published": "2026-12-17T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "model",
-        "training"
-      ],
-      "score": 5.9,
-      "source": "arXiv stat.ML",
-      "summary": "arXiv:2612.25401v1 Announce Type: cross Abstract: The ancestral sampler of a diffusion model draws each reverse step from the posterior of the forward process, with the network's estimate in the place of the clean image. Even with the exact denoiser, this step has the right mean and too little variance. By the law of total variance it drops the uncertainty that remains about the clean image, and the loss adds up when the steps are few. Existing corrections obtain that uncertainty from the network with extra training or extra evaluations. They do not cover blurring diffusion, whose forward process treats each frequency differently. We show th…",
-      "title": "A Closed-Form Per-Frequency Variance Term for the Ancestral Sampler of Blurring Diffusion",
-      "url": "https://arxiv.org/abs/2612.25401"
-    },
-    {
-      "canonical_url": "https://arxiv.org/abs/2612.26251",
-      "published": "2026-12-17T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "model",
-        "training"
-      ],
-      "score": 5.9,
-      "source": "arXiv stat.ML",
-      "summary": "arXiv:2612.26251v1 Announce Type: cross Abstract: Grokking, the phenomenon where models suddenly generalize long after overfitting training data, remains a puzzling challenge in neural network dynamics. Through mechanistic analysis, we find that this transition is fundamentally driven by a structural reorganization of token representations, with the onset of grokking entailing a shift toward a well-defined geometry, and reveal the model's distinct understanding of data's dual characteristics. Building on these geometric insights, we propose R2G (Repel-to-Grokking) Loss, an active intervention that reshapes the representation manifold by enfo…",
-      "title": "The Geometric Origin of Grokking: Accelerating Generalization via Active Structural Reorganization",
-      "url": "https://arxiv.org/abs/2612.26251"
-    },
-    {
-      "canonical_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "published": "2026-12-17T17:52:43+00:00",
-      "reasons": [
-        "fresh <12h",
-        "model"
-      ],
-      "score": 5.2,
-      "source": "Hugging Face Blog",
-      "summary": "",
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
-    },
-    {
-      "canonical_url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year",
-      "published": "2026-12-17T17:42:57+00:00",
-      "reasons": [
-        "fresh <12h",
-        "chip"
+        "developer"
       ],
       "score": 5.2,
       "source": "TechCrunch AI",
-      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
-    },
-    {
-      "canonical_url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation",
-      "published": "2026-12-17T17:00:00+00:00",
-      "reasons": [
-        "fresh <12h",
-        "agent"
-      ],
-      "score": 5.2,
-      "source": "TechCrunch AI",
-      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
-      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/"
+      "summary": "The same model powering Muse's voice interactions is now available to developers.",
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
     }
   ]
 }
