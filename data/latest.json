@@ -1,277 +1,167 @@
 {
-  "digest_date": "2026-12-18",
-  "generated_at": "2026-12-18T10:43:00.235857-07:00",
+  "digest_date": "2026-12-19",
+  "generated_at": "2026-12-19T10:05:26.809724-07:00",
   "items": [
     {
-      "canonical_url": "https://arxiv.org/abs/2612.27947",
-      "published": "2026-12-18T05:00:00+00:00",
+      "canonical_url": "https://openai.com/index/human-oversight-of-ai-research",
+      "published": "2026-12-18T11:30:00+00:00",
       "reasons": [
         "fresh <30h",
-        "model",
-        "agent",
-        "inference",
-        "training",
-        "research"
-      ],
-      "score": 10.1,
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.27947v1 Announce Type: new Abstract: Reinforcement learning (RL) is widely used in large language model (LLM) post- training, reasoning, and agent research. Yet reward gains alone do not identify the decision process being improved. The same terms can refer to fixed-data preference fitting, learned-reward optimization, verifiable-reward RL, inference-time search, tool-mediated control, or deployed policy adaptation, each supporting different scientific conclusions. We argue that papers applying RL to LLMs should include Decision-Process Cards (DPC), a tiered report attached to each claim. It records the state or belief, action gra…",
-      "title": "Decision-Process Cards: Rethinking How RL Claims Are Reported",
-      "url": "https://arxiv.org/abs/2612.27947"
-    },
-    {
-      "canonical_url": "https://arxiv.org/abs/2612.27532",
-      "published": "2026-12-18T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "model",
-        "agent",
-        "inference",
-        "training"
-      ],
-      "score": 9.3,
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.27532v1 Announce Type: new Abstract: In a standard agent loop, context grows continuously as a task progresses. Even with prefix KV caching, repeatedly reading an expanding history incurs steep inference cost. Enlarging the context window only postpones capacity exhaustion, while compressing longer histories into a bounded summary risks losing critical details. Moreover, irrelevant or superseded history can interfere with reasoning, so a longer context does not necessarily improve quality. We introduce Penro Loop, a training-free context self-management method enabling the task-executing model to combine task semantics with infere…",
-      "title": "Penro Loop: The Endless Ascent Inside a Finite Context Window",
-      "url": "https://arxiv.org/abs/2612.27532"
-    },
-    {
-      "canonical_url": "https://arxiv.org/abs/2612.28076",
-      "published": "2026-12-18T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "gemini",
-        "gpt",
-        "llama",
-        "mistral"
-      ],
-      "score": 9.3,
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.28076v1 Announce Type: new Abstract: Text-based LLM judges have become a standard evaluation mechanism for voice AI, yet transcript-only evaluation cannot directly verify evidence carried by the waveform. We introduce Prosodic Contrast Sets (PCS), lexically matched audio variants whose pragmatic meaning changes with prosody, together with differentiation and direction-sensitive pragmatic accuracy. We expand PCS from 124 to 216 English items across 12 categories and evaluate Qwen3-Omni, GPT-4o-audio, Gemini Live, text-only systems, and ASR cascades with Qwen, Llama, and Mistral judges. On the expanded set, native differentiation is…",
-      "title": "Text Judges Can't Hear: Prosodic Contrast Sets Expose Systematic Bias in Voice AI Evaluation",
-      "url": "https://arxiv.org/abs/2612.28076"
-    },
-    {
-      "canonical_url": "https://arxiv.org/abs/2612.28125",
-      "published": "2026-12-18T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "gpt",
-        "claude",
-        "model",
-        "agent"
-      ],
-      "score": 9.3,
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.28125v1 Announce Type: new Abstract: When a language model is asked whether it wrote a turn in its own transcript, what does the answer depend on? We place chosen text in the assistant role of a production model's real context with no API access: the Claude Code and Codex command-line agents resume sessions from files on disk and replay them verbatim, so a session file with a planted assistant turn, resumed as a fork, is a genuine prefill on the deployed model. We plant one-word answers whose own-probability, measured over 48 forks of the identical prompt, runs from 0 to 1, and ask Claude Opus 5, Claude Haiku 4.5 and GPT-5.6-Sol w…",
-      "title": "Ownership by label: what production language models use to decide whether they wrote a turn",
-      "url": "https://arxiv.org/abs/2612.28125"
-    },
-    {
-      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2",
-      "published": "2026-12-17T18:31:34+00:00",
-      "reasons": [
-        "fresh <30h",
-        "claude",
-        "model",
-        "agent",
-        "machine learning"
-      ],
-      "score": 8.6,
-      "source": "AWS Machine Learning Blog",
-      "summary": "GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML projects at once. Onboarding a new model dropped from a week of work to a median of 4.3 hours.",
-      "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
-      "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/"
-    },
-    {
-      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "published": "2026-12-18T13:00:03+00:00",
-      "reasons": [
-        "fresh <12h",
-        "anthropic",
-        "claude",
-        "agent"
-      ],
-      "score": 8.5,
-      "source": "The Verge AI",
-      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]",
-      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
-    },
-    {
-      "canonical_url": "https://arxiv.org/abs/2612.27710",
-      "published": "2026-12-18T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "model",
-        "agent",
-        "benchmark",
-        "research"
-      ],
-      "score": 8.4,
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.27710v1 Announce Type: new Abstract: Language-model coders that score research documentation are often validated against a few human labels. We ask whether agreement between two coders is matched by agreement with expert assessments. Two coders from different model families scored 44 action-taking clinical agent benchmarks on MedAgentCheck, a 25-item checklist with eleven agent items. Each benchmark-item pair (a cell) took the lower of the two coders' levels, the resolved level, and a level counted only if its quotation was found in the benchmark's documents. On cells that experts had labelled for two published instruments, mostly…",
-      "title": "Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks",
-      "url": "https://arxiv.org/abs/2612.27710"
-    },
-    {
-      "canonical_url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "published": "2026-12-18T08:00:00+00:00",
-      "reasons": [
-        "fresh <12h",
         "openai",
-        "gpt"
+        "agent",
+        "research"
       ],
       "score": 7.7,
       "source": "OpenAI Blog",
-      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui"
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research"
     },
     {
-      "canonical_url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "published": "2026-12-18T08:00:00+00:00",
-      "reasons": [
-        "fresh <12h",
-        "openai",
-        "gpt"
-      ],
-      "score": 7.7,
-      "source": "OpenAI Blog",
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2"
-    },
-    {
-      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "published": "2026-12-17T18:53:08+00:00",
-      "reasons": [
-        "fresh <30h",
-        "openai",
-        "gpt",
-        "model"
-      ],
-      "score": 7.7,
-      "source": "The Verge AI",
-      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release […]",
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
-    },
-    {
-      "canonical_url": "https://arxiv.org/abs/2612.27983",
-      "published": "2026-12-18T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "llama",
-        "inference",
-        "gpu"
-      ],
-      "score": 7.6,
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.27983v1 Announce Type: new Abstract: Smartphones, laptops, and embedded GPUs run LLM inference alongside other applications, including games, cameras, and computer vision pipelines, all of which compete for compute, memory, and thermal headroom. On a Galaxy S25 running Qwen2.5-1.5B with a commercial 3D game, the game's frame rate drops from 90 FPS to as low as 28 FPS, while LLM decode latency increases by 3.5x. Under severe memory pressure, the OS often terminates one of the processes. Existing LLM inference engines (e.g., llama.cpp) rely on fixed policies and are unaware of co-runners. To address this challenge, we present a gene…",
-      "title": "Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression",
-      "url": "https://arxiv.org/abs/2612.27983"
-    },
-    {
-      "canonical_url": "https://arxiv.org/abs/2612.28106",
-      "published": "2026-12-18T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "model",
-        "agent",
-        "benchmark"
-      ],
-      "score": 7.6,
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.28106v1 Announce Type: new Abstract: Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting widely adopted in customer-facing settings like banking, finance and healthcare. A majority of voice AI systems work on a cascaded architecture, where an automatic speech recognition (ASR) model transcribes the speech to text, and the downstream decisions are made using the transcribed text. The agent never makes use of the audio signals directly, thereby losing out on prosodic and other acoustic cues. The current LALMs can pro…",
-      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
-      "url": "https://arxiv.org/abs/2612.28106"
-    },
-    {
-      "canonical_url": "https://arxiv.org/abs/2612.28288",
-      "published": "2026-12-18T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "gemini",
-        "model",
-        "agent"
-      ],
-      "score": 7.6,
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.28288v1 Announce Type: new Abstract: Large language models (LLMs) are becoming central tools in scientific discovery. We present a chemically grounded agentic nuclear magnetic resonance (NMR) elucidation pipeline that assigns molecular connectivity from a formula and experimental 1D data ($^{1}\\text{H}$, $^{13}\\text{C}$), reducing errors by verifying each candidate via forward simulation, which single-pass solvers lack and spectral libraries cannot offer for novel compounds. It pairs physics-guided simulation with a modular Gemini agent and simulated 2D correlations (COSY, HSQC, HMBC, NOESY) to aid structure elucidation and verifi…",
-      "title": "Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data",
-      "url": "https://arxiv.org/abs/2612.28288"
-    },
-    {
-      "canonical_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
+      "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
       "published": "2026-12-18T16:00:00+00:00",
       "reasons": [
+        "fresh <30h",
+        "gemini",
+        "agent",
+        "research"
+      ],
+      "score": 7.4,
+      "source": "Google AI Blog",
+      "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
+      "published": "2026-12-18T20:48:26+00:00",
+      "reasons": [
+        "fresh <30h",
+        "anthropic",
+        "model",
+        "research"
+      ],
+      "score": 6.9,
+      "source": "TechCrunch AI",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "published": "2026-12-19T15:00:00+00:00",
+      "reasons": [
         "fresh <12h",
+        "model",
+        "agent"
+      ],
+      "score": 6.8,
+      "source": "The Verge AI",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "published": "2026-12-18T23:04:08+00:00",
+      "reasons": [
+        "fresh <30h",
         "openai",
         "gpt"
       ],
-      "score": 6.9,
-      "source": "TechCrunch AI",
-      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
-    },
-    {
-      "canonical_url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
-      "published": "2026-12-17T18:29:37+00:00",
-      "reasons": [
-        "fresh <30h",
-        "mistral",
-        "model",
-        "startup"
-      ],
-      "score": 6.9,
-      "source": "TechCrunch AI",
-      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
-    },
-    {
-      "canonical_url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
-      "published": "2026-12-17T19:55:41+00:00",
-      "reasons": [
-        "fresh <30h",
-        "gpu",
-        "chip"
-      ],
-      "score": 6.1,
-      "source": "TechCrunch AI",
-      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
-    },
-    {
-      "canonical_url": "https://openai.com/index/market-beyond-your-means",
-      "published": "2026-12-18T00:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "gpt",
-        "research"
-      ],
       "score": 6.0,
-      "source": "OpenAI Blog",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means"
+      "source": "The Verge AI",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
     },
     {
-      "canonical_url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app",
-      "published": "2026-12-17T18:00:31+00:00",
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock",
+      "published": "2026-12-18T19:10:24+00:00",
       "reasons": [
         "fresh <30h",
-        "model",
-        "developer"
+        "model"
       ],
-      "score": 5.2,
+      "score": 4.4,
+      "source": "AWS Machine Learning Blog",
+      "summary": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding.",
+      "title": "Introducing GLM 5.4 on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/"
+    },
+    {
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations",
+      "published": "2026-12-18T18:44:55+00:00",
+      "reasons": [
+        "fresh <30h",
+        "inference"
+      ],
+      "score": 4.4,
+      "source": "AWS Machine Learning Blog",
+      "summary": "Amazon SageMaker AI inference recommendations now support numeric performance targets. Instead of optimizing toward a direction such as lowest cost or lowest latency, you set the exact latency, throughput, or cost number your application needs, and get ranked, deployment-ready recommendations marked MET or NOT_MET against it.",
+      "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+      "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/"
+    },
+    {
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore",
+      "published": "2026-12-18T18:17:12+00:00",
+      "reasons": [
+        "fresh <30h",
+        "agent"
+      ],
+      "score": 4.4,
+      "source": "AWS Machine Learning Blog",
+      "summary": "AI agents choose their execution paths at runtime, which makes their costs hard to predict. This first post in a series explores agent cost visibility in Amazon Bedrock AgentCore Observability: how to attribute estimated costs to agents, sessions, traces, and spans, set Amazon CloudWatch cost alarms, and score cost efficiency against task success.",
+      "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
+      "published": "2026-12-18T23:43:27+00:00",
+      "reasons": [
+        "fresh <30h",
+        "security"
+      ],
+      "score": 3.5,
       "source": "TechCrunch AI",
-      "summary": "The same model powering Muse's voice interactions is now available to developers.",
-      "title": "Meta’s Muse wants to be the voice of your app",
-      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "published": "2026-12-19T14:00:00+00:00",
+      "reasons": [
+        "fresh <12h"
+      ],
+      "score": 3.4,
+      "source": "The Verge AI",
+      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+      "title": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "published": "2026-12-19T13:00:00+00:00",
+      "reasons": [
+        "fresh <12h"
+      ],
+      "score": 3.4,
+      "source": "The Verge AI",
+      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]",
+      "title": "Our favorite Installer things of 2026",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+      "published": "2026-12-18T22:19:44+00:00",
+      "reasons": [
+        "fresh <30h"
+      ],
+      "score": 2.7,
+      "source": "TechCrunch AI",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
     }
   ]
 }
