@@ -1,22 +1,19 @@
 # Daily AI News
 
-_Last updated: 2026-12-19T10:05:26.809724-07:00._
+_Last updated: 2026-12-20T10:20:20.598669-07:00._
 
-[Read the latest digest](digests/2026-12-19.html)
+[Read the latest digest](digests/2026-12-20.html)
 
 ## Latest top links
 
-- [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) — OpenAI Blog
-- [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/) — Google AI Blog
-- [Anthropic wants to pace AI development. Wall Street is betting on acceleration.](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/) — TechCrunch AI
-- [The year AI got better, and the backlash got worse](https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review) — The Verge AI
-- [ChatGPT’s Skydive voice control is now on Windows](https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control) — The Verge AI
-- [Introducing GLM 5.4 on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/) — AWS Machine Learning Blog
-- [Set numeric targets in Amazon SageMaker AI inference recommendations](https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/) — AWS Machine Learning Blog
-- [Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/) — AWS Machine Learning Blog
+- [Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/) — TechCrunch AI
+- [OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem) — The Verge AI
+- [a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld](https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/) — TechCrunch AI
+- [FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/) — TechCrunch AI
 
 ## Recent digests
 
+- [2026-12-20](digests/2026-12-20.html)
 - [2026-12-19](digests/2026-12-19.html)
 - [2026-12-18](digests/2026-12-18.html)
 - [2026-12-17](digests/2026-12-17.html)
@@ -46,7 +43,6 @@ _Last updated: 2026-12-19T10:05:26.809724-07:00._
 - [2026-11-21](digests/2026-11-21.html)
 - [2026-11-20](digests/2026-11-20.html)
 - [2026-11-19](digests/2026-11-19.html)
-- [2026-11-18](digests/2026-11-18.html)
 
 ## About this site
 
