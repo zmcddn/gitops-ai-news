@@ -1,57 +1,278 @@
 {
-  "digest_date": "2026-12-20",
-  "generated_at": "2026-12-20T10:20:20.598669-07:00",
+  "digest_date": "2026-12-21",
+  "generated_at": "2026-12-21T14:03:32.730304-07:00",
   "items": [
     {
-      "canonical_url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
-      "published": "2026-12-19T20:05:57+00:00",
+      "canonical_url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "published": "2026-12-21T00:00:00+00:00",
       "reasons": [
         "fresh <30h",
-        "anthropic",
-        "research"
+        "openai",
+        "gpt",
+        "model",
+        "research",
+        "security"
       ],
-      "score": 5.2,
-      "source": "TechCrunch AI",
-      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+      "score": 10.2,
+      "source": "OpenAI Blog",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
     },
     {
-      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "published": "2026-12-20T11:59:15+00:00",
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "published": "2026-12-21T19:00:00+00:00",
       "reasons": [
         "fresh <12h",
-        "openai"
+        "anthropic",
+        "claude",
+        "model",
+        "research"
       ],
-      "score": 5.1,
+      "score": 9.3,
       "source": "The Verge AI",
-      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
     },
     {
-      "canonical_url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
-      "published": "2026-12-20T16:10:00+00:00",
+      "canonical_url": "https://arxiv.org/abs/2612.30445",
+      "published": "2026-12-21T05:00:00+00:00",
       "reasons": [
-        "fresh <12h"
+        "fresh <30h",
+        "gpt",
+        "model",
+        "agent",
+        "benchmark"
       ],
-      "score": 3.5,
-      "source": "TechCrunch AI",
-      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
-      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
+      "score": 9.3,
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.30445v1 Announce Type: new Abstract: We present RIGI-1, a 122B-parameter assistant for healthcare professionals that rivals frontier models. Across nine medical benchmarks, seven of them public, RIGI-1 scores 72.9 on average, up from 64.4 for its base model, Qwen3.5-122B, and within 1.4 points of GPT-6.1 Sol, the highest-scoring model in our evaluation. RIGI-1 has the highest mean score among the open-weight medical models we evaluate, including one several times its size. On MEDEC, NOHARM, AgentClinic and SCT-Public, it scores highest of all models evaluated. Its estimated serving cost per token is about one-fifteenth of the API…",
+      "title": "RIGI-1: Hill-Climbing Medicine",
+      "url": "https://arxiv.org/abs/2612.30445"
     },
     {
-      "canonical_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
-      "published": "2026-12-19T20:43:28+00:00",
+      "canonical_url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
+      "published": "2026-12-21T18:05:35+00:00",
       "reasons": [
-        "fresh <30h"
+        "fresh <12h",
+        "openai",
+        "gpt",
+        "model"
       ],
-      "score": 2.7,
+      "score": 8.6,
       "source": "TechCrunch AI",
-      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
+      "published": "2026-12-21T16:42:11+00:00",
+      "reasons": [
+        "fresh <12h",
+        "openai",
+        "agent",
+        "chip"
+      ],
+      "score": 8.6,
+      "source": "TechCrunch AI",
+      "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.30158",
+      "published": "2026-12-21T05:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "model",
+        "agent",
+        "training",
+        "multimodal"
+      ],
+      "score": 8.4,
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.30158v1 Announce Type: new Abstract: Edge cases that induce driving policy failures in simulation can reveal what a policy needs to learn, but often do not provide the expert demonstrations needed to facilitate learning. Common approaches acquire these demonstrations either through reinforcement learning, which requires expensive per-scenario training, or human annotation, which is costly to scale. We instead propose to use the world knowledge and reasoning of frontier models to fill this gap: an agentic driving harness built on top of a multimodal foundation model which serves as a general-purpose solver for challenging scenarios…",
+      "title": "Harnessing Frontier Models for Closed-Loop Driving",
+      "url": "https://arxiv.org/abs/2612.30158"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.30423",
+      "published": "2026-12-21T05:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "model",
+        "agent",
+        "inference",
+        "research"
+      ],
+      "score": 8.4,
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.30423v1 Announce Type: new Abstract: Efficient agentic search matters as web answer tools and deep-research assistants interleave reasoning with tool calls on complex search problems. Test-time scaling methods such as beam search raise agent accuracy by spending more inference compute to explore candidate actions at every turn. In agentic search this is costly, because each candidate can issue its own tool calls and grow a long trajectory. Much of this cost is wasted: models repeat themselves, so different trajectories often follow similar paths and take near-identical actions. The challenge is to scale inference while keeping cos…",
+      "title": "Branch where it Matters: Adaptive Beam Search for Efficient Agentic Search",
+      "url": "https://arxiv.org/abs/2612.30423"
+    },
+    {
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai",
+      "published": "2026-12-21T18:57:41+00:00",
+      "reasons": [
+        "fresh <12h",
+        "inference",
+        "training",
+        "security"
+      ],
+      "score": 7.7,
+      "source": "AWS Machine Learning Blog",
+      "summary": "Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25 seconds while improving detection across every evaluated task.",
+      "title": "Cyber security LLM training and long-context inference at TrendAI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+      "published": "2026-12-21T14:34:10+00:00",
+      "reasons": [
+        "fresh <12h",
+        "openai",
+        "model",
+        "research"
+      ],
+      "score": 7.7,
+      "source": "TechCrunch AI",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.29821",
+      "published": "2026-12-21T05:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "gpt",
+        "agent",
+        "benchmark"
+      ],
+      "score": 7.6,
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.29821v1 Announce Type: new Abstract: A financial agent can produce a plausible portfolio and still be unsafe to sign. We audit two distinct failure modes on 16 synthetic household-allocation tasks: sensitivity to the evaluator's portfolio benchmark and deference to provided tool-like output. Relative to a declared one-year CRRA surplus benchmark, gpt-5.6-luna has a mean certainty-equivalent gap of 88 basis points of assets, but a two-by-two moment grid moves the dollar gap from $917 to $1,872. The foreign obligation is not the main source of that gap: an optimizer fit at zero remittance loses only $35 when scored at the high remit…",
+      "title": "Verify Before You Sign: Benchmark Sensitivity and Tool-Output Deference in LLM Portfolio Advice",
+      "url": "https://arxiv.org/abs/2612.29821"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.29840",
+      "published": "2026-12-21T05:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "model",
+        "inference",
+        "training"
+      ],
+      "score": 7.6,
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.29840v1 Announce Type: new Abstract: Physics-constrained generative modeling aims to generate realistic physical fields that are both distributionally accurate and physically consistent, with applications to inverse problems, conditional generation, and scientific simulation. Yet these two requirements can impose competing objectives: existing methods typically balance generative and physical losses during training or correct samples at inference, leading to trade-offs among fidelity, consistency, and computational cost. We introduce Physics-Aligned Finite Maps (PAFM), which instead factorizes target construction into distribution…",
+      "title": "Physics-aligned finite maps: Recasting physics-constrained generation as next-state prediction",
+      "url": "https://arxiv.org/abs/2612.29840"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.29854",
+      "published": "2026-12-21T05:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "gpt",
+        "model",
+        "training"
+      ],
+      "score": 7.6,
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.29854v1 Announce Type: new Abstract: Mixture-of-Experts (MoE) architectures are central to scaling large language models, and post-training quantization (PTQ) is essential for their deployment. Methods such as GPTQ rely on calibration data to estimate per-expert Hessians, but in MoE this calibration faces two problems specific to its routing mechanism. (1) \\textbf{Expert starvation}: the Router distributes tokens unevenly, leaving many experts with too few calibration samples for a reliable Hessian. (2) \\textbf{Corpus-biased calibration}: a single corpus covers only part of each expert's activation directions, leaving the model fr…",
+      "title": "No Expert Left Behind: Calibrating MoE Quantization from the Router Itself",
+      "url": "https://arxiv.org/abs/2612.29854"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.29871",
+      "published": "2026-12-21T05:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "model",
+        "inference",
+        "training"
+      ],
+      "score": 7.6,
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.29871v1 Announce Type: new Abstract: Reasoning language models achieve strong accuracy by generating long chain-of-thought (CoT) traces, but these traces dominate inference cost. Prior work reduces this cost using explicit mechanisms such as length penalties, early-exit mechanisms, or distilled shorter traces that constrain output length. In this work, we hypothesize that shorter responses can emerge implicitly from the structure of the training environment by grouping multiple questions into a single prompt together under a shared response budget (measured in response tokens) without any explicit length-based objective. We test t…",
+      "title": "Thinking Fast When You Have No Time: Training Reasoning LLMs Under Time Constraints",
+      "url": "https://arxiv.org/abs/2612.29871"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.30435",
+      "published": "2026-12-21T05:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "model",
+        "inference",
+        "training"
+      ],
+      "score": 7.6,
+      "source": "arXiv cs.CL",
+      "summary": "arXiv:2612.30435v1 Announce Type: new Abstract: Natural language inference is almost always treated as a three-way task with the labels entailment, contradiction and neutral. Natural logic distinguishes seven relations instead, separating for example equivalence from entailment and the denial of a sentence from a merely incompatible sentence, but there is almost no data to learn them from. We build a seven-way training corpus from existing three-way and paraphrase datasets. Each human annotation fixes a set of possible relations, and an LLM decides which member of the set holds. We add pairs manufactured by logical operations and a synthetic…",
+      "title": "Cross Encoders for Natural Logic: Data and Models",
+      "url": "https://arxiv.org/abs/2612.30435"
+    },
+    {
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws",
+      "published": "2026-12-21T19:58:28+00:00",
+      "reasons": [
+        "fresh <12h",
+        "claude",
+        "model"
+      ],
+      "score": 6.9,
+      "source": "AWS Machine Learning Blog",
+      "summary": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock.",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+      "published": "2026-12-21T19:30:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "anthropic",
+        "model"
+      ],
+      "score": 6.9,
+      "source": "TechCrunch AI",
+      "summary": "Pricing will remain the same for both models.",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+    },
+    {
+      "canonical_url": "https://openai.com/index/gpt-ada-physics",
+      "published": "2026-12-21T06:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "gpt",
+        "model"
+      ],
+      "score": 6.9,
+      "source": "OpenAI Blog",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics"
+    },
+    {
+      "canonical_url": "https://openai.com/index/next-generation-game-development",
+      "published": "2026-12-21T05:44:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "openai",
+        "gpt"
+      ],
+      "score": 6.9,
+      "source": "OpenAI Blog",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development"
     }
   ]
 }

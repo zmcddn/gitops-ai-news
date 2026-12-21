@@ -1,18 +1,23 @@
 # Daily AI News
 
-_Last updated: 2026-12-20T10:20:20.598669-07:00._
+_Last updated: 2026-12-21T14:03:32.730304-07:00._
 
-[Read the latest digest](digests/2026-12-20.html)
+[Read the latest digest](digests/2026-12-21.html)
 
 ## Latest top links
 
-- [Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/) — TechCrunch AI
-- [OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem) — The Verge AI
-- [a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld](https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/) — TechCrunch AI
-- [FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/) — TechCrunch AI
+- [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber) — OpenAI Blog
+- [Anthropic debuts new models with controversial restrictions on AI research](https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions) — The Verge AI
+- [RIGI-1: Hill-Climbing Medicine](https://arxiv.org/abs/2612.30445) — arXiv cs.CL
+- [OpenAI wants partners for GPT-Ada, a powerful unreleased AI model](https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/) — TechCrunch AI
+- [OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence](https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/) — TechCrunch AI
+- [Harnessing Frontier Models for Closed-Loop Driving](https://arxiv.org/abs/2612.30158) — arXiv cs.AI
+- [Branch where it Matters: Adaptive Beam Search for Efficient Agentic Search](https://arxiv.org/abs/2612.30423) — arXiv cs.CL
+- [Cyber security LLM training and long-context inference at TrendAI](https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/) — AWS Machine Learning Blog
 
 ## Recent digests
 
+- [2026-12-21](digests/2026-12-21.html)
 - [2026-12-20](digests/2026-12-20.html)
 - [2026-12-19](digests/2026-12-19.html)
 - [2026-12-18](digests/2026-12-18.html)
@@ -42,7 +47,6 @@ _Last updated: 2026-12-20T10:20:20.598669-07:00._
 - [2026-11-22](digests/2026-11-22.html)
 - [2026-11-21](digests/2026-11-21.html)
 - [2026-11-20](digests/2026-11-20.html)
-- [2026-11-19](digests/2026-11-19.html)
 
 ## About this site
 
