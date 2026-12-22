@@ -1,278 +1,264 @@
 {
-  "digest_date": "2026-12-21",
-  "generated_at": "2026-12-21T14:03:32.730304-07:00",
+  "digest_date": "2026-12-22",
+  "generated_at": "2026-12-22T12:19:53.745296-07:00",
   "items": [
     {
-      "canonical_url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "published": "2026-12-21T00:00:00+00:00",
+      "canonical_url": "https://arxiv.org/abs/2612.31832",
+      "published": "2026-12-22T05:00:00+00:00",
       "reasons": [
         "fresh <30h",
-        "openai",
-        "gpt",
         "model",
-        "research",
-        "security"
+        "agent",
+        "benchmark",
+        "inference",
+        "gpu"
       ],
-      "score": 10.2,
-      "source": "OpenAI Blog",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+      "score": 11.0,
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.31832v1 Announce Type: new Abstract: Large language model (LLM) agents can now write GPU kernels that beat vendor libraries on isolated benchmarks, but a kernel that is faster in its harness is not necessarily faster inside a serving engine. While building this system, we saw kernels that were 1.10 times faster in the harness cut end-to-end throughput by 55%, because one instruction form made the driver reserve 3 GiB of memory that would otherwise have held the KV cache. We present Assay, a system that raises the offline generation throughput of a model served by vLLM on one GPU and is designed to run unsupervised for weeks. Assay…",
+      "title": "Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput",
+      "url": "https://arxiv.org/abs/2612.31832"
     },
     {
-      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "published": "2026-12-21T19:00:00+00:00",
+      "canonical_url": "https://arxiv.org/abs/2612.31884",
+      "published": "2026-12-22T05:00:00+00:00",
       "reasons": [
-        "fresh <12h",
-        "anthropic",
+        "fresh <30h",
+        "gpt",
         "claude",
         "model",
-        "research"
+        "agent"
       ],
       "score": 9.3,
-      "source": "The Verge AI",
-      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]",
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.31884v1 Announce Type: new Abstract: LLM agents are starting to decide from experiment dashboards whether to ship the treatment of an A/B test. We simulate 630 online experiments day by day with known ground truth, in seven categories, four of them classic traps: stopping at a significant interim look, a sample ratio mismatch, a secondary metric significant by chance, and Simpson's paradox. With a plain prompt, four open LLMs (1.5-7B) shipped 45-100% of the traps, and a best-practice checklist did not fix this reliably. Three frontier models (Claude Opus 5.5, GPT-6.1, DeepSeek V4 Pro) failed differently: Opus and GPT-6.1 shipped n…",
+      "title": "Don't Let the Agent Peek: A Plan-Locked Statistical Guard for LLM Agents That Decide A/B Tests",
+      "url": "https://arxiv.org/abs/2612.31884"
     },
     {
-      "canonical_url": "https://arxiv.org/abs/2612.30445",
-      "published": "2026-12-21T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "gpt",
-        "model",
-        "agent",
-        "benchmark"
-      ],
-      "score": 9.3,
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.30445v1 Announce Type: new Abstract: We present RIGI-1, a 122B-parameter assistant for healthcare professionals that rivals frontier models. Across nine medical benchmarks, seven of them public, RIGI-1 scores 72.9 on average, up from 64.4 for its base model, Qwen3.5-122B, and within 1.4 points of GPT-6.1 Sol, the highest-scoring model in our evaluation. RIGI-1 has the highest mean score among the open-weight medical models we evaluate, including one several times its size. On MEDEC, NOHARM, AgentClinic and SCT-Public, it scores highest of all models evaluated. Its estimated serving cost per token is about one-fifteenth of the API…",
-      "title": "RIGI-1: Hill-Climbing Medicine",
-      "url": "https://arxiv.org/abs/2612.30445"
-    },
-    {
-      "canonical_url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
-      "published": "2026-12-21T18:05:35+00:00",
-      "reasons": [
-        "fresh <12h",
-        "openai",
-        "gpt",
-        "model"
-      ],
-      "score": 8.6,
-      "source": "TechCrunch AI",
-      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
-    },
-    {
-      "canonical_url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
-      "published": "2026-12-21T16:42:11+00:00",
-      "reasons": [
-        "fresh <12h",
-        "openai",
-        "agent",
-        "chip"
-      ],
-      "score": 8.6,
-      "source": "TechCrunch AI",
-      "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
-      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/"
-    },
-    {
-      "canonical_url": "https://arxiv.org/abs/2612.30158",
-      "published": "2026-12-21T05:00:00+00:00",
+      "canonical_url": "https://arxiv.org/abs/2612.32257",
+      "published": "2026-12-22T05:00:00+00:00",
       "reasons": [
         "fresh <30h",
         "model",
         "agent",
         "training",
-        "multimodal"
+        "developer"
       ],
       "score": 8.4,
       "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.30158v1 Announce Type: new Abstract: Edge cases that induce driving policy failures in simulation can reveal what a policy needs to learn, but often do not provide the expert demonstrations needed to facilitate learning. Common approaches acquire these demonstrations either through reinforcement learning, which requires expensive per-scenario training, or human annotation, which is costly to scale. We instead propose to use the world knowledge and reasoning of frontier models to fill this gap: an agentic driving harness built on top of a multimodal foundation model which serves as a general-purpose solver for challenging scenarios…",
-      "title": "Harnessing Frontier Models for Closed-Loop Driving",
-      "url": "https://arxiv.org/abs/2612.30158"
+      "summary": "arXiv:2612.32257v1 Announce Type: new Abstract: Large language model-based coding agents resolve repository-level software engineering tasks through long-horizon autonomous execution. During such executions, they are prone to process defects that undermine both task resolution and the value of the resulting trajectories as training data. Human developers already mitigate such defects by intervening at runtime, but manual intervention is difficult to scale. To automate and scale it, we can introduce dedicated sub-agents to monitor the rollout, diagnose process defects, and perform remediations. A straightforward remediation is to inject a gui…",
+      "title": "Runtime Intervention for Reliable Coding Agents",
+      "url": "https://arxiv.org/abs/2612.32257"
     },
     {
-      "canonical_url": "https://arxiv.org/abs/2612.30423",
-      "published": "2026-12-21T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "model",
-        "agent",
-        "inference",
-        "research"
-      ],
-      "score": 8.4,
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.30423v1 Announce Type: new Abstract: Efficient agentic search matters as web answer tools and deep-research assistants interleave reasoning with tool calls on complex search problems. Test-time scaling methods such as beam search raise agent accuracy by spending more inference compute to explore candidate actions at every turn. In agentic search this is costly, because each candidate can issue its own tool calls and grow a long trajectory. Much of this cost is wasted: models repeat themselves, so different trajectories often follow similar paths and take near-identical actions. The challenge is to scale inference while keeping cos…",
-      "title": "Branch where it Matters: Adaptive Beam Search for Efficient Agentic Search",
-      "url": "https://arxiv.org/abs/2612.30423"
-    },
-    {
-      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai",
-      "published": "2026-12-21T18:57:41+00:00",
+      "canonical_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "published": "2026-12-22T14:02:46+00:00",
       "reasons": [
         "fresh <12h",
-        "inference",
-        "training",
+        "deepmind",
+        "agent",
         "security"
       ],
-      "score": 7.7,
-      "source": "AWS Machine Learning Blog",
-      "summary": "Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25 seconds while improving detection across every evaluated task.",
-      "title": "Cyber security LLM training and long-context inference at TrendAI",
-      "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/"
+      "score": 8.2,
+      "source": "Google DeepMind Blog",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
     },
     {
-      "canonical_url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
-      "published": "2026-12-21T14:34:10+00:00",
+      "canonical_url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+      "published": "2026-12-21T21:35:40+00:00",
       "reasons": [
-        "fresh <12h",
+        "fresh <30h",
         "openai",
         "model",
-        "research"
+        "security",
+        "enterprise"
       ],
       "score": 7.7,
       "source": "TechCrunch AI",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
     },
     {
-      "canonical_url": "https://arxiv.org/abs/2612.29821",
-      "published": "2026-12-21T05:00:00+00:00",
+      "canonical_url": "https://arxiv.org/abs/2612.31455",
+      "published": "2026-12-22T05:00:00+00:00",
       "reasons": [
         "fresh <30h",
-        "gpt",
+        "model",
         "agent",
         "benchmark"
       ],
       "score": 7.6,
       "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.29821v1 Announce Type: new Abstract: A financial agent can produce a plausible portfolio and still be unsafe to sign. We audit two distinct failure modes on 16 synthetic household-allocation tasks: sensitivity to the evaluator's portfolio benchmark and deference to provided tool-like output. Relative to a declared one-year CRRA surplus benchmark, gpt-5.6-luna has a mean certainty-equivalent gap of 88 basis points of assets, but a two-by-two moment grid moves the dollar gap from $917 to $1,872. The foreign obligation is not the main source of that gap: an optimizer fit at zero remittance loses only $35 when scored at the high remit…",
-      "title": "Verify Before You Sign: Benchmark Sensitivity and Tool-Output Deference in LLM Portfolio Advice",
-      "url": "https://arxiv.org/abs/2612.29821"
+      "summary": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its evaluation remains difficult. Existing benchmarks assess multiple quality dimensions, but aggregate scores can obscure capability-specific failures, while basic validity checks offer limited differentiation among stronger systems. We introduce DeskEval-Slides, a production-aligned benchmark comprising 192 full-deck generation tasks across eight application domains, balancing alignment with real-world…",
+      "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+      "url": "https://arxiv.org/abs/2612.31455"
     },
     {
-      "canonical_url": "https://arxiv.org/abs/2612.29840",
-      "published": "2026-12-21T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "model",
-        "inference",
-        "training"
-      ],
-      "score": 7.6,
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.29840v1 Announce Type: new Abstract: Physics-constrained generative modeling aims to generate realistic physical fields that are both distributionally accurate and physically consistent, with applications to inverse problems, conditional generation, and scientific simulation. Yet these two requirements can impose competing objectives: existing methods typically balance generative and physical losses during training or correct samples at inference, leading to trade-offs among fidelity, consistency, and computational cost. We introduce Physics-Aligned Finite Maps (PAFM), which instead factorizes target construction into distribution…",
-      "title": "Physics-aligned finite maps: Recasting physics-constrained generation as next-state prediction",
-      "url": "https://arxiv.org/abs/2612.29840"
-    },
-    {
-      "canonical_url": "https://arxiv.org/abs/2612.29854",
-      "published": "2026-12-21T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "gpt",
-        "model",
-        "training"
-      ],
-      "score": 7.6,
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.29854v1 Announce Type: new Abstract: Mixture-of-Experts (MoE) architectures are central to scaling large language models, and post-training quantization (PTQ) is essential for their deployment. Methods such as GPTQ rely on calibration data to estimate per-expert Hessians, but in MoE this calibration faces two problems specific to its routing mechanism. (1) \\textbf{Expert starvation}: the Router distributes tokens unevenly, leaving many experts with too few calibration samples for a reliable Hessian. (2) \\textbf{Corpus-biased calibration}: a single corpus covers only part of each expert's activation directions, leaving the model fr…",
-      "title": "No Expert Left Behind: Calibrating MoE Quantization from the Router Itself",
-      "url": "https://arxiv.org/abs/2612.29854"
-    },
-    {
-      "canonical_url": "https://arxiv.org/abs/2612.29871",
-      "published": "2026-12-21T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "model",
-        "inference",
-        "training"
-      ],
-      "score": 7.6,
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.29871v1 Announce Type: new Abstract: Reasoning language models achieve strong accuracy by generating long chain-of-thought (CoT) traces, but these traces dominate inference cost. Prior work reduces this cost using explicit mechanisms such as length penalties, early-exit mechanisms, or distilled shorter traces that constrain output length. In this work, we hypothesize that shorter responses can emerge implicitly from the structure of the training environment by grouping multiple questions into a single prompt together under a shared response budget (measured in response tokens) without any explicit length-based objective. We test t…",
-      "title": "Thinking Fast When You Have No Time: Training Reasoning LLMs Under Time Constraints",
-      "url": "https://arxiv.org/abs/2612.29871"
-    },
-    {
-      "canonical_url": "https://arxiv.org/abs/2612.30435",
-      "published": "2026-12-21T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "model",
-        "inference",
-        "training"
-      ],
-      "score": 7.6,
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.30435v1 Announce Type: new Abstract: Natural language inference is almost always treated as a three-way task with the labels entailment, contradiction and neutral. Natural logic distinguishes seven relations instead, separating for example equivalence from entailment and the denial of a sentence from a merely incompatible sentence, but there is almost no data to learn them from. We build a seven-way training corpus from existing three-way and paraphrase datasets. Each human annotation fixes a set of possible relations, and an LLM decides which member of the set holds. We add pairs manufactured by logical operations and a synthetic…",
-      "title": "Cross Encoders for Natural Logic: Data and Models",
-      "url": "https://arxiv.org/abs/2612.30435"
-    },
-    {
-      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws",
-      "published": "2026-12-21T19:58:28+00:00",
+      "canonical_url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "published": "2026-12-22T19:00:00+00:00",
       "reasons": [
         "fresh <12h",
-        "claude",
-        "model"
-      ],
-      "score": 6.9,
-      "source": "AWS Machine Learning Blog",
-      "summary": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock.",
-      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/"
-    },
-    {
-      "canonical_url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
-      "published": "2026-12-21T19:30:00+00:00",
-      "reasons": [
-        "fresh <12h",
-        "anthropic",
-        "model"
-      ],
-      "score": 6.9,
-      "source": "TechCrunch AI",
-      "summary": "Pricing will remain the same for both models.",
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
-    },
-    {
-      "canonical_url": "https://openai.com/index/gpt-ada-physics",
-      "published": "2026-12-21T06:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "gpt",
-        "model"
-      ],
-      "score": 6.9,
-      "source": "OpenAI Blog",
-      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics"
-    },
-    {
-      "canonical_url": "https://openai.com/index/next-generation-game-development",
-      "published": "2026-12-21T05:44:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "openai",
         "gpt"
       ],
-      "score": 6.9,
+      "score": 6.0,
       "source": "OpenAI Blog",
-      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-      "title": "The next generation of game development",
-      "url": "https://openai.com/index/next-generation-game-development"
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+      "published": "2026-12-22T16:41:50+00:00",
+      "reasons": [
+        "fresh <12h",
+        "agent",
+        "developer"
+      ],
+      "score": 6.0,
+      "source": "TechCrunch AI",
+      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+    },
+    {
+      "canonical_url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
+      "published": "2026-12-21T19:26:41+00:00",
+      "reasons": [
+        "fresh <30h",
+        "anthropic",
+        "claude"
+      ],
+      "score": 6.0,
+      "source": "MIT Technology Review AI",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+      "published": "2026-12-21T17:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "agent",
+        "open source",
+        "funding"
+      ],
+      "score": 6.0,
+      "source": "TechCrunch AI",
+      "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+    },
+    {
+      "canonical_url": "https://openai.com/index/voyager",
+      "published": "2026-12-21T14:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "openai",
+        "research"
+      ],
+      "score": 6.0,
+      "source": "OpenAI Blog",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager"
+    },
+    {
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore",
+      "published": "2026-12-22T16:48:34+00:00",
+      "reasons": [
+        "fresh <12h",
+        "agent"
+      ],
+      "score": 5.2,
+      "source": "AWS Machine Learning Blog",
+      "summary": "The migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS migrates your existing custom evaluators to Amazon Bedrock AgentCore Evaluations. It maps each evaluator to a deployment path, generates handlers, packages with AWS CDK, and validates every migration against your original scores.",
+      "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar",
+      "published": "2026-12-22T15:45:15+00:00",
+      "reasons": [
+        "fresh <12h",
+        "agent"
+      ],
+      "score": 5.2,
+      "source": "TechCrunch AI",
+      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+    },
+    {
+      "canonical_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "published": "2026-12-22T00:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "openai"
+      ],
+      "score": 5.2,
+      "source": "OpenAI Blog",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada"
+    },
+    {
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos",
+      "published": "2026-12-21T18:55:13+00:00",
+      "reasons": [
+        "fresh <30h",
+        "inference",
+        "open source"
+      ],
+      "score": 5.2,
+      "source": "AWS Machine Learning Blog",
+      "summary": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference. A per-app memory system learns your writing preferences over time.",
+      "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
+      "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "published": "2026-12-22T10:41:22+00:00",
+      "reasons": [
+        "fresh <12h",
+        "agent"
+      ],
+      "score": 5.1,
+      "source": "The Verge AI",
+      "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page […]",
+      "title": "Meta Muses can now talk to each other",
+      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "published": "2026-12-21T23:05:26+00:00",
+      "reasons": [
+        "fresh <30h",
+        "chip",
+        "security"
+      ],
+      "score": 5.1,
+      "source": "The Verge AI",
+      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+    },
+    {
+      "canonical_url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+      "published": "2026-12-22T00:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "claude"
+      ],
+      "score": 5.0,
+      "source": "Anthropic Research",
+      "summary": "In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.",
+      "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+      "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter"
     }
   ]
 }

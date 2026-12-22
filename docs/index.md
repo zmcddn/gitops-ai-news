@@ -1,22 +1,23 @@
 # Daily AI News
 
-_Last updated: 2026-12-21T14:03:32.730304-07:00._
+_Last updated: 2026-12-22T12:19:53.745296-07:00._
 
-[Read the latest digest](digests/2026-12-21.html)
+[Read the latest digest](digests/2026-12-22.html)
 
 ## Latest top links
 
-- [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber) — OpenAI Blog
-- [Anthropic debuts new models with controversial restrictions on AI research](https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions) — The Verge AI
-- [RIGI-1: Hill-Climbing Medicine](https://arxiv.org/abs/2612.30445) — arXiv cs.CL
-- [OpenAI wants partners for GPT-Ada, a powerful unreleased AI model](https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/) — TechCrunch AI
-- [OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence](https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/) — TechCrunch AI
-- [Harnessing Frontier Models for Closed-Loop Driving](https://arxiv.org/abs/2612.30158) — arXiv cs.AI
-- [Branch where it Matters: Adaptive Beam Search for Efficient Agentic Search](https://arxiv.org/abs/2612.30423) — arXiv cs.CL
-- [Cyber security LLM training and long-context inference at TrendAI](https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/) — AWS Machine Learning Blog
+- [Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput](https://arxiv.org/abs/2612.31832) — arXiv cs.AI
+- [Don't Let the Agent Peek: A Plan-Locked Statistical Guard for LLM Agents That Decide A/B Tests](https://arxiv.org/abs/2612.31884) — arXiv cs.AI
+- [Runtime Intervention for Reliable Coding Agents](https://arxiv.org/abs/2612.32257) — arXiv cs.AI
+- [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/) — Google DeepMind Blog
+- [OpenAI is loosening restrictions on its models for cybersecurity pros](https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/) — TechCrunch AI
+- [DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation](https://arxiv.org/abs/2612.31455) — arXiv cs.AI
+- [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates) — OpenAI Blog
+- [Cognition brings its AI coding agent Devin to iPhone and iPad](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/) — TechCrunch AI
 
 ## Recent digests
 
+- [2026-12-22](digests/2026-12-22.html)
 - [2026-12-21](digests/2026-12-21.html)
 - [2026-12-20](digests/2026-12-20.html)
 - [2026-12-19](digests/2026-12-19.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-21T14:03:32.730304-07:00._
 - [2026-11-23](digests/2026-11-23.html)
 - [2026-11-22](digests/2026-11-22.html)
 - [2026-11-21](digests/2026-11-21.html)
-- [2026-11-20](digests/2026-11-20.html)
 
 ## About this site
 
