@@ -1,22 +1,23 @@
 # Daily AI News
 
-_Last updated: 2026-12-23T11:59:34.335497-07:00._
+_Last updated: 2026-12-24T11:44:27.338039-07:00._
 
-[Read the latest digest](digests/2026-12-23.html)
+[Read the latest digest](digests/2026-12-24.html)
 
 ## Latest top links
 
-- [Anthropic’s AI models could get better at evading oversight, safety researchers warn](https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards) — The Verge AI
-- [Claude is refusing to do a ton of math now](https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now) — The Verge AI
-- [Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI](https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/) — AWS Machine Learning Blog
-- [Inside Anthropic, AI agents run the show and humans try to catch up](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/) — TechCrunch AI
-- [An update on OpenAI’s approach to safety cases](https://openai.com/index/openai-safety-cases-update) — OpenAI Blog
-- [Mathematicians challenge OpenAI to show its receipts](https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize) — The Verge AI
-- [Centralize your dashboards in AWS Quick with agentic BI migration](https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/) — AWS Machine Learning Blog
-- [Friend’s AI pendant now does errands — for a whopping $999 a month](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/) — TechCrunch AI
+- [OpenAI resumes testing model that wrote poetry and held a wedding](https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident) — The Verge AI
+- [Popular to-do app Things now works with ChatGPT and Claude](https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/) — TechCrunch AI
+- [Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/) — AWS Machine Learning Blog
+- [AI is giving people an extreme case of future shock](https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/) — MIT Technology Review AI
+- [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/) — TechCrunch AI
+- [Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul](https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update) — The Verge AI
+- [Meta employees knew AI answers might ‘drive traffic away from publishers’](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes) — The Verge AI
+- [Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI](https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/) — AWS Machine Learning Blog
 
 ## Recent digests
 
+- [2026-12-24](digests/2026-12-24.html)
 - [2026-12-23](digests/2026-12-23.html)
 - [2026-12-22](digests/2026-12-22.html)
 - [2026-12-21](digests/2026-12-21.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-23T11:59:34.335497-07:00._
 - [2026-11-25](digests/2026-11-25.html)
 - [2026-11-24](digests/2026-11-24.html)
 - [2026-11-23](digests/2026-11-23.html)
-- [2026-11-22](digests/2026-11-22.html)
 
 ## About this site
 
