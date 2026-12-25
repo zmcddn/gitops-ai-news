@@ -1,22 +1,23 @@
 # Daily AI News
 
-_Last updated: 2026-12-24T11:44:27.338039-07:00._
+_Last updated: 2026-12-25T11:43:19.960746-07:00._
 
-[Read the latest digest](digests/2026-12-24.html)
+[Read the latest digest](digests/2026-12-25.html)
 
 ## Latest top links
 
-- [OpenAI resumes testing model that wrote poetry and held a wedding](https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident) — The Verge AI
-- [Popular to-do app Things now works with ChatGPT and Claude](https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/) — TechCrunch AI
-- [Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/) — AWS Machine Learning Blog
-- [AI is giving people an extreme case of future shock](https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/) — MIT Technology Review AI
-- [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/) — TechCrunch AI
-- [Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul](https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update) — The Verge AI
-- [Meta employees knew AI answers might ‘drive traffic away from publishers’](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes) — The Verge AI
-- [Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI](https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/) — AWS Machine Learning Blog
+- [Capabilities of Gemini 4 in Medicine](https://arxiv.org/abs/2612.38225) — arXiv cs.AI
+- [(Why) Are AI Models Dishonest?](https://arxiv.org/abs/2612.37768) — arXiv cs.AI
+- [Social Lens: Simulating and Benchmarking the Social Behavior of Language Models in Social Deduction Games](https://arxiv.org/abs/2612.38043) — arXiv cs.AI
+- [Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics](https://arxiv.org/abs/2612.38051) — arXiv cs.AI
+- [In defense of OpenAI’s anti-capitalist poet AI agents](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/) — TechCrunch AI
+- [Jensen Huang and the dark side of the founder myth](https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth) — The Verge AI
+- [Small Language Models as Autonomous Operational Agents](https://arxiv.org/abs/2612.38017) — arXiv cs.AI
+- [KDA: Kernel Design Agents](https://arxiv.org/abs/2612.38337) — arXiv cs.AI
 
 ## Recent digests
 
+- [2026-12-25](digests/2026-12-25.html)
 - [2026-12-24](digests/2026-12-24.html)
 - [2026-12-23](digests/2026-12-23.html)
 - [2026-12-22](digests/2026-12-22.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-24T11:44:27.338039-07:00._
 - [2026-11-26](digests/2026-11-26.html)
 - [2026-11-25](digests/2026-11-25.html)
 - [2026-11-24](digests/2026-11-24.html)
-- [2026-11-23](digests/2026-11-23.html)
 
 ## About this site
 
