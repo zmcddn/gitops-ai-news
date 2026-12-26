@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily AI News — 2026-12-26</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 2rem 1rem 4rem;
+    }
+    h1, h2, h3 { line-height: 1.25; }
+    a { text-underline-offset: 0.15em; }
+    code {
+      padding: 0.1rem 0.25rem;
+      border-radius: 0.25rem;
+      background: color-mix(in srgb, CanvasText 10%, transparent);
+    }
+    li { margin: 0.35rem 0; }
+    hr { margin: 2rem 0; }
+    .nav { margin-bottom: 2rem; color: color-mix(in srgb, CanvasText 70%, transparent); }
+  </style>
+</head>
+<body>
+<div class="nav"><a href="../index.html">Home</a></div>
+<h1>Daily AI News — 2026-12-26</h1>
+<p><em>Generated at 2026-12-26T10:40:21.237240-07:00 by a GitHub Actions GitOps pipeline.</em></p>
+<h2 id="top-stories">Top stories</h2>
+<ul>
+<li><a href="https://arxiv.org/abs/2612.40075" rel="noopener noreferrer">QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime</a> — arXiv cs.AI, 2026-12-26 05:00 UTC. Score 11.8 — arXiv:2612.40075v1 Announce Type: new Abstract: Most AI benchmarks pause the environment while a model thinks, but real-world tasks such as robotics and live software run on a clock. We introduce QuickGameBench, a benchmark of 20 short browser games (at most one minute each) where humans and AI play through the same screen and controls without pausing. Across 18 AI systems (3 trials per game each) and a five-person human panel, a clear gap remains. Humans average 0.793 (clearing 72% of runs), while the strongest AI system, OpenAI&#x27;s live-video desktop agent Skydive (GPT-6.1 Terra), reaches 0.605 (31/60 trials cleared), nearly 34x higher than…</li>
+<li><a href="https://arxiv.org/abs/2612.39780" rel="noopener noreferrer">What Language Model Agents Can Infer from the Weights of DNA and Protein Models</a> — arXiv cs.AI, 2026-12-26 05:00 UTC. Score 7.6 — arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences, which task it learned and which motifs it recognises. We tested five large language models (LLMs), two frontier and three open-weight, in a Python sandbox that prohibited forward passes and Internet access. We scrambled each target&#x27;s weights without changing its function and varied the information available to the agent. From weig…</li>
+<li><a href="https://arxiv.org/abs/2612.39943" rel="noopener noreferrer">Inference-Time Attention Manipulation</a> — arXiv cs.AI, 2026-12-26 05:00 UTC. Score 7.6 — arXiv:2612.39943v1 Announce Type: new Abstract: Open-weight language models expose their internal computation at inference time, creating a safety surface that is not captured by robustness to adversarial prompts alone. We introduce a novel white-box threat model based on region-level attention manipulation, which tests refusal behavior by steering or cutting attention between semantic regions of a conversation. Under this threat model, each manipulation modifies inference-time attention while holding model parameters fixed, requiring neither training nor adversarial prompt optimization. Attention cutting from the decision region to the harm…</li>
+<li><a href="https://arxiv.org/abs/2612.40172" rel="noopener noreferrer">Recorded scores allow activation-based safety monitors to be maintained across language model updates</a> — arXiv cs.AI, 2026-12-26 05:00 UTC. Score 7.6 — arXiv:2612.40172v1 Announce Type: new Abstract: Activation-based safety monitors use a language model&#x27;s hidden states to assign each prompt a harmfulness score. Because fine-tuning and editing can alter these representations, deployed monitors may require adaptation. Prior studies explored retraining with labeled prompts and activation realignment using the original model or its stored activations. We introduce Archive Porting (ArcPort), which uses logged prompts and their scores, without the original model or its activations, to select a layer and train a monitor. We evaluated ArcPort on six benchmarks across 39 updates of eight models. Aft…</li>
+<li><a href="https://arxiv.org/abs/2612.39960" rel="noopener noreferrer">Local Large Language Models on a Consumer Mac Approach Cloud Accuracy but Lag on Long Contexts</a> — arXiv cs.CL, 2026-12-26 05:00 UTC. Score 7.6 — arXiv:2612.39960v1 Announce Type: new Abstract: Cloud LLMs send every prompt to a third party and charge per token, which is not acceptable for sensitive documents and is prohibitively expensive for large batch jobs. Work on quantization, memory management and edge inference has made local models viable, but this work is typically done in isolation with different hardware and test sets, so there is no real comparison of a local system against hosted models under the same set of requests. This paper sets out to close that gap on standard consumer hardware. We deployed a private, OpenAI-compatible MLX server on an Apple M4 Pro with 48 GB of un…</li>
+<li><a href="https://arxiv.org/abs/2612.40127" rel="noopener noreferrer">When Models Prefer What Humans Strongly Reject: Revision in Open-Ended Domains</a> — arXiv cs.CL, 2026-12-26 05:00 UTC. Score 7.6 — arXiv:2612.40127v1 Announce Type: new Abstract: AI systems increasingly use frontier language models both to improve an answer and to judge whether it improved. This couples the optimizer to an evaluator that may share its blind spots. We introduce SlopBench, a stress test for this failure mode in open-ended conceptual domains, where no binary verifier can determine whether a revision improved the answer. SlopBench follows 50 answers written by Opus 4.8 through sixteen rounds of recursive revision and evaluates them with five Claude-family and three GPT-family judges. After sixteen rounds, Claude judges choose the deeply revised endpoint ove…</li>
+<li><a href="https://arxiv.org/abs/2612.40183" rel="noopener noreferrer">LiveDraft: Speculative Revision for Streaming Vision-Language Inference</a> — arXiv cs.CL, 2026-12-26 05:00 UTC. Score 7.6 — arXiv:2612.40183v1 Announce Type: new Abstract: Vision-language models (VLMs) are widely deployed on continuous visual streams for live video commentary, proactive assistance, and real-time control in dynamic graphical interfaces and games. Existing streaming VLMs perceive sequentially and write once: the trigger-then-decode loop decodes every update from scratch; each update costs a full serial decoding pass, and premature or redundant outputs accumulate. We introduce LiveDraft, a training-free inference framework that reformulates streaming vision-language inference as speculative revision through a verify-then-revise loop. LiveDraft keeps…</li>
+<li><a href="https://arxiv.org/abs/2612.40512" rel="noopener noreferrer">When Wrong Answers Sound Coherent: Evaluating Answer-Conditioned Explanatory Generation in LLMs</a> — arXiv cs.CL, 2026-12-26 05:00 UTC. Score 7.6 — arXiv:2612.40512v1 Announce Type: new Abstract: Large language models are increasingly asked to explain their answers, but a well-written explanation need not support a correct conclusion. We ask what happens when a model must justify a previously selected answer, including cases where that answer disagrees with the benchmark key. We introduce Answer-Conditioned Trace Probing (ACTP), an evaluation protocol that compares freely generated explanations with explanations produced after an answer has been supplied. We apply ACTP to 397 abductive-reasoning problems using Qwen2.5-7B-Instruct and LLaMA-3.1-8B-Instruct across five pragmatic prompt fr…</li>
+<li><a href="https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/" rel="noopener noreferrer">2026 was the year AI pace-quitting became a thing</a> — TechCrunch AI, 2026-12-25 23:25 UTC. Score 5.2 — Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.</li>
+</ul>
+<h2 id="signals-to-watch">Signals to watch</h2>
+<ul>
+<li>Most represented sources: arXiv cs.AI (4), arXiv cs.CL (4), TechCrunch AI (1).</li>
+<li>Recurring themes: model (8), training (4), benchmark (3), inference (3), openai (2), gpt (2), agent (2), robotics (1).</li>
+<li>Review the raw JSON output in <code>data/items/</code> if you want to audit scoring or feed coverage.</li>
+</ul>
+<h2 id="all-links">All links</h2>
+<ul>
+<li><a href="https://arxiv.org/abs/2612.40075" rel="noopener noreferrer">QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime</a> — arXiv cs.AI</li>
+<li><a href="https://arxiv.org/abs/2612.39780" rel="noopener noreferrer">What Language Model Agents Can Infer from the Weights of DNA and Protein Models</a> — arXiv cs.AI</li>
+<li><a href="https://arxiv.org/abs/2612.39943" rel="noopener noreferrer">Inference-Time Attention Manipulation</a> — arXiv cs.AI</li>
+<li><a href="https://arxiv.org/abs/2612.40172" rel="noopener noreferrer">Recorded scores allow activation-based safety monitors to be maintained across language model updates</a> — arXiv cs.AI</li>
+<li><a href="https://arxiv.org/abs/2612.39960" rel="noopener noreferrer">Local Large Language Models on a Consumer Mac Approach Cloud Accuracy but Lag on Long Contexts</a> — arXiv cs.CL</li>
+<li><a href="https://arxiv.org/abs/2612.40127" rel="noopener noreferrer">When Models Prefer What Humans Strongly Reject: Revision in Open-Ended Domains</a> — arXiv cs.CL</li>
+<li><a href="https://arxiv.org/abs/2612.40183" rel="noopener noreferrer">LiveDraft: Speculative Revision for Streaming Vision-Language Inference</a> — arXiv cs.CL</li>
+<li><a href="https://arxiv.org/abs/2612.40512" rel="noopener noreferrer">When Wrong Answers Sound Coherent: Evaluating Answer-Conditioned Explanatory Generation in LLMs</a> — arXiv cs.CL</li>
+<li><a href="https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/" rel="noopener noreferrer">2026 was the year AI pace-quitting became a thing</a> — TechCrunch AI</li>
+</ul>
+<hr>
+<h3 id="pipeline-metadata">Pipeline metadata</h3>
+<ul>
+<li>Selected items: 9</li>
+<li>AI summarization: deterministic fallback</li>
+<li>Source data: <code>data/items/</code> in this repository</li>
+</ul>
+</body>
+</html>

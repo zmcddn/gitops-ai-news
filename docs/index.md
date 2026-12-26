@@ -1,22 +1,23 @@
 # Daily AI News
 
-_Last updated: 2026-12-25T11:43:19.960746-07:00._
+_Last updated: 2026-12-26T10:40:21.237240-07:00._
 
-[Read the latest digest](digests/2026-12-25.html)
+[Read the latest digest](digests/2026-12-26.html)
 
 ## Latest top links
 
-- [Capabilities of Gemini 4 in Medicine](https://arxiv.org/abs/2612.38225) — arXiv cs.AI
-- [(Why) Are AI Models Dishonest?](https://arxiv.org/abs/2612.37768) — arXiv cs.AI
-- [Social Lens: Simulating and Benchmarking the Social Behavior of Language Models in Social Deduction Games](https://arxiv.org/abs/2612.38043) — arXiv cs.AI
-- [Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics](https://arxiv.org/abs/2612.38051) — arXiv cs.AI
-- [In defense of OpenAI’s anti-capitalist poet AI agents](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/) — TechCrunch AI
-- [Jensen Huang and the dark side of the founder myth](https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth) — The Verge AI
-- [Small Language Models as Autonomous Operational Agents](https://arxiv.org/abs/2612.38017) — arXiv cs.AI
-- [KDA: Kernel Design Agents](https://arxiv.org/abs/2612.38337) — arXiv cs.AI
+- [QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime](https://arxiv.org/abs/2612.40075) — arXiv cs.AI
+- [What Language Model Agents Can Infer from the Weights of DNA and Protein Models](https://arxiv.org/abs/2612.39780) — arXiv cs.AI
+- [Inference-Time Attention Manipulation](https://arxiv.org/abs/2612.39943) — arXiv cs.AI
+- [Recorded scores allow activation-based safety monitors to be maintained across language model updates](https://arxiv.org/abs/2612.40172) — arXiv cs.AI
+- [Local Large Language Models on a Consumer Mac Approach Cloud Accuracy but Lag on Long Contexts](https://arxiv.org/abs/2612.39960) — arXiv cs.CL
+- [When Models Prefer What Humans Strongly Reject: Revision in Open-Ended Domains](https://arxiv.org/abs/2612.40127) — arXiv cs.CL
+- [LiveDraft: Speculative Revision for Streaming Vision-Language Inference](https://arxiv.org/abs/2612.40183) — arXiv cs.CL
+- [When Wrong Answers Sound Coherent: Evaluating Answer-Conditioned Explanatory Generation in LLMs](https://arxiv.org/abs/2612.40512) — arXiv cs.CL
 
 ## Recent digests
 
+- [2026-12-26](digests/2026-12-26.html)
 - [2026-12-25](digests/2026-12-25.html)
 - [2026-12-24](digests/2026-12-24.html)
 - [2026-12-23](digests/2026-12-23.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-25T11:43:19.960746-07:00._
 - [2026-11-27](digests/2026-11-27.html)
 - [2026-11-26](digests/2026-11-26.html)
 - [2026-11-25](digests/2026-11-25.html)
-- [2026-11-24](digests/2026-11-24.html)
 
 ## About this site
 
