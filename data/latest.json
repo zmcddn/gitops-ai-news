@@ -1,143 +1,55 @@
 {
-  "digest_date": "2026-12-26",
-  "generated_at": "2026-12-26T10:40:21.237240-07:00",
+  "digest_date": "2026-12-27",
+  "generated_at": "2026-12-27T11:04:09.254523-07:00",
   "items": [
     {
-      "canonical_url": "https://arxiv.org/abs/2612.40075",
-      "published": "2026-12-26T05:00:00+00:00",
+      "canonical_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "published": "2026-12-27T14:50:31+00:00",
       "reasons": [
-        "fresh <30h",
-        "openai",
-        "gpt",
-        "model",
-        "agent",
-        "benchmark",
-        "robotics"
+        "fresh <12h",
+        "gemini"
       ],
-      "score": 11.8,
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.40075v1 Announce Type: new Abstract: Most AI benchmarks pause the environment while a model thinks, but real-world tasks such as robotics and live software run on a clock. We introduce QuickGameBench, a benchmark of 20 short browser games (at most one minute each) where humans and AI play through the same screen and controls without pausing. Across 18 AI systems (3 trials per game each) and a five-person human panel, a clear gap remains. Humans average 0.793 (clearing 72% of runs), while the strongest AI system, OpenAI's live-video desktop agent Skydive (GPT-6.1 Terra), reaches 0.605 (31/60 trials cleared), nearly 34x higher than…",
-      "title": "QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime",
-      "url": "https://arxiv.org/abs/2612.40075"
+      "score": 5.4,
+      "source": "Google DeepMind Blog",
+      "summary": "",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
     },
     {
-      "canonical_url": "https://arxiv.org/abs/2612.39780",
-      "published": "2026-12-26T05:00:00+00:00",
+      "canonical_url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+      "published": "2026-12-27T17:00:00+00:00",
       "reasons": [
-        "fresh <30h",
-        "model",
-        "agent",
-        "training"
+        "fresh <12h"
       ],
-      "score": 7.6,
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences, which task it learned and which motifs it recognises. We tested five large language models (LLMs), two frontier and three open-weight, in a Python sandbox that prohibited forward passes and Internet access. We scrambled each target's weights without changing its function and varied the information available to the agent. From weig…",
-      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
-      "url": "https://arxiv.org/abs/2612.39780"
-    },
-    {
-      "canonical_url": "https://arxiv.org/abs/2612.39943",
-      "published": "2026-12-26T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "model",
-        "inference",
-        "training"
-      ],
-      "score": 7.6,
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.39943v1 Announce Type: new Abstract: Open-weight language models expose their internal computation at inference time, creating a safety surface that is not captured by robustness to adversarial prompts alone. We introduce a novel white-box threat model based on region-level attention manipulation, which tests refusal behavior by steering or cutting attention between semantic regions of a conversation. Under this threat model, each manipulation modifies inference-time attention while holding model parameters fixed, requiring neither training nor adversarial prompt optimization. Attention cutting from the decision region to the harm…",
-      "title": "Inference-Time Attention Manipulation",
-      "url": "https://arxiv.org/abs/2612.39943"
-    },
-    {
-      "canonical_url": "https://arxiv.org/abs/2612.40172",
-      "published": "2026-12-26T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "model",
-        "benchmark",
-        "training"
-      ],
-      "score": 7.6,
-      "source": "arXiv cs.AI",
-      "summary": "arXiv:2612.40172v1 Announce Type: new Abstract: Activation-based safety monitors use a language model's hidden states to assign each prompt a harmfulness score. Because fine-tuning and editing can alter these representations, deployed monitors may require adaptation. Prior studies explored retraining with labeled prompts and activation realignment using the original model or its stored activations. We introduce Archive Porting (ArcPort), which uses logged prompts and their scores, without the original model or its activations, to select a layer and train a monitor. We evaluated ArcPort on six benchmarks across 39 updates of eight models. Aft…",
-      "title": "Recorded scores allow activation-based safety monitors to be maintained across language model updates",
-      "url": "https://arxiv.org/abs/2612.40172"
-    },
-    {
-      "canonical_url": "https://arxiv.org/abs/2612.39960",
-      "published": "2026-12-26T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "openai",
-        "model",
-        "inference"
-      ],
-      "score": 7.6,
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.39960v1 Announce Type: new Abstract: Cloud LLMs send every prompt to a third party and charge per token, which is not acceptable for sensitive documents and is prohibitively expensive for large batch jobs. Work on quantization, memory management and edge inference has made local models viable, but this work is typically done in isolation with different hardware and test sets, so there is no real comparison of a local system against hosted models under the same set of requests. This paper sets out to close that gap on standard consumer hardware. We deployed a private, OpenAI-compatible MLX server on an Apple M4 Pro with 48 GB of un…",
-      "title": "Local Large Language Models on a Consumer Mac Approach Cloud Accuracy but Lag on Long Contexts",
-      "url": "https://arxiv.org/abs/2612.39960"
-    },
-    {
-      "canonical_url": "https://arxiv.org/abs/2612.40127",
-      "published": "2026-12-26T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "gpt",
-        "claude",
-        "model"
-      ],
-      "score": 7.6,
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.40127v1 Announce Type: new Abstract: AI systems increasingly use frontier language models both to improve an answer and to judge whether it improved. This couples the optimizer to an evaluator that may share its blind spots. We introduce SlopBench, a stress test for this failure mode in open-ended conceptual domains, where no binary verifier can determine whether a revision improved the answer. SlopBench follows 50 answers written by Opus 4.8 through sixteen rounds of recursive revision and evaluates them with five Claude-family and three GPT-family judges. After sixteen rounds, Claude judges choose the deeply revised endpoint ove…",
-      "title": "When Models Prefer What Humans Strongly Reject: Revision in Open-Ended Domains",
-      "url": "https://arxiv.org/abs/2612.40127"
-    },
-    {
-      "canonical_url": "https://arxiv.org/abs/2612.40183",
-      "published": "2026-12-26T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "model",
-        "inference",
-        "training"
-      ],
-      "score": 7.6,
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.40183v1 Announce Type: new Abstract: Vision-language models (VLMs) are widely deployed on continuous visual streams for live video commentary, proactive assistance, and real-time control in dynamic graphical interfaces and games. Existing streaming VLMs perceive sequentially and write once: the trigger-then-decode loop decodes every update from scratch; each update costs a full serial decoding pass, and premature or redundant outputs accumulate. We introduce LiveDraft, a training-free inference framework that reformulates streaming vision-language inference as speculative revision through a verify-then-revise loop. LiveDraft keeps…",
-      "title": "LiveDraft: Speculative Revision for Streaming Vision-Language Inference",
-      "url": "https://arxiv.org/abs/2612.40183"
-    },
-    {
-      "canonical_url": "https://arxiv.org/abs/2612.40512",
-      "published": "2026-12-26T05:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "llama",
-        "model",
-        "benchmark"
-      ],
-      "score": 7.6,
-      "source": "arXiv cs.CL",
-      "summary": "arXiv:2612.40512v1 Announce Type: new Abstract: Large language models are increasingly asked to explain their answers, but a well-written explanation need not support a correct conclusion. We ask what happens when a model must justify a previously selected answer, including cases where that answer disagrees with the benchmark key. We introduce Answer-Conditioned Trace Probing (ACTP), an evaluation protocol that compares freely generated explanations with explanations produced after an answer has been supplied. We apply ACTP to 397 abductive-reasoning problems using Qwen2.5-7B-Instruct and LLaMA-3.1-8B-Instruct across five pragmatic prompt fr…",
-      "title": "When Wrong Answers Sound Coherent: Evaluating Answer-Conditioned Explanatory Generation in LLMs",
-      "url": "https://arxiv.org/abs/2612.40512"
-    },
-    {
-      "canonical_url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
-      "published": "2026-12-25T23:25:29+00:00",
-      "reasons": [
-        "fresh <30h",
-        "regulation",
-        "research"
-      ],
-      "score": 5.2,
+      "score": 3.5,
       "source": "TechCrunch AI",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "published": "2026-12-26T21:30:32+00:00",
+      "reasons": [
+        "fresh <30h"
+      ],
+      "score": 2.7,
+      "source": "TechCrunch AI",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+      "published": "2026-12-26T18:25:12+00:00",
+      "reasons": [
+        "fresh <30h"
+      ],
+      "score": 2.7,
+      "source": "TechCrunch AI",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
     }
   ]
 }

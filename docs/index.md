@@ -1,22 +1,19 @@
 # Daily AI News
 
-_Last updated: 2026-12-26T10:40:21.237240-07:00._
+_Last updated: 2026-12-27T11:04:09.254523-07:00._
 
-[Read the latest digest](digests/2026-12-26.html)
+[Read the latest digest](digests/2026-12-27.html)
 
 ## Latest top links
 
-- [QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime](https://arxiv.org/abs/2612.40075) — arXiv cs.AI
-- [What Language Model Agents Can Infer from the Weights of DNA and Protein Models](https://arxiv.org/abs/2612.39780) — arXiv cs.AI
-- [Inference-Time Attention Manipulation](https://arxiv.org/abs/2612.39943) — arXiv cs.AI
-- [Recorded scores allow activation-based safety monitors to be maintained across language model updates](https://arxiv.org/abs/2612.40172) — arXiv cs.AI
-- [Local Large Language Models on a Consumer Mac Approach Cloud Accuracy but Lag on Long Contexts](https://arxiv.org/abs/2612.39960) — arXiv cs.CL
-- [When Models Prefer What Humans Strongly Reject: Revision in Open-Ended Domains](https://arxiv.org/abs/2612.40127) — arXiv cs.CL
-- [LiveDraft: Speculative Revision for Streaming Vision-Language Inference](https://arxiv.org/abs/2612.40183) — arXiv cs.CL
-- [When Wrong Answers Sound Coherent: Evaluating Answer-Conditioned Explanatory Generation in LLMs](https://arxiv.org/abs/2612.40512) — arXiv cs.CL
+- [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) — Google DeepMind Blog
+- [Asia-Pacific ends 2026 on high cyber alert](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/) — TechCrunch AI
+- [North Korean crypto hacks are reportedly powered by AI and social engineering](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/) — TechCrunch AI
+- [Study finds AI chatbots abandon safe medical advice when users push back](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/) — TechCrunch AI
 
 ## Recent digests
 
+- [2026-12-27](digests/2026-12-27.html)
 - [2026-12-26](digests/2026-12-26.html)
 - [2026-12-25](digests/2026-12-25.html)
 - [2026-12-24](digests/2026-12-24.html)
@@ -46,7 +43,6 @@ _Last updated: 2026-12-26T10:40:21.237240-07:00._
 - [2026-11-28](digests/2026-11-28.html)
 - [2026-11-27](digests/2026-11-27.html)
 - [2026-11-26](digests/2026-11-26.html)
-- [2026-11-25](digests/2026-11-25.html)
 
 ## About this site
 
