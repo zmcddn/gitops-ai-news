@@ -1,18 +1,23 @@
 # Daily AI News
 
-_Last updated: 2026-12-27T11:04:09.254523-07:00._
+_Last updated: 2026-12-28T15:28:38.978408-07:00._
 
-[Read the latest digest](digests/2026-12-27.html)
+[Read the latest digest](digests/2026-12-28.html)
 
 ## Latest top links
 
-- [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) — Google DeepMind Blog
-- [Asia-Pacific ends 2026 on high cyber alert](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/) — TechCrunch AI
-- [North Korean crypto hacks are reportedly powered by AI and social engineering](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/) — TechCrunch AI
-- [Study finds AI chatbots abandon safe medical advice when users push back](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/) — TechCrunch AI
+- [How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/) — AWS Machine Learning Blog
+- [Introducing Amazon Bedrock Managed Agents for OpenAI (preview)](https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/) — AWS Machine Learning Blog
+- [When OpenAI ships your roadmap: 5 lessons for AI founders in 2027](https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/) — TechCrunch AI
+- [Google says it’s adding guardrails to prevent Gemini from weakening cryptography](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/) — TechCrunch AI
+- [Can a word-guessing game keep AI under control?](https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/) — TechCrunch AI
+- [Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/) — AWS Machine Learning Blog
+- [Trump refuses to sign tougher AI export control bill — but will let it become law](https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act) — The Verge AI
+- [The year AI broke our faith in the written world](https://www.theverge.com/tech/1062023/pangram-ai-writing-2026) — The Verge AI
 
 ## Recent digests
 
+- [2026-12-28](digests/2026-12-28.html)
 - [2026-12-27](digests/2026-12-27.html)
 - [2026-12-26](digests/2026-12-26.html)
 - [2026-12-25](digests/2026-12-25.html)
@@ -42,7 +47,6 @@ _Last updated: 2026-12-27T11:04:09.254523-07:00._
 - [2026-11-29](digests/2026-11-29.html)
 - [2026-11-28](digests/2026-11-28.html)
 - [2026-11-27](digests/2026-11-27.html)
-- [2026-11-26](digests/2026-11-26.html)
 
 ## About this site
 
