@@ -1,22 +1,23 @@
 # Daily AI News
 
-_Last updated: 2026-12-28T15:28:38.978408-07:00._
+_Last updated: 2026-12-29T12:57:52.626585-07:00._
 
-[Read the latest digest](digests/2026-12-28.html)
+[Read the latest digest](digests/2026-12-29.html)
 
 ## Latest top links
 
-- [How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/) — AWS Machine Learning Blog
-- [Introducing Amazon Bedrock Managed Agents for OpenAI (preview)](https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/) — AWS Machine Learning Blog
-- [When OpenAI ships your roadmap: 5 lessons for AI founders in 2027](https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/) — TechCrunch AI
-- [Google says it’s adding guardrails to prevent Gemini from weakening cryptography](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/) — TechCrunch AI
-- [Can a word-guessing game keep AI under control?](https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/) — TechCrunch AI
-- [Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/) — AWS Machine Learning Blog
-- [Trump refuses to sign tougher AI export control bill — but will let it become law](https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act) — The Verge AI
-- [The year AI broke our faith in the written world](https://www.theverge.com/tech/1062023/pangram-ai-writing-2026) — The Verge AI
+- [No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/) — AWS Machine Learning Blog
+- [Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner) — The Verge AI
+- [The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/) — Google AI Blog
+- [PlayStation has been training AI on your personal data for months](https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training) — The Verge AI
+- [Reuse Layer: What compounds when AI engineers leave the room](https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/) — AWS Machine Learning Blog
+- [Claude’s office suite is a logical step toward workplace slopification](https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop) — The Verge AI
+- [A guide to Congress’ big plans for Big Tech](https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers) — The Verge AI
+- [Nvidia’s biggest startup bets since 2023, from AI labs to robots](https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/) — TechCrunch AI
 
 ## Recent digests
 
+- [2026-12-29](digests/2026-12-29.html)
 - [2026-12-28](digests/2026-12-28.html)
 - [2026-12-27](digests/2026-12-27.html)
 - [2026-12-26](digests/2026-12-26.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-28T15:28:38.978408-07:00._
 - [2026-11-30](digests/2026-11-30.html)
 - [2026-11-29](digests/2026-11-29.html)
 - [2026-11-28](digests/2026-11-28.html)
-- [2026-11-27](digests/2026-11-27.html)
 
 ## About this site
 
