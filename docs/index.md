@@ -1,22 +1,23 @@
 # Daily AI News
 
-_Last updated: 2026-12-29T12:57:52.626585-07:00._
+_Last updated: 2026-12-30T16:30:11.829164-07:00._
 
-[Read the latest digest](digests/2026-12-29.html)
+[Read the latest digest](digests/2026-12-30.html)
 
 ## Latest top links
 
-- [No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/) — AWS Machine Learning Blog
-- [Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner) — The Verge AI
-- [The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/) — Google AI Blog
-- [PlayStation has been training AI on your personal data for months](https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training) — The Verge AI
-- [Reuse Layer: What compounds when AI engineers leave the room](https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/) — AWS Machine Learning Blog
-- [Claude’s office suite is a logical step toward workplace slopification](https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop) — The Verge AI
-- [A guide to Congress’ big plans for Big Tech](https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers) — The Verge AI
-- [Nvidia’s biggest startup bets since 2023, from AI labs to robots](https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/) — TechCrunch AI
+- [Lightweight Detection of AI-Generated Text Across Domains: A Comparative Study of TF-IDF and Sentence Embedding Classifiers on the HC3 Benchmark](https://arxiv.org/abs/2612.42461) — arXiv cs.CL
+- [The Intelligence Control Plane: Optimizing Intelligence per Joule and per Dollar for Agentic Tasks](https://arxiv.org/abs/2612.42955) — arXiv cs.CL
+- [How Senpex built a logistics MCP server on Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/) — AWS Machine Learning Blog
+- [Google’s Gemini AI code breach is being investigated by the FBI](https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi) — The Verge AI
+- [Nvidia funded an explosion of AI companies — now it might leave them hanging](https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing) — The Verge AI
+- [Limited Benefits of Artificial Language Pre-pretraining in Low-Resource Settings: Evidence from 19 Languages](https://arxiv.org/abs/2612.42366) — arXiv cs.CL
+- [Put the Gold Labels on the Shortcut-Breaking Data: Label Allocation for Robust Distillation from LLM Teachers](https://arxiv.org/abs/2612.42458) — arXiv cs.CL
+- [From first sign-in to working app: AWS Quick User Group – Bengaluru](https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/) — AWS Machine Learning Blog
 
 ## Recent digests
 
+- [2026-12-30](digests/2026-12-30.html)
 - [2026-12-29](digests/2026-12-29.html)
 - [2026-12-28](digests/2026-12-28.html)
 - [2026-12-27](digests/2026-12-27.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-29T12:57:52.626585-07:00._
 - [2026-12-02](digests/2026-12-02.html)
 - [2026-11-30](digests/2026-11-30.html)
 - [2026-11-29](digests/2026-11-29.html)
-- [2026-11-28](digests/2026-11-28.html)
 
 ## About this site
 
