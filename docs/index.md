@@ -1,22 +1,21 @@
 # Daily AI News
 
-_Last updated: 2026-12-30T16:30:11.829164-07:00._
+_Last updated: 2026-12-31T12:50:51.546046-07:00._
 
-[Read the latest digest](digests/2026-12-30.html)
+[Read the latest digest](digests/2026-12-31.html)
 
 ## Latest top links
 
-- [Lightweight Detection of AI-Generated Text Across Domains: A Comparative Study of TF-IDF and Sentence Embedding Classifiers on the HC3 Benchmark](https://arxiv.org/abs/2612.42461) — arXiv cs.CL
-- [The Intelligence Control Plane: Optimizing Intelligence per Joule and per Dollar for Agentic Tasks](https://arxiv.org/abs/2612.42955) — arXiv cs.CL
-- [How Senpex built a logistics MCP server on Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/) — AWS Machine Learning Blog
-- [Google’s Gemini AI code breach is being investigated by the FBI](https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi) — The Verge AI
-- [Nvidia funded an explosion of AI companies — now it might leave them hanging](https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing) — The Verge AI
-- [Limited Benefits of Artificial Language Pre-pretraining in Low-Resource Settings: Evidence from 19 Languages](https://arxiv.org/abs/2612.42366) — arXiv cs.CL
-- [Put the Gold Labels on the Shortcut-Breaking Data: Label Allocation for Robust Distillation from LLM Teachers](https://arxiv.org/abs/2612.42458) — arXiv cs.CL
-- [From first sign-in to working app: AWS Quick User Group – Bengaluru](https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/) — AWS Machine Learning Blog
+- [Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters](https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/) — AWS Machine Learning Blog
+- [The AI graveyard: a running list of projects and startups that didn’t make it](https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/) — TechCrunch AI
+- [AI is coming up with math that even experts find strange](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/) — TechCrunch AI
+- [Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform](https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/) — AWS Machine Learning Blog
+- [2026’s biggest power play](https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids) — The Verge AI
+- [Google pulls yet another Pixel AI feature that it hyped at launch](https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature) — The Verge AI
 
 ## Recent digests
 
+- [2026-12-31](digests/2026-12-31.html)
 - [2026-12-30](digests/2026-12-30.html)
 - [2026-12-29](digests/2026-12-29.html)
 - [2026-12-28](digests/2026-12-28.html)
@@ -46,7 +45,6 @@ _Last updated: 2026-12-30T16:30:11.829164-07:00._
 - [2026-12-03](digests/2026-12-03.html)
 - [2026-12-02](digests/2026-12-02.html)
 - [2026-11-30](digests/2026-11-30.html)
-- [2026-11-29](digests/2026-11-29.html)
 
 ## About this site
 
