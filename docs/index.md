@@ -1,20 +1,18 @@
 # Daily AI News
 
-_Last updated: 2026-12-31T12:50:51.546046-07:00._
+_Last updated: 2027-01-01T12:52:39.059366-07:00._
 
-[Read the latest digest](digests/2026-12-31.html)
+[Read the latest digest](digests/2027-01-01.html)
 
 ## Latest top links
 
-- [Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters](https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/) — AWS Machine Learning Blog
-- [The AI graveyard: a running list of projects and startups that didn’t make it](https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/) — TechCrunch AI
-- [AI is coming up with math that even experts find strange](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/) — TechCrunch AI
-- [Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform](https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/) — AWS Machine Learning Blog
-- [2026’s biggest power play](https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids) — The Verge AI
-- [Google pulls yet another Pixel AI feature that it hyped at launch](https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature) — The Verge AI
+- [Anthropic says it ‘unintentionally’ sent chat and location data to a third party](https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift) — The Verge AI
+- [Meet the new tech laws of 2027](https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027) — The Verge AI
+- [How to regain control of your feed if you’re sticking with social media](https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/) — TechCrunch AI
 
 ## Recent digests
 
+- [2027-01-01](digests/2027-01-01.html)
 - [2026-12-31](digests/2026-12-31.html)
 - [2026-12-30](digests/2026-12-30.html)
 - [2026-12-29](digests/2026-12-29.html)
@@ -44,7 +42,6 @@ _Last updated: 2026-12-31T12:50:51.546046-07:00._
 - [2026-12-04](digests/2026-12-04.html)
 - [2026-12-03](digests/2026-12-03.html)
 - [2026-12-02](digests/2026-12-02.html)
-- [2026-11-30](digests/2026-11-30.html)
 
 ## About this site
 
